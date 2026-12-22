@@ -24,6 +24,10 @@ try:
 except SystemExit as e:
     code = e.code
 finally:
+    for module in list(sys.modules.values()):   # compiled modules are opened by the loader of the system, which tells nobody
+        name = getattr(module, "__file__", None)
+        if isinstance(name, str) and name.endswith((".so", ".pyd")):
+            opened[os.path.abspath(name)] = 1
     with open(out, "w", encoding="utf-8") as f:
         for name in opened:
             if os.path.isfile(name):

@@ -5,11 +5,12 @@ For GitHub's runners only: it runs a stranger's code.
 
 --of fits draws among the tests that touch nothing the sandbox lacks; --of files among those whose only touch is files, read or written, which the
 program carries along. Needs the package wasmtime. Leaves tasks.jsonl (a taskset of Verify) and tried.json."""
-import argparse, collections, glob, json, os, random, re, shutil, sys, tempfile, time
+import argparse, collections, glob, json, os, random, re, shutil, subprocess, sys, tempfile, time
 from python_look import read, why_not
 from python_run import HERE, INSTALL_S, WORK, step
 SEED, VERSION, FUEL, MEMORY, OF_A_TASK = 20261218, "3.14", 240_000_000_000, 2 << 30, 8_000_000
-UNASKED = {"hypothesis": "hypothesispytest"}   # plugins that pytest loads by itself, by package: they stay out of a program whose test does not need the package
+OPTIONS = ("-p", "no:cacheprovider", "-p", "no:faulthandler", "--capture=sys", "--assert=plain")
+PLUGINS = "import importlib.metadata as m; print(*(e.name + '\\t' + e.module.split('.')[0] for e in m.entry_points(group='pytest11')), sep='\\n')"
 
 
 def candidates(folder, suite, which):
@@ -39,18 +40,32 @@ def shorter(blob):
     return "\0".join(codes), word.sub(lambda m: codes.get(m[0], m[0]), text)
 
 
-def program(asked, needs, env, python, cwd, root, args, log):
-    """(the program, why there is none)"""
+def files_of(asked, options, env, python, cwd, args, log):
+    """The files the test opens, the folders it lists and its path, a line each; nothing when it does not pass alone."""
     names = os.path.join(tempfile.mkdtemp(), "files")
     env = dict(env, FILES_OF_OUT=names, PYTHONPYCACHEPREFIX=os.path.join(tempfile.mkdtemp(), "none"), PYTHONDONTWRITEBYTECODE="1")
-    steps = []
-    options = ["-p", "no:cacheprovider", "-p", "no:faulthandler", "--capture=sys", "--assert=plain"]
-    unasked = [x for package, plugin in UNASKED.items() if package not in needs for x in ("-p", "no:" + plugin)]
-    for left_out in ([*options, *unasked], options):
-        if step(steps, "files of", [python, os.path.join(HERE, "carrier", "files_of.py"), *left_out, *args, asked], 600, log, cwd=cwd, env=env):
-            options = left_out
-            break
-    else:
+    return names if step([], "files of", [python, os.path.join(HERE, "carrier", "files_of.py"), *options, *args, asked], 600, log, cwd=cwd, env=env) else None
+
+
+def unneeded(asked, env, python, cwd, args, log):
+    """The plugins from outside that pytest loads by itself and that this suite runs without: (name, package) each."""
+    said = subprocess.run([python, "-c", PLUGINS], env=env, cwd=cwd, capture_output=True, text=True).stdout
+    left_out = []
+    for name, package in (x.split("\t") for x in said.split("\n") if x):
+        if files_of(asked, [*OPTIONS, *(x for n, _ in [*left_out, (name, package)] for x in ("-p", "no:" + n))], env, python, cwd, args, log):
+            left_out.append((name, package))
+    return left_out
+
+
+def program(asked, needs, plugins, env, python, cwd, root, args, log):
+    """(the program, why there is none)"""
+    without = [x for name, package in plugins if package not in needs for x in ("-p", "no:" + name)]
+    options = [*OPTIONS, *without]
+    names = files_of(asked, options, env, python, cwd, args, log)
+    if not names and without:
+        options = [*OPTIONS]
+        names = files_of(asked, options, env, python, cwd, args, log)
+    if not names:
         return None, "does not pass alone on " + VERSION
     lines = [x.rstrip("\n").split("\t") for x in open(names, encoding="utf-8")]
     ours = (root + os.sep, env["VIRTUAL_ENV"] + os.sep)
@@ -146,6 +161,7 @@ def main():
             good = good and step(steps, "python", f"uv venv -q --python {VERSION} {venv}", 600, log, cwd=root, env=env)
             for command in suite["install"]:
                 good = good and step(steps, "install", command, INSTALL_S, log, cwd=os.path.join(root, suite.get("install in", ".")), env=env)
+            plugins = None
             for asked, needs in [x[1:] for x in drawn if x[0] == name]:
                 row = {"suite": name, "id": asked}
                 tried.append(row)
@@ -153,8 +169,11 @@ def main():
                     row["no program"] = "not installed on " + VERSION
                     continue
                 cwd = os.path.normpath(os.path.join(root, suite.get("dir", ".")))
-                rootdir = os.path.normpath(os.path.join(cwd, "."))
-                text, why = program(asked, needs, env, os.path.join(venv, "bin", "python"), rootdir, root, [a for a in suite["args"] if a.startswith("-")], log)
+                python, args = os.path.join(venv, "bin", "python"), [a for a in suite["args"] if a.startswith("-")]
+                if plugins is None:
+                    plugins = unneeded(asked, env, python, cwd, args, log)
+                    print("plugins left out where a test does not need them:", ", ".join(n for n, _ in plugins) or "none", flush=True)
+                text, why = program(asked, needs, plugins, env, python, cwd, root, args, log)
                 if why:
                     row["no program"] = why
                     print(f"  {asked}: {why}", flush=True)
