@@ -10,17 +10,17 @@
     {
      "step": "fetch",
      "exit": 0,
-     "seconds": 0.3
+     "seconds": 0.5
     },
     {
      "step": "rust",
      "exit": 0,
-     "seconds": 5.7
+     "seconds": 5.5
     },
     {
      "step": "outcomes: --workspace --all-features",
      "exit": 0,
-     "seconds": 69.5
+     "seconds": 63.7
     },
     {
      "step": "outcomes: --manifest-path digest-io/Cargo.toml --all-features",
@@ -30,22 +30,22 @@
     {
      "step": "outcomes: --manifest-path digest-io-async/Cargo.toml --all-features",
      "exit": 0,
-     "seconds": 4.9
+     "seconds": 5.0
     },
     {
      "step": "touch: --workspace --all-features",
      "exit": 0,
-     "seconds": 88.1
+     "seconds": 100.7
     },
     {
      "step": "touch: --manifest-path digest-io/Cargo.toml --all-features",
      "exit": 0,
-     "seconds": 2.0
+     "seconds": 1.7
     },
     {
      "step": "touch: --manifest-path digest-io-async/Cargo.toml --all-features",
      "exit": 0,
-     "seconds": 5.5
+     "seconds": 4.9
     },
     {
      "step": "build for wasm32-wasip1: --workspace --all-features",
@@ -58,11 +58,19 @@
     {
      "step": "build for wasm32-wasip1: --manifest-path digest-io-async/Cargo.toml --all-features",
      "exit": 0
+    },
+    {
+     "step": "build for wasm32-wasip1 without keccak proptest: --workspace --all-features",
+     "exit": 101
     }
    ]
   }
  ],
  "doctests": 44,
+ "does not compile for the sandbox": [
+  "cpufeatures",
+  "wait-timeout"
+ ],
  "modules": [
   {
    "package": "blobby",
@@ -250,8 +258,8 @@
    "package": "zeroize",
    "target": "zeroize",
    "bytes": [
-    420118,
-    394432
+    394432,
+    420118
    ]
   },
   {

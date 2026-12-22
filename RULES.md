@@ -145,3 +145,22 @@ no code and no test. Section 4 leaves these open:
 of each may fit; hashbrown does not build, for its `criterion`, a tool for benchmarks no test needs, refuses the target. By the note above it has none that may fit, and that
 stands. **Noted apart, outside the result:** whether the tests build and pass there without the packages for tests alone that do not compile for the target, or that need
 such a package in their turn.
+
+**2026-12-22, before the thirty tests of each TypeScript project were tried in the sandbox.** How a test becomes one program (section 4, point 4):
+
+- **The program is the test's file with all it imports,** put together by esbuild after the project was installed and built as its own workflow does, and told which one
+  test to run. What `ts-node` compiles for the project is compiled by the project's own TypeScript with its own settings, into CommonJS. The variables the suite is
+  started with travel with it; so do the snapshots the file keeps.
+- **The runner is replaced by something small,** as section 6 expected. A file for vitest gets vitest's own packages for collecting, running, expecting, spying and snapshots
+  (4.1.11) without its server and workers; a file for ubq gets ubq itself; mocha, uvu and `node:test` get a small runner of our own that knows suites, hooks and
+  how a test says that it is done. `vi.mock`, `vi.resetModules` and the like need vitest's own loader of modules and fail.
+- **The modules of Node that only compute** come from packages (unenv, readable-stream, events) or from this repository, as do the names of the web that QuickJS has not
+  (core-js, event-target-shim and our own `TextDecoder`, timers and `Blob`). Every other module of Node is there by name and fails when it is called, also while the file is
+  being loaded.
+- **Limits of time are lifted,** the test's own among them, for they say how fast a machine is. The sandbox's fuel is the limit, the same 240,000,000,000 units, with 2 GiB
+  of memory and 8 million characters of text.
+- **It passes** when the runner says so of the test with its hooks. It is found by its name, or by its place in the file where a runner of another version writes values into
+  names otherwise. A test that the file has under the same name in two of vitest's projects runs once, with vitest's plain settings.
+- *Seen before this note:* four tests of each project, by the same draw, several times over while the packing was made. At the last look before it all four passed for zod,
+  entities, js-yaml, iptv and iconv-lite, three for postcss (the fourth's file reads a folder while it is loaded), two for tech-interview-handbook (`vi.resetModules`); ajv,
+  minimatch, lru-cache and freeCodeCamp had not got through yet. TradingAgents has no tests.

@@ -1,0 +1,44 @@
+{
+ "repository": "dani-garcia/vaultwarden",
+ "commit": "d0eb00028fce1b399513b56442b0fcbb8b090b8d",
+ "language": "Rust",
+ "rust": "stable",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.5
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 5.5
+    },
+    {
+     "step": "before: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends openssl build-essential libmariadb-dev-compat libpq-dev libssl-dev pkg-config",
+     "exit": 0,
+     "seconds": 8.7
+    },
+    {
+     "step": "outcomes: --profile ci --features sqlite,mysql,postgresql,enable_mimalloc,s3,unsafe_test_mode",
+     "exit": 0,
+     "seconds": 221.3
+    },
+    {
+     "step": "touch: --profile ci --features sqlite,mysql,postgresql,enable_mimalloc,s3,unsafe_test_mode",
+     "exit": 0,
+     "seconds": 290.6
+    },
+    {
+     "step": "build for wasm32-wasip1: --profile ci --features sqlite,mysql,postgresql,enable_mimalloc,s3,unsafe_test_mode",
+     "exit": 101
+    }
+   ]
+  }
+ ],
+ "doctests": 0,
+ "modules": []
+}
