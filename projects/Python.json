@@ -1,0 +1,564 @@
+{
+ "boto/boto3": [
+  {
+   "python": "3.14",
+   "install": [
+    "uv pip install setuptools==71.1.0 packaging==24.1",
+    "uv pip install -r requirements.txt",
+    "uv pip install -r requirements-dev-lock.txt",
+    "uv pip install -e ."
+   ],
+   "dir": "tests",
+   "args": [
+    "unit/",
+    "functional/"
+   ]
+  }
+ ],
+ "pypa/packaging": [
+  {
+   "python": "3.14",
+   "install": [
+    "uv pip install --group test -e ."
+   ],
+   "args": []
+  }
+ ],
+ "kjd/idna": [
+  {
+   "python": "3.14",
+   "install": [
+    "uv pip install --require-hashes -r .github/requirements/test.txt",
+    "uv pip install --no-deps -e ."
+   ],
+   "args": []
+  }
+ ],
+ "urllib3/urllib3": [
+  {
+   "python": "3.14",
+   "install": [
+    "uv pip install --group dev -e .[brotli,h2,socks,zstd]"
+   ],
+   "args": [
+    "test/"
+   ],
+   "env": {
+    "PYTHONWARNINGS": "always::DeprecationWarning"
+   }
+  }
+ ],
+ "jawah/charset_normalizer": [
+  {
+   "python": "3.14",
+   "install": [
+    "uv pip install --require-hashes -r dev-requirements.txt",
+    "uv pip install --no-deps -e ."
+   ],
+   "args": [
+    "tests/"
+   ],
+   "env": {
+    "CHARSET_NORMALIZER_USE_CYTHON": "0"
+   }
+  }
+ ],
+ "psf/requests": [
+  {
+   "python": "3.14",
+   "install": [
+    "uv pip install -r requirements-dev.txt"
+   ],
+   "args": [
+    "tests"
+   ]
+  }
+ ],
+ "pyca/cryptography": [
+  {
+   "python": "3.14",
+   "install": [
+    "uv pip install -c ci-constraints-requirements.txt -e ./vectors",
+    "uv pip install -c ci-constraints-requirements.txt --group test -e .[ssh]"
+   ],
+   "args": [
+    "tests/"
+   ]
+  }
+ ],
+ "yaml/pyyaml": [
+  {
+   "python": "3.14",
+   "before": [
+    "sudo apt-get install -y -q libyaml-dev"
+   ],
+   "install": [
+    "uv pip install pytest",
+    "uv pip install -e ."
+   ],
+   "args": []
+  }
+ ],
+ "TheAlgorithms/Python": [
+  {
+   "python": "3.14",
+   "install": [
+    "uv pip install --group test -r pyproject.toml"
+   ],
+   "args": [
+    "--ignore=computer_vision/flip_augmentation.py",
+    "--ignore=computer_vision/harris_corner.py",
+    "--ignore=computer_vision/mosaic_augmentation.py",
+    "--ignore=data_compression/peak_signal_to_noise_ratio.py",
+    "--ignore=digital_image_processing/",
+    "--ignore=docs/conf.py",
+    "--ignore=project_euler/",
+    "--ignore=scripts/validate_solutions.py",
+    "--ignore=web_programming/current_stock_price.py",
+    "--ignore=web_programming/fetch_anime_and_play.py",
+    "."
+   ]
+  }
+ ],
+ "microsoft/markitdown": [
+  {
+   "name": "markitdown",
+   "python": "3.14",
+   "before": [
+    "sudo apt-get update -q",
+    "sudo apt-get install -y -q --no-install-recommends libimage-exiftool-perl ffmpeg"
+   ],
+   "install": [
+    "uv pip install pytest openai pyyaml -e packages/markitdown[all]"
+   ],
+   "dir": "packages/markitdown",
+   "args": [
+    "tests"
+   ]
+  },
+  {
+   "name": "ocr",
+   "python": "3.14",
+   "install": [
+    "uv pip install pytest -e packages/markitdown -e packages/markitdown-ocr"
+   ],
+   "dir": "packages/markitdown-ocr",
+   "args": []
+  },
+  {
+   "name": "mcp",
+   "python": "3.14",
+   "install": [
+    "uv pip install pytest -e packages/markitdown[all] -e packages/markitdown-mcp"
+   ],
+   "dir": "packages/markitdown-mcp",
+   "args": []
+  }
+ ],
+ "nextlevelbuilder/ui-ux-pro-max-skill": [
+  {
+   "python": "3.14",
+   "install": [
+    "uv pip install pytest"
+   ],
+   "args": [
+    ".claude/skills"
+   ]
+  }
+ ],
+ "Shubhamsaboo/awesome-llm-apps": [
+  {
+   "name": "always-on-hn-briefing",
+   "python": "3.11",
+   "install in": "always_on_agents/always_on_hn_briefing_agent",
+   "install": [
+    "uv pip install -r requirements.txt pytest httpx"
+   ],
+   "dir": "always_on_agents/always_on_hn_briefing_agent",
+   "env": {
+    "PYTHONPATH": "..",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "tests/unit"
+   ]
+  },
+  {
+   "name": "release-radar-agent",
+   "python": "3.11",
+   "install in": "always_on_agents/release_radar_agent",
+   "install": [
+    "uv pip install -r requirements.txt pytest httpx"
+   ],
+   "dir": "always_on_agents/release_radar_agent",
+   "env": {
+    "PYTHONPATH": "../..",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "tests/unit"
+   ]
+  },
+  {
+   "name": "openai-remote-mcp-bridge",
+   "python": "3.11",
+   "install in": "mcp_ai_agents/openai_remote_mcp_bridge",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "mcp_ai_agents/openai_remote_mcp_bridge",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "insurance-claim-live-agent-py",
+   "python": "3.11",
+   "install in": "voice_ai_agents/insurance_claim_live_agent_team",
+   "install": [
+    "uv pip install -r requirements.txt pytest httpx"
+   ],
+   "dir": "voice_ai_agents/insurance_claim_live_agent_team",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "tests"
+   ]
+  },
+  {
+   "name": "earnings-call-analyst-agent",
+   "python": "3.11",
+   "install in": "advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent",
+   "install": [
+    "uv pip install -r requirements.txt httpx"
+   ],
+   "dir": "advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent",
+   "env": {
+    "PYTHONPATH": "..",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "ai-agent-governance",
+   "python": "3.11",
+   "install in": "advanced_ai_agents/single_agent_apps/ai_agent_governance",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "advanced_ai_agents/single_agent_apps/ai_agent_governance",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "ai-codebase-migration-agent",
+   "python": "3.11",
+   "install in": "advanced_ai_agents/multi_agent_apps/ai_codebase_migration_agent",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "advanced_ai_agents/multi_agent_apps/ai_codebase_migration_agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "mixture-of-agents",
+   "python": "3.11",
+   "install in": "starter_ai_agents/mixture_of_agents",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "starter_ai_agents/mixture_of_agents",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "ai-breakup-recovery-agent",
+   "python": "3.11",
+   "install in": "starter_ai_agents/ai_breakup_recovery_agent",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "starter_ai_agents/ai_breakup_recovery_agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "test_gemini_model.py"
+   ]
+  },
+  {
+   "name": "multimodal-coding-agent-team",
+   "python": "3.11",
+   "install in": "advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_coding_agent_team",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_coding_agent_team",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "test_gemini_model.py"
+   ]
+  },
+  {
+   "name": "gemini-agentic-rag",
+   "python": "3.11",
+   "install in": "rag_tutorials/gemini_agentic_rag",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "rag_tutorials/gemini_agentic_rag",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "test_gemini_model.py"
+   ]
+  },
+  {
+   "name": "ai-tic-tac-toe-agent",
+   "python": "3.11",
+   "install in": "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "test_gemini_model.py"
+   ]
+  },
+  {
+   "name": "windows-use-autonomous-agent",
+   "python": "3.12",
+   "install in": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent",
+   "install": [
+    "uv pip install pytest"
+   ],
+   "dir": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "test_gemini_model.py"
+   ]
+  },
+  {
+   "name": "ai-travel-planner-backend",
+   "python": "3.12",
+   "install in": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend",
+   "install": [
+    "uv pip install pytest"
+   ],
+   "dir": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "test_gemini_model.py"
+   ]
+  },
+  {
+   "name": "ai-legal-agent-team",
+   "python": "3.11",
+   "install in": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "test_openai_model.py"
+   ]
+  },
+  {
+   "name": "ai-pr-review-agent-team",
+   "python": "3.12",
+   "install in": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team",
+   "install": [
+    "uv export -q --frozen --all-groups --no-hashes --no-emit-project -o /tmp/locked.txt",
+    "uv pip install -r /tmp/locked.txt pytest"
+   ],
+   "dir": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "tests"
+   ]
+  },
+  {
+   "name": "ai-email-gtm-outreach-agent",
+   "python": "3.11",
+   "install in": "advanced_ai_agents/multi_agent_apps/ai_email_gtm_outreach_agent",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "advanced_ai_agents/multi_agent_apps/ai_email_gtm_outreach_agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "ai-financial-coach-agent",
+   "python": "3.11",
+   "install in": "advanced_ai_agents/multi_agent_apps/ai_financial_coach_agent",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "advanced_ai_agents/multi_agent_apps/ai_financial_coach_agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "ai-data-analysis-agent",
+   "python": "3.11",
+   "install in": "starter_ai_agents/ai_data_analysis_agent",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "starter_ai_agents/ai_data_analysis_agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "ai-competitor-intelligence-agent-team",
+   "python": "3.11",
+   "install in": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_competitor_intelligence_agent_team",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_competitor_intelligence_agent_team",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "product-launch-intelligence-agent",
+   "python": "3.11",
+   "install in": "advanced_ai_agents/multi_agent_apps/product_launch_intelligence_agent",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "advanced_ai_agents/multi_agent_apps/product_launch_intelligence_agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "ai-life-insurance-advisor-agent",
+   "python": "3.11",
+   "install in": "starter_ai_agents/ai_life_insurance_advisor_agent",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "starter_ai_agents/ai_life_insurance_advisor_agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "agentic-typed-rag-pydanticai",
+   "python": "3.12",
+   "install in": "rag_tutorials/agentic_typed_rag_pydanticai",
+   "install": [
+    "uv pip install -r requirements.txt pytest"
+   ],
+   "dir": "rag_tutorials/agentic_typed_rag_pydanticai",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "self-improving-agent-skills",
+   "python": "3.11",
+   "install in": "agent_skills/self-improving-agent-skills/backend",
+   "install": [
+    "uv pip install -r requirements.txt pytest httpx"
+   ],
+   "dir": "agent_skills/self-improving-agent-skills/backend",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": []
+  },
+  {
+   "name": "ai-deep-research-agent",
+   "python": "3.12",
+   "install in": "generative_ui_agents/ai-deep-research-agent/agent",
+   "install": [
+    "uv export -q --frozen --all-groups --no-hashes --no-emit-project -o /tmp/locked.txt",
+    "uv pip install -r /tmp/locked.txt pytest"
+   ],
+   "dir": "generative_ui_agents/ai-deep-research-agent/agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "tests"
+   ]
+  },
+  {
+   "name": "ai-knowledge-explorer",
+   "python": "3.12",
+   "install in": "generative_ui_agents/ai-knowledge-explorer/agent",
+   "install": [
+    "uv export -q --frozen --all-groups --no-hashes --no-emit-project -o /tmp/locked.txt",
+    "uv pip install -r /tmp/locked.txt pytest"
+   ],
+   "dir": "generative_ui_agents/ai-knowledge-explorer/agent",
+   "env": {
+    "PYTHONPATH": ".",
+    "MPLBACKEND": "Agg"
+   },
+   "args": [
+    "tests"
+   ]
+  }
+ ]
+}
