@@ -50,6 +50,8 @@ def fail(code, path):
 
 
 def stat(path, *, dir_fd=None, follow_symlinks=True):
+    if path in handles:
+        path = handles[path].full
     if isinstance(path, int):
         return REAL["stat"](path)
     name = full(path)
@@ -147,6 +149,9 @@ class Written(io.BytesIO):
 
 
 def open_(file, mode="r", buffering=-1, encoding=None, errors=None, newline=None, closefd=True, opener=None):
+    if file in handles:
+        held = handles[file]
+        file, mode = held.full, mode.replace("w", "r+")
     if isinstance(file, int):
         return real_open(file, mode, buffering, encoding, errors, newline, closefd, opener)
     name = full(file)
@@ -170,6 +175,27 @@ def open_(file, mode="r", buffering=-1, encoding=None, errors=None, newline=None
     text = io.TextIOWrapper(raw, encoding or "utf-8", errors, newline, write_through=True)
     text.mode = mode
     return text
+
+
+handles = {}   # number -> file, for what asks the system for files by number
+
+
+def os_open(path, flags, mode=0o777, *, dir_fd=None):
+    name = full(path)
+    if name in folders:
+        fail(errno.EISDIR, path)
+    if flags & os.O_EXCL and name in files:
+        fail(errno.EEXIST, path)
+    writes = flags & (os.O_WRONLY | os.O_RDWR | os.O_CREAT)
+    number = 1000 + len(handles)
+    handles[number] = open_(path, "rb" if not writes else "wb" if flags & os.O_TRUNC or name not in files else "r+b")
+    handles[number].full = name
+    return number
+
+
+def of_handle(name, does):
+    real = getattr(os, name)
+    return lambda number, *a, **k: does(handles[number], *a) if number in handles else real(number, *a, **k)
 
 
 def mkdir(path, mode=0o777, *, dir_fd=None):
@@ -261,6 +287,10 @@ def put_in():
                                replace=rename, chdir=chdir, readlink=readlink, getcwd=lambda: here, getcwdb=lambda: here.encode(), chmod=lambda *a, **k: None,
                                utime=lambda *a, **k: None, getpid=lambda: 42).items():
         setattr(os, name, function)
+    for name, does in dict(read=lambda f, n: f.read(n), write=lambda f, data: f.write(data), close=lambda f: f.flush(), lseek=lambda f, at, how: f.seek(at, how), fsync=lambda f: None).items():
+        if hasattr(os, name):
+            setattr(os, name, of_handle(name, does))
+    os.open, os.fstat = os_open, stat
     for name, value in dict(getuid=lambda: 0, geteuid=lambda: 0, umask=lambda mask: 0o22).items():
         if not hasattr(os, name):
             setattr(os, name, value)

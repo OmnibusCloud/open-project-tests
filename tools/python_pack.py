@@ -9,6 +9,7 @@ import argparse, collections, glob, json, os, random, re, shutil, subprocess, sy
 from python_look import read, why_not
 from python_run import HERE, INSTALL_S, WORK, step
 SEED, VERSION, FUEL, MEMORY, OF_A_TASK = 20261218, "3.14", 240_000_000_000, 2 << 30, 8_000_000
+BROUGHT = {"numpy": "python-3.14.6-numpy-2.5.4", "sympy": "python-3.14.6-sympy-1.14.0"}   # what a runtime of the sandbox has inside: a task takes one of them
 OPTIONS = ("-p", "no:cacheprovider", "-p", "no:faulthandler", "--capture=sys", "--assert=plain")
 PLUGINS = "import importlib.metadata as m; print(*(e.name + '\\t' + e.module.split('.')[0] for e in m.entry_points(group='pytest11')), sep='\\n')"
 
@@ -82,7 +83,10 @@ def program(asked, needs, plugins, env, python, cwd, root, args, log):
         home, _, rest = name.partition(os.sep + "site-packages" + os.sep)   # what a package uses where its compiled part is missing was not opened here: all of its source goes along
         if os.sep in rest:
             wanted.update(glob.glob(os.path.join(home, "site-packages", rest.split(os.sep)[0], "**", "*.py"), recursive=True))
-    for name in sorted(n for n in wanted if not n.endswith((".so", ".pyc", ".pyd"))):
+    runtime = next((r for package, r in BROUGHT.items() if package in needs), "python-3.14.6")
+    brought = next((package for package, r in BROUGHT.items() if r == runtime), None)
+    theirs = re.compile(r"[\\/]site-packages[\\/]" + brought + r"[\\/.-]") if brought else None
+    for name in sorted(n for n in wanted if not n.endswith((".so", ".pyc", ".pyd")) and not (theirs and theirs.search(n))):
         with open(name, "rb") as f:
             data = f.read()
         index[name] = [len(blob), len(data)]
@@ -96,7 +100,7 @@ def program(asked, needs, plugins, env, python, cwd, root, args, log):
     def with_empty(names):
         return guest.replace('"@PLAN@"', literal(json.dumps(dict(plan, empty=names)))).replace('"@WORDS@"', words).replace('"@DATA@"', data)
     size = len(with_empty([]))
-    return (with_empty, None) if size <= OF_A_TASK else (None, f"larger than a task may be: {size:,} characters")
+    return ((with_empty, runtime), None) if size <= OF_A_TASK else (None, f"larger than a task may be: {size:,} characters")
 
 
 def lacking(result):
@@ -105,6 +109,10 @@ def lacking(result):
     name = found[-1].split(".")[0] if found else ""
     name = {"_ssl": "ssl", "_ctypes": "ctypes", "_sqlite3": "sqlite3"}.get(name, name)
     return name if name in sys.stdlib_module_names else None
+
+
+def task_of(index, runtime, text, asked):
+    return {"index": index, "runtime": runtime, "entry": "test.py", "sources": {"test.py": text}, "args": [asked], "suite": [{"expected_stdout": "passed\n"}], "limits": {"fuel": FUEL, "memory": MEMORY}}
 
 
 class Sandbox:
@@ -195,6 +203,12 @@ def main():
                     row["no program"] = why
                     print(f"  {asked}: {why}", flush=True)
                     continue
+                text, runtime = text
+                if runtime != "python-3.14.6":   # it starts from a state the sandbox keeps, which only the sandbox itself can start
+                    row.update(characters=len(text([])), runtime=runtime)
+                    tasks.write(json.dumps(task_of(len(tried) - 1, runtime, text([]), asked)) + "\n")
+                    print(f"  {asked}: for {runtime}, {row['characters']:,} characters", flush=True)
+                    continue
                 # Strictly first. Then, noted apart, with an empty module in the place of each one that the sandbox's Python lacks.
                 empty, result = [], sandbox.run(text([]), [asked])
                 row.update(characters=len(text([])), **result)
@@ -203,16 +217,15 @@ def main():
                     result = sandbox.run(text(empty), [asked])
                 if empty:
                     row["with empty modules"] = {"modules": empty, **result}
-                task = {"index": len(tried) - 1, "runtime": "python-3.14.6", "entry": "test.py", "sources": {"test.py": text(empty)}, "args": [asked],
-                        "suite": [{"expected_stdout": "passed\n"}], "limits": {"fuel": FUEL, "memory": MEMORY}}
-                tasks.write(json.dumps(task) + "\n")
+                tasks.write(json.dumps(task_of(len(tried) - 1, runtime, text(empty), asked)) + "\n")
                 ends = "passed" if row["passed"] else f"NOT, and {'passed' if result['passed'] else 'NOT'} with empty {', '.join(empty)}" if empty else "NOT"
                 print(f"  {asked}: {ends} {row['characters']:,} characters {result['fuel'] / 1e9:.1f}e9 {result['seconds']} s {result['trap'] or ''} {'' if result['passed'] else result['said'][-300:] + result['err'][-700:]}", flush=True)
             shutil.rmtree(venv, ignore_errors=True)
     with open(os.path.join(out, "tried.json"), "w", encoding="utf-8") as f:
         json.dump({"repository": o.repository, "commit": about["commit"], "of": o.of, "may fit": len(all_), "drawn": len(drawn), "steps": steps, "tried": tried}, f, indent=1)
+    theirs = sum("runtime" in t for t in tried)
     strict = sum(bool(t.get("passed")) for t in tried)
-    print(f"{strict} of {len(tried)} pass in the sandbox's Python, {strict + sum(bool(t.get('with empty modules', {}).get('passed')) for t in tried)} with empty modules in the place of those it lacks")
+    print(f"{strict} of {len(tried)} pass in the sandbox's Python, {strict + sum(bool(t.get('with empty modules', {}).get('passed')) for t in tried)} with empty modules in the place of those it lacks; {theirs} wait for a runtime of the sandbox's own")
 
 
 if __name__ == "__main__":
