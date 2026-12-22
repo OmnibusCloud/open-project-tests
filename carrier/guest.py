@@ -1,6 +1,5 @@
 # One pytest test as one program: the files it needs are in the text below, served from memory by the functions a program asks files with.
 # Built by tools/python_pack.py, which fills in PLAN. The arguments are the test's id. It prints "passed" and nothing else when the test passes.
-import base64
 import builtins
 import errno
 import importlib.machinery
@@ -13,20 +12,12 @@ import sys
 import types
 
 PLAN = "@PLAN@"  # argv, cwd, path, environ, and files: name -> [offset, length]
-DATA = "@DATA@"
-
-
-def unpack(text):
-    raw = base64.b64decode(text)
-    try:
-        import zlib
-    except ImportError:
-        return raw
-    return zlib.decompress(raw)
-
+DATA = b"@DATA@"  # all files one after another, not compressed: the sandbox's Python has no zlib
 
 plan = json.loads(PLAN)
-blob = unpack(DATA)
+blob = DATA
+if len(blob) != plan["size"]:
+    sys.exit("the files did not arrive whole")
 files = {name: blob[at:at + size] for name, (at, size) in plan["files"].items()}
 folders = {"/"}
 here = plan["cwd"]

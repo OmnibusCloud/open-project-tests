@@ -5,7 +5,7 @@ For GitHub's runners only: it runs a stranger's code.
 
 --of fits draws among the tests that touch nothing the sandbox lacks; --of files among those whose only touch is files, read or written, which the
 program carries along. Needs the package wasmtime. Leaves tasks.jsonl (a taskset of Verify) and tried.json."""
-import argparse, base64, json, os, random, shutil, subprocess, sys, tempfile, time, zlib
+import argparse, json, os, random, shutil, sys, tempfile, time
 from python_look import read, why_not
 from python_run import HERE, INSTALL_S, WORK, step
 SEED, VERSION, FUEL, MEMORY, OF_A_TASK = 20261218, "3.14", 240_000_000_000, 2 << 30, 8_000_000
@@ -42,11 +42,10 @@ def program(asked, env, python, cwd, root, args, log):
         blob += data
     keep = {k: v for k, v in env.items() if k in ("PYTHONWARNINGS", "CI", "MPLBACKEND")}
     plan = {"argv": [*options, *args], "cwd": cwd, "path": [n for k, n in lines if k == "path" and inside(n)], "environ": {"HOME": "/home", "PATH": "/bin", "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "", **keep},
-            "files": index, "folders": [n for k, n in lines if k == "folder" and inside(n)] + [cwd, "/tmp", "/home"], "stubs": STUBS}
+            "size": len(blob), "files": index, "folders": [n for k, n in lines if k == "folder" and inside(n)] + [cwd, "/tmp", "/home"], "stubs": STUBS}
     plan["environ"].pop("PYTEST_DISABLE_PLUGIN_AUTOLOAD")
     guest = open(os.path.join(HERE, "carrier", "guest.py"), encoding="utf-8").read()
-    data = base64.b64encode(zlib.compress(bytes(blob), 9)).decode()
-    text = guest.replace('"@PLAN@"', repr(json.dumps(plan))).replace("@DATA@", data)
+    text = guest.replace('"@PLAN@"', repr(json.dumps(plan))).replace('b"@DATA@"', repr(bytes(blob)))
     return (text, None) if len(text) <= OF_A_TASK else (None, f"larger than a task may be: {len(text):,} characters")
 
 
