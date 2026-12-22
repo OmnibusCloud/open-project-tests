@@ -11,7 +11,7 @@ import stat as modes
 import sys
 import types
 
-PLAN = "@PLAN@"  # argv, cwd, path, environ, folders, size, empty, and files: name -> [offset, length]
+PLAN = "@PLAN@"  # asked (the test as pytest is given it), argv, cwd, path, environ, folders, size, empty, and files: name -> [offset, length]
 WORDS = "@WORDS@"  # frequent words, each of which is one character of DATA from FIRST on: the sandbox's Python has no zlib, and a task is counted in characters
 DATA = "@DATA@"  # all files one after another, a character a byte
 FIRST = 0x4E00
@@ -272,10 +272,19 @@ def put_in():
     io.open_code = lambda path: open_(path, "rb")
     sys.path[:] = [p for p in sys.path if p] + plan["path"]
     sys.meta_path.append(Finder)
-    for name in plan["empty"]:   # modules of Python's own library that the sandbox's Python lacks: importing them succeeds, using them does not
-        sys.modules[name] = types.ModuleType(name)
+    for name in plan["empty"]:   # modules of Python's own library that the sandbox's Python lacks
+        sys.modules[name] = Empty(name)
     os.environ.clear()
     os.environ.update(plan["environ"])
+
+
+class Empty(types.ModuleType):
+    """Importing it succeeds, asking it for anything fails as the import would have: code that expects a missing module goes its own other way."""
+
+    def __getattr__(self, name):
+        if name.startswith("__"):
+            raise AttributeError(name)
+        raise ImportError(f"cannot import name {name!r} from {self.__name__!r}, which is empty here")
 
 
 class Told:
@@ -291,7 +300,7 @@ def main():
     import pytest
     told = Told()
     sys.stdout = sys.stderr
-    code = pytest.main([*plan["argv"], asked], plugins=[told])
+    code = pytest.main([*plan["argv"], plan["asked"]], plugins=[told])
     sys.stdout = out
     ends = told.ends.get(asked, [])   # set up, called, torn down, and one more for each subtest
     good = int(code) == 0 and len(ends) >= 3 and set(ends) == {"passed"}

@@ -40,6 +40,12 @@ def shorter(blob):
     return "\0".join(codes), word.sub(lambda m: codes.get(m[0], m[0]), text)
 
 
+def given(asked, cwd, root):
+    """The test as pytest is given it: its name counts from pytest's own root, which may be another folder than the one the tests start in."""
+    file = asked.split("::")[0]
+    return asked if os.path.exists(os.path.join(cwd, file)) or not os.path.exists(os.path.join(root, file)) else os.path.join(root, asked)
+
+
 def files_of(asked, options, env, python, cwd, args, log):
     """The files the test opens, the folders it lists and its path, a line each; nothing when it does not pass alone."""
     names = os.path.join(tempfile.mkdtemp(), "files")
@@ -82,7 +88,7 @@ def program(asked, needs, plugins, env, python, cwd, root, args, log):
         index[name] = [len(blob), len(data)]
         blob += data
     keep = {k: v for k, v in env.items() if k in ("PYTHONWARNINGS", "CI", "MPLBACKEND")}
-    plan = {"argv": [*options, *args], "cwd": cwd, "path": [n for k, n in lines if k == "path" and inside(n)], "environ": {"HOME": "/home", "PATH": "/bin", **keep},
+    plan = {"asked": asked, "argv": [*options, *args], "cwd": cwd, "path": [n for k, n in lines if k == "path" and inside(n)], "environ": {"HOME": "/home", "PATH": "/bin", **keep},
             "size": len(blob), "files": index, "folders": [n for k, n in lines if k == "folder" and inside(n)] + [cwd, "/tmp", "/home"]}
     guest = open(os.path.join(HERE, "carrier", "guest.py"), encoding="utf-8").read()
     words, data = map(literal, shorter(bytes(blob)))
@@ -182,9 +188,9 @@ def main():
                 cwd = os.path.normpath(os.path.join(root, suite.get("dir", ".")))
                 python, args = os.path.join(venv, "bin", "python"), [a for a in suite["args"] if a.startswith("-")]
                 if plugins is None:
-                    plugins = unneeded(asked, env, python, cwd, args, log)
+                    plugins = unneeded(given(asked, cwd, root), env, python, cwd, args, log)
                     print("plugins left out where a test does not need them:", ", ".join(n for n, _ in plugins) or "none", flush=True)
-                text, why = program(asked, needs, plugins, env, python, cwd, root, args, log)
+                text, why = program(given(asked, cwd, root), needs, plugins, env, python, cwd, root, args, log)
                 if why:
                     row["no program"] = why
                     print(f"  {asked}: {why}", flush=True)
