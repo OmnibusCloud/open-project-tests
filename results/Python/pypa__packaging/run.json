@@ -1,0 +1,37 @@
+{
+ "repository": "pypa/packaging",
+ "commit": "6d717f61c220a9369ecfeb03a18e9d05d88ef8d0",
+ "suites": [
+  {
+   "name": "tests",
+   "python": "3.15",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.9
+    },
+    {
+     "step": "python 3.15",
+     "exit": 0,
+     "seconds": 0.8
+    },
+    {
+     "step": "install on 3.15",
+     "exit": 0,
+     "seconds": 1.0
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 26.8
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 117.6
+    }
+   ]
+  }
+ ]
+}

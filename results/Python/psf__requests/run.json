@@ -1,0 +1,37 @@
+{
+ "repository": "psf/requests",
+ "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+ "suites": [
+  {
+   "name": "tests",
+   "python": "3.14",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "python 3.14",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "install on 3.14",
+     "exit": 0,
+     "seconds": 0.9
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 78.3
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 79.0
+    }
+   ]
+  }
+ ]
+}

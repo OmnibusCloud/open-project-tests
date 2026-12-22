@@ -1,0 +1,37 @@
+{
+ "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+ "commit": "08bf7cb659675b8a5a7957904bc36315f0f798fe",
+ "suites": [
+  {
+   "name": "tests",
+   "python": "3.14",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 1.0
+    },
+    {
+     "step": "python 3.14",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "install on 3.14",
+     "exit": 0,
+     "seconds": 0.2
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 30.8
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 30.4
+    }
+   ]
+  }
+ ]
+}

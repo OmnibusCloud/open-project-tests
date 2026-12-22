@@ -1,0 +1,47 @@
+{
+ "repository": "yaml/pyyaml",
+ "commit": "a93e028b5f193cbd80e188f983fa2ff8d30c02f2",
+ "suites": [
+  {
+   "name": "tests",
+   "python": "3.14",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "before",
+     "exit": 0,
+     "seconds": 2.5
+    },
+    {
+     "step": "python 3.14",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "install on 3.14",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "install on 3.14",
+     "exit": 0,
+     "seconds": 8.6
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 4.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 6.2
+    }
+   ]
+  }
+ ]
+}

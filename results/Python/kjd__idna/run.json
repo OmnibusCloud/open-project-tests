@@ -1,0 +1,42 @@
+{
+ "repository": "kjd/idna",
+ "commit": "afd11ea4d4be2164a64a948dfc335f478495f864",
+ "suites": [
+  {
+   "name": "tests",
+   "python": "3.15",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "python 3.15",
+     "exit": 0,
+     "seconds": 1.0
+    },
+    {
+     "step": "install on 3.15",
+     "exit": 0,
+     "seconds": 0.7
+    },
+    {
+     "step": "install on 3.15",
+     "exit": 0,
+     "seconds": 0.8
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 11.5
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 15.9
+    }
+   ]
+  }
+ ]
+}

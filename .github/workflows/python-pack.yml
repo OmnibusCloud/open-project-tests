@@ -1,0 +1,67 @@
+name: Python tests in the sandbox's Python
+
+on:
+  workflow_dispatch:
+    inputs:
+      projects:
+        description: 'owner/name, several with a space between, or "all"'
+        required: true
+        default: all
+      draw:
+        default: '30'
+      of:
+        description: 'fits, or files'
+        default: fits
+
+permissions: {}   # a stranger's code runs here
+
+jobs:
+  which:
+    runs-on: ubuntu-latest
+    outputs:
+      projects: ${{ steps.which.outputs.projects }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - id: which
+        env:
+          ASKED: ${{ inputs.projects }}
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'P'
+          import json, os
+          known, asked = [k for k in json.load(open("projects/Python.json")) if os.path.isdir("results/Python/" + k.replace("/", "__"))], os.environ["ASKED"].split()
+          print("projects=" + json.dumps([{"name": k, "slug": k.replace("/", "__")} for k in known if asked == ["all"] or k in asked]))
+          P
+
+  pack:
+    needs: which
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        project: ${{ fromJSON(needs.which.outputs.projects) }}
+    name: ${{ matrix.project.name }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: The sandbox's Python, by its pinned hash
+        run: |
+          curl -sSfL -o /tmp/verify-wasm.zip https://github.com/OmnibusCloud/Controllers/releases/download/verify-v0.15.0/verify-wasm.zip
+          echo "8cf98ea1a36a99ac96b2b95d3c2f2e056864bc3c25a19acf6a602c2bf6bb67b2  /tmp/verify-wasm.zip" | sha256sum -c
+          mkdir -p /tmp/runtime && unzip -q /tmp/verify-wasm.zip 'python-3.14.6/*' -d /tmp/runtime && ls -R /tmp/runtime | head -20
+          pipx install -q uv && uv venv -q /tmp/tools && uv pip install -q --python /tmp/tools/bin/python wasmtime==48.0.0
+      - env:
+          PROJECT: ${{ matrix.project.name }}
+          DRAW: ${{ inputs.draw }}
+          OF: ${{ inputs.of }}
+        run: /tmp/tools/bin/python tools/python_pack.py "$PROJECT" results/Python /tmp/runtime packed --draw "$DRAW" --of "$OF"
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: packed-${{ matrix.project.slug }}
+          path: packed
+          retention-days: 14

@@ -1,0 +1,42 @@
+{
+ "repository": "jawah/charset_normalizer",
+ "commit": "0b45fe26ec06006533c4b038fe239a01957e9d71",
+ "suites": [
+  {
+   "name": "tests",
+   "python": "3.15",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.5
+    },
+    {
+     "step": "python 3.15",
+     "exit": 0,
+     "seconds": 0.8
+    },
+    {
+     "step": "install on 3.15",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "install on 3.15",
+     "exit": 0,
+     "seconds": 2.1
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 3.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 3.4
+    }
+   ]
+  }
+ ]
+}
