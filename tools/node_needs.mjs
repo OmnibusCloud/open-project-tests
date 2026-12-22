@@ -56,4 +56,6 @@ async function needs (name) {
 const found = {}
 for (const name of JSON.parse(fs.readFileSync(list, 'utf8'))) found[name] = await needs(name)
 fs.writeFileSync(out, JSON.stringify(found))
-console.log(`${Object.keys(found).length} test files, ${Object.values(found).filter(f => f.error).length} could not be followed`)
+const lost = Object.entries(found).filter(([, f]) => f.error)
+console.log(`${Object.keys(found).length} test files, ${lost.length} could not be followed`)
+for (const [name, f] of lost.slice(0, 5)) console.log(`${name}: ${f.error}`)

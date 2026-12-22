@@ -14,9 +14,15 @@ if (process.env.PROBE_MODE && !globalThis.__probe) start(process.env.PROBE_MODE,
 function start (mode, ROOT, OUT) {
   const TOOLS = new Set(['vitest', 'vite', 'vite-node', 'vite-plus', 'rolldown', 'rollup', 'esbuild', 'tinypool', 'tinyexec', 'mocha', 'ts-node', 'tsx', 'uvu', 'ubqtest', 'c8', 'nyc', 'typescript',
     'source-map-support', '@cspotcode/source-map-support', 'graceful-fs', 'v8-compile-cache', 'v8-compile-cache-lib', 'cross-env', 'pirates'])
+  const NODE_RUNNER = 'node:internal/test_runner/'
   const append = fs.appendFileSync, mkdir = fs.mkdirSync, slash = p => p.replace(/\\/g, '/')
   const out = path.join(OUT, `${process.pid}-${threads.threadId}.jsonl`)
-  const write = row => append(out, JSON.stringify(row) + '\n')
+  let busy = false           // while the probe itself works
+  function write (row) {
+    const was = busy
+    busy = true
+    try { append(out, JSON.stringify(row) + '\n') } finally { busy = was }
+  }
   const open = []          // the tests that run now; more than one only where a project runs them side by side
   const outside = new Set()  // what was written already of the work that belongs to no single test
   let loading = true       // until the last line of a test file ran: imports run before its first line
@@ -30,9 +36,10 @@ function start (mode, ROOT, OUT) {
   }
   function judgeNew (file) {
     if (/^node:internal\/(modules|main|bootstrap|process\/(esm|execution|pre))/.test(file)) return 'loader'
+    if (file.startsWith(NODE_RUNNER)) return 'tool'
     if (file.startsWith('node:')) return 'node'
     let name = slash(file.replace(/^file:\/\//, '').replace(/[?#].*$/, ''))
-    if (name === slash(__filename)) return 'probe'
+    if (name.startsWith(slash(__dirname) + '/')) return 'probe'
     const at = name.lastIndexOf('/node_modules/')
     if (at >= 0) {
       const parts = name.slice(at + 14).split('/')
@@ -54,25 +61,27 @@ function start (mode, ROOT, OUT) {
   }
   const relative = file => slash(file.replace(/^file:\/\//, '').replace(/[?#].*$/, '')).replace(slash(ROOT) + '/', '')
 
-  let busy = false
+  // Runners wrap these to follow the coverage into other processes: then the one below the runner asked.
+  const WRAPPED = new Set(['processes', 'threads', 'network'])
   function note (kind, what) {
     if (busy) return
     busy = true
     try {
-      const stack = frames(), asked = stack.map(judge).find(k => k !== 'node' && k !== 'probe')
-      if (asked === 'loader' || asked === 'tool' || (!asked && !open.length)) return
+      const stack = frames(), kinds = stack.map(judge).filter(k => k !== 'node' && k !== 'probe')
+      const asked = WRAPPED.has(kind) ? kinds.find(k => k !== 'tool') : kinds[0]
+      if (kinds.length ? !asked || asked === 'loader' || asked === 'tool' : !open.length) return
       what = typeof what === 'string' ? slash(what).replace(slash(ROOT) + '/', '').slice(0, 200) : String(what && what.href || what).slice(0, 200)
       if (open.length) {
         for (const test of open) {
           const known = test.touch[kind] || (test.touch[kind] = [])
           if (known.length < 5 && !known.includes(what)) known.push(what)
         }
-      } else shared({ kind, what }, stack)
+      } else shared({ kind, what, by: relative(stack.find(f => !['node', 'probe'].includes(judge(f))) || '') }, stack)
     } finally { busy = false }
   }
   function shared (row, stack) {
     const file = ofTestFile(stack)
-    row = { shared: file ? relative(file) : '*', while: loading ? 'load' : 'hooks', ...row }
+    row = { shared: file ? relative(file) : '*', while: loading && !stack.some(f => f.startsWith(NODE_RUNNER)) ? 'load' : 'hooks', ...row }
     const key = JSON.stringify(row)
     if (!outside.has(key) && outside.size < 20000) { outside.add(key); write(row) }
   }
@@ -186,7 +195,7 @@ function watch (note) {
     by('chance', 'crypto', Object.getPrototypeOf(globalThis.crypto), ['getRandomValues', 'randomUUID'])
     by('node', 'crypto.subtle', Object.getPrototypeOf(globalThis.crypto.subtle), Object.getOwnPropertyNames(Object.getPrototypeOf(globalThis.crypto.subtle)).filter(n => n !== 'constructor'))
   }
-  for (const n of ['zlib', 'vm', 'v8', 'async_hooks', 'readline', 'repl', 'inspector', 'trace_events', 'wasi']) {
+  for (const n of ['zlib', 'vm', 'v8', 'async_hooks', 'readline', 'repl', 'inspector']) {
     try { const module = require('node:' + n); by('node', n, module, all(module, /^crc32$/)) } catch {}
   }
   by('node', 'module', require('node:module'), ['createRequire', 'register', 'registerHooks', 'findPackageJSON'])
