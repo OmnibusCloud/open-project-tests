@@ -90,14 +90,14 @@ def run_project(repository, commit, source, project, out):
             return sorted(set(re.findall(r"could not compile `([^`]+)`", f.read().decode("utf-8", "replace"))))
 
     modules, apart, without = {}, {}, set()
-    for args in project["tests"]:
-        lost = built(args, WASM, modules)
-        # Noted apart: whether they build without the packages for tests alone that do not (a tool for benchmarks, mostly).
+    lost = {args: built(args, WASM, modules) for args in project["tests"]}
+    # Noted apart, and only after all is built as it is: whether they build without the packages for tests alone that do not (a tool for benchmarks, mostly).
+    for args, crates in lost.items():
         manifest = re.search(r"--manifest-path (\S+)", args)
-        of_tests = [x for x in lost if subprocess.run(["cargo", "remove", "--dev", x, *(["--manifest-path", manifest[1]] if manifest else [])], cwd=root, env=clean, capture_output=True).returncode == 0]
-        if of_tests:
-            without.update(of_tests)
-            built(args, WASM + " without " + " ".join(of_tests), apart)
+        of_tests = [x for x in crates if subprocess.run(["cargo", "remove", "--dev", x, *(["--manifest-path", manifest[1]] if manifest else [])], cwd=root, env=clean, capture_output=True).returncode == 0]
+        without.update(of_tests)
+        if crates and without:
+            built(args, WASM + " without " + " ".join(sorted(without)), apart)
     done["modules"] = [{"package": p, "target": t, "bytes": [os.path.getsize(m) for m in ms]} for (p, t), ms in sorted(modules.items())]
 
     table = rust_functions.functions(root)

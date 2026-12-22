@@ -2,7 +2,7 @@
  "dtolnay/syn": {"rust": "nightly", "components": "-c rustc-dev", "tests": ["--all-features --release --tests"]},
  "rust-lang/hashbrown": {"tests": ["", "--features rustc-internal-api,serde,rayon"]},
  "rust-random/getrandom": {"tests": ["--features=std,sys_rng"]},
- "rust-random/rand": {"tests": ["--all-features"]},
+ "rust-random/rand": {"rust": "nightly", "tests": ["--all-features"]},
  "bitflags/bitflags": {"tests": ["--all-features"]},
  "marshallpierce/rust-base64": {"tests": [""]},
  "dtolnay/thiserror": {"tests": ["--workspace --exclude thiserror_no_std_test", "--manifest-path tests/no-std/Cargo.toml"]},
