@@ -43,6 +43,11 @@ const carry = runner => ({
     build.onLoad({ filter: /.*/, namespace: 'required' }, a => ({ contents: `import * as all from ${JSON.stringify(a.path)}; module.exports = all.default ?? all`, resolveDir: root }))
     build.onLoad({ filter: /.*/, namespace: 'absent' }, a => ({ contents: `module.exports = new Proxy({}, { get: (_, name) => { if (typeof name === 'string' && name !== '__esModule') throw new Error('${a.path} is not in the sandbox: ' + name) } })` }))
     build.onLoad({ filter: /\.(css|scss|sass|less|svg|png|jpe?g|gif|webp|woff2?|ttf|eot|ico)$/ }, () => ({ contents: '' }))
+    // A runner's limit of time says how fast its machine is. Here the sandbox's fuel is the limit.
+    build.onLoad({ filter: /@vitest[\\/]runner[\\/]dist[\\/].*\.js$/ }, async a => {
+      const text = await fs.promises.readFile(a.path, 'utf8')
+      return { contents: text.replace(/(function withTimeout\(fn, timeout[^{]*\{)/, '$1 return fn;') }
+    })
     // A file is told the place it would have in the project.
     build.onLoad({ filter: /\.[cm]?[jt]sx?$/ }, async a => {
       const inside = path.relative(root, a.path).split(path.sep).join('/')

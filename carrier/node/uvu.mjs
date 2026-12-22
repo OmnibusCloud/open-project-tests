@@ -20,5 +20,7 @@ export const test = suite()
 export const exec = async () => ({ errors: false, done: 0, total: 0, skips: 0 })
 export function go (file) {
   for (const [mine, f, given] of begun) f(mine, ...given)
-  return run(asked(), { joined: n => [file, ...n].join(' > '), given: t => [t.suite.context] })
+  // Some of its versions name a suite without a title by its file.
+  const name = asked(), twice = `${file} > ${file} > `
+  return run(name.startsWith(twice) ? name.slice(file.length + 3) : name, { joined: n => [file, ...n].join(' > '), given: t => [t.suite.context] })
 }

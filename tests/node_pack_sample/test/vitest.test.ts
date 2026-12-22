@@ -22,6 +22,7 @@ describe('cases', () => {
   it('a wrong snapshot', () => { expect('other').toMatchSnapshot() })
   it('counts', () => { expect.assertions(1); expect(1).toBe(1) })
   it('counts wrong', () => { expect.assertions(2); expect(1).toBe(1) })
+  it('slow', { timeout: 1 }, async () => { await new Promise(resolve => setTimeout(resolve, 50)); expect(1).toBe(1) })
   it('same', () => { expect(1).toBe(1) })
   it('same', () => { expect(1).toBe(2) })
 })

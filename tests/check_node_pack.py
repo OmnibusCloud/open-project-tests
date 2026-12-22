@@ -9,11 +9,11 @@ import node_pack, sandbox
 
 GOOD, BAD = ["adds", "waits", "bytes", "web", "its place"], ["wrong", "throws later", "reads"]
 RUNNERS = {   # runner -> (its file, how it joins names, tests that pass, tests that must not)
-    "vitest": ("test/vitest.test.ts", "cases > ", GOOD + ["another name", "1 and 2", "hook", "spies", "a clock", "a snapshot in line", "a snapshot", "counts", "same"], BAD + ["2 and 5", "a wrong snapshot in line", "a wrong snapshot", "counts wrong", "same #2"]),
+    "vitest": ("test/vitest.test.ts", "cases > ", GOOD + ["another name", "1 and 2", "hook", "spies", "a clock", "a snapshot in line", "a snapshot", "counts", "slow", "same"], BAD + ["2 and 5", "a wrong snapshot in line", "a wrong snapshot", "counts wrong", "same #2"]),
     "mocha": ("test/mocha.spec.ts", "cases ", GOOD + ["hook", "calls back", "same"], BAD + ["calls back wrong", "same #2"]),
     "node:test": ("test/node.test.mjs", "cases > ", GOOD + ["hook", "same", "<around > inside"], BAD + ["same #2", "<around > inside wrong"]),
-    "uvu": ("test/uvu.test.ts", "", GOOD + ["same", "second > hook"], BAD + ["same #2"]),
-    "ubq": ("test/ubq.test.ts", "cases > ", GOOD + ["hook", "spies"], BAD + ["nothing said"]),
+    "uvu": ("test/uvu.test.ts", "", GOOD + ["same", "second > hook", "test/uvu.test.ts > adds"], BAD + ["same #2", "test/uvu.test.ts > wrong"]),
+    "ubq": ("test/ubq.test.ts", "cases > ", GOOD + ["hook", "spies", "slow"], BAD + ["nothing said"]),
 }
 work = tempfile.mkdtemp()
 root, log, steps = os.path.join(work, "project"), os.path.join(work, "log.txt"), []
@@ -27,7 +27,7 @@ for (runner, (file, above, good, bad)), program in zip(RUNNERS.items(), programs
         print("WRONG", runner, program["error"], open(log, encoding="utf-8", errors="replace").read()[-1500:])
         continue
     for name, must in [(n, True) for n in good] + [(n, False) for n in bad + ["not there"]]:
-        row, task = node_pack.tried(0, {"id": f"{file} > " + (name[1:] if name[0] == "<" else above + name), "place": "0/21" if name == "another name" else "0/0"}, program, quickjs)
+        row, task = node_pack.tried(0, {"id": f"{file} > " + (name[1:] if name[0] == "<" else above + name), "place": "0/22" if name == "another name" else "0/0"}, program, quickjs)
         count += 1
         if row["passed"] != must:
             wrong += 1

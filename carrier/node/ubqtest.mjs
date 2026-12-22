@@ -1,5 +1,5 @@
 // ubq itself, given the one test: its own code runs it and tells how it ended.
-import { place } from './ubqtest_place.mjs'
+import { LONG, place } from './ubqtest_place.mjs'
 import { subscribe } from 'node:diagnostics_channel'
 import * as own from 'ubqtest-itself'
 import { asked, failed, passed, which } from './answer.mjs'
@@ -8,7 +8,7 @@ const [plain, number] = which(asked())
 const path = []
 let seen = 0, file = ''
 export const describe = (title, ...rest) => { path.push(title); try { return own.describe(title, ...rest) } finally { path.pop() } }
-export const test = (title, ...rest) => { if ([file, ...path, title].join(' > ') === plain && ++seen === number) own.test(title, ...rest) }
+export const test = (title, ...rest) => { if ([file, ...path, title].join(' > ') === plain && ++seen === number) own.test(title, { ...rest.find(x => typeof x === 'object'), timeout: LONG }, rest.find(x => typeof x === 'function')) }
 subscribe('ubq.event', e => {
   if (e.type !== 'test-end') return
   if (e.status === 'pass') passed()
