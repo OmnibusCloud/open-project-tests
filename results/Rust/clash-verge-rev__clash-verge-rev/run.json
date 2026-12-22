@@ -1,0 +1,120 @@
+{
+ "repository": "clash-verge-rev/clash-verge-rev",
+ "commit": "4b166841bee3f025f509452c70fdce702b39c449",
+ "language": "Rust",
+ "rust": "stable",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.9
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 4.5
+    },
+    {
+     "step": "before: sudo apt-get update -q && sudo apt-get install -y -q libxslt1.1 libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev patchelf",
+     "exit": 0,
+     "seconds": 29.2
+    },
+    {
+     "step": "outcomes: --workspace",
+     "exit": 101,
+     "seconds": 199.2
+    },
+    {
+     "step": "touch: --workspace",
+     "exit": 101,
+     "seconds": 197.7
+    },
+    {
+     "step": "build for wasm32-wasip1: --workspace",
+     "exit": 101
+    },
+    {
+     "step": "build for wasm32-wasip1 without criterion proptest tokio tokio-rustls: --workspace",
+     "exit": 101
+    }
+   ]
+  }
+ ],
+ "doctests": 0,
+ "does not compile for the sandbox": [
+  "aws-lc-sys",
+  "clash-verge",
+  "gethostname",
+  "network-interface",
+  "open",
+  "os_pipe",
+  "shared_child",
+  "socket2",
+  "tao",
+  "tokio",
+  "wait-timeout",
+  "wry",
+  "zstd-sys"
+ ],
+ "modules": [
+  {
+   "package": "clash-verge-dns-policy",
+   "target": "clash_verge_dns_policy",
+   "bytes": [
+    676608
+   ]
+  },
+  {
+   "package": "clash-verge-i18n",
+   "target": "clash_verge_i18n",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "clash-verge-logging",
+   "target": "clash_verge_logging",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "clash-verge-profile",
+   "target": "clash_verge_profile",
+   "bytes": [
+    786488
+   ]
+  },
+  {
+   "package": "clash-verge-proxy-view",
+   "target": "clash_verge_proxy_view",
+   "bytes": [
+    666499
+   ]
+  },
+  {
+   "package": "clash-verge-signal",
+   "target": "clash_verge_signal",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "clash-verge-subscription",
+   "target": "clash_verge_subscription",
+   "bytes": [
+    1022289
+   ]
+  },
+  {
+   "package": "clash-verge-subscription",
+   "target": "masking",
+   "bytes": [
+    407715
+   ]
+  }
+ ]
+}
