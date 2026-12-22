@@ -11,9 +11,9 @@ at = lambda *names: os.path.join(work, *names)
 place = at("tasks", "Rust", "a__b")
 os.makedirs(place)
 with open(os.path.join(place, "tasks.jsonl"), "w", encoding="utf-8") as f:
-    for i in (0, 2, 3):
+    for i in (0, 1, 2, 3):
         f.write(json.dumps({"index": i, "runtime": "wasi"}) + "\n")
-systems.keep(os.path.join(place, "tried.json"), [{"id": n, "passed": n != "no"} for n in ("one", "no", "two", "three")])
+systems.keep(os.path.join(place, "tried.json"), [{"id": "one", "passed": True}, {"id": "no", "no program": "too large"}, {"id": "two", "passed": True}, {"id": "three", "passed": True}])
 wrong, state = [], {}
 
 

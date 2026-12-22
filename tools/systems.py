@@ -44,7 +44,7 @@ def make(folder, taskset, state, most):
                 task = json.loads(line)
                 test = tried[task["index"]]
                 key = f"{language} | {project} | {test.get('suite', 'tests')} | {test['id']}"
-                if not test["passed"] or not lacks(state.get(key, {})):
+                if not test.get("passed") or not lacks(state.get(key, {})):
                     continue
                 task["index"] = len(keys)
                 text = json.dumps(task) + "\n"
