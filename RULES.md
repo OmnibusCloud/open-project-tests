@@ -171,5 +171,6 @@ numbers were known when this was written.
 - **The measure of a project** is the functions entered by the tests that may fit, times the share of the drawn tests that fit, out of all that passing tests enter. This is the
   careful side: a function that many tests enter needs only one of them. The interval is Wilson's, 95%, of that share. Where every test that may fit was run, the functions are those of the
   tests that fit, and nothing is estimated.
-- **A project whose tests enter no function with a branch** has no share. The median is given without such projects, and with them counted as none.
+- **A project without tests, or that does not run,** stays in the count (section 2) and counts as none. One whose tests pass and enter no function with a branch has no share: the
+  median is given without it, and with it counted as none.
 - **A test runs in the sandbox's own runtime on one system first.** Only what passes there goes on to Windows, Linux and macOS; what does not pass there does not fit.

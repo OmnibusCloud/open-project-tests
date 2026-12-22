@@ -48,7 +48,7 @@ def project(folder, drawn):
         low = high = by = len(sure)
     else:
         by, (low, high) = passed / ran * len(fitting), (s * len(fitting) for s in interval(passed, ran))
-    share = lambda n: n / of if of else None
+    share = lambda n: n / of if of else None if counted else 0.0   # without tests it stays in the count, as none
     return dict(row, tried=ran, fit=passed, measure=share(by), **{"from": share(low), "to": share(high)})
 
 
