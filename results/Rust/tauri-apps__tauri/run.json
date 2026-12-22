@@ -1,0 +1,126 @@
+{
+ "repository": "tauri-apps/tauri",
+ "commit": "58698d1102a6e7e64a529fd395391ea488bec268",
+ "language": "Rust",
+ "rust": "stable",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 1.4
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 4.5
+    },
+    {
+     "step": "before: sudo apt-get update -q && sudo apt-get install -y -q libgtk-3-dev libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev",
+     "exit": 0,
+     "seconds": 35.6
+    },
+    {
+     "step": "outcomes: --manifest-path crates/tauri-utils/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 80.4
+    },
+    {
+     "step": "outcomes: --manifest-path crates/tests/acl/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 21.3
+    },
+    {
+     "step": "outcomes: --manifest-path crates/tauri/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 112.0
+    },
+    {
+     "step": "outcomes: --manifest-path crates/tauri-runtime-wry/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 43.9
+    },
+    {
+     "step": "outcomes: --manifest-path crates/tauri-bundler/Cargo.toml",
+     "exit": 0,
+     "seconds": 57.8
+    },
+    {
+     "step": "outcomes: --manifest-path crates/tauri-cli/Cargo.toml",
+     "exit": 0,
+     "seconds": 121.1
+    },
+    {
+     "step": "touch: --manifest-path crates/tauri-utils/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 91.2
+    },
+    {
+     "step": "touch: --manifest-path crates/tests/acl/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 23.9
+    },
+    {
+     "step": "touch: --manifest-path crates/tauri/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 191.2
+    },
+    {
+     "step": "touch: --manifest-path crates/tauri-runtime-wry/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 46.2
+    },
+    {
+     "step": "touch: --manifest-path crates/tauri-bundler/Cargo.toml",
+     "exit": 0,
+     "seconds": 61.9
+    },
+    {
+     "step": "touch: --manifest-path crates/tauri-cli/Cargo.toml",
+     "exit": 0,
+     "seconds": 189.0
+    },
+    {
+     "step": "build for wasm32-wasip1: --manifest-path crates/tauri-utils/Cargo.toml --all-features",
+     "exit": 101
+    },
+    {
+     "step": "build for wasm32-wasip1: --manifest-path crates/tests/acl/Cargo.toml --all-features",
+     "exit": 0
+    },
+    {
+     "step": "build for wasm32-wasip1: --manifest-path crates/tauri/Cargo.toml --all-features",
+     "exit": 101
+    },
+    {
+     "step": "build for wasm32-wasip1 without tokio: --manifest-path crates/tauri/Cargo.toml --all-features",
+     "exit": 101
+    },
+    {
+     "step": "build for wasm32-wasip1: --manifest-path crates/tauri-runtime-wry/Cargo.toml --all-features",
+     "exit": 101
+    },
+    {
+     "step": "build for wasm32-wasip1: --manifest-path crates/tauri-bundler/Cargo.toml",
+     "exit": 101
+    },
+    {
+     "step": "build for wasm32-wasip1: --manifest-path crates/tauri-cli/Cargo.toml",
+     "exit": 101
+    }
+   ]
+  }
+ ],
+ "doctests": 144,
+ "modules": [
+  {
+   "package": "acl-tests",
+   "target": "acl_tests",
+   "bytes": [
+    3369141
+   ]
+  }
+ ]
+}
