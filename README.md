@@ -14,19 +14,20 @@ This repository counts them for twelve projects each in Python, TypeScript and R
 | The lists and the thirty-six projects | done: [`lists`](lists), [`picks`](picks), with everything that was passed over and why |
 | The projects' own tests, what each touches and the functions it enters | Python: done, [`results/Python`](results/Python). TypeScript: done, [`results/TypeScript`](results/TypeScript). Rust: done, [`results/Rust`](results/Rust) |
 | Thirty tests of each project in the sandbox's own runtime, on one system | Python: done, [`results/Python-sandbox`](results/Python-sandbox). TypeScript: done, [`results/TypeScript-sandbox`](results/TypeScript-sandbox). Rust: every test that may fit was run, the numbers are in `results/Rust` |
-| The same tests in the sandbox on Windows, Linux and macOS | begun: 13 of 584, of which 12 pass on Windows and on macOS and rand's is refused (RULES.md, section 7) |
+| The same tests in Verify's sandbox on Windows, Linux and macOS | done, [`results/three-systems.json`](results/three-systems.json): 555 of 584 pass on all three, each with the same fuel to the unit. The other 29 are rand's, whose program Verify refuses (RULES.md, section 7) |
 
-The measure so far: of the functions with a branch that a project's passing tests enter, the share entered by tests that fit the sandbox. The median of the twelve,
-before the three systems (`python tools/fits.py <language>` gives every project, with its interval):
+The result: of the functions with a branch that a project's passing tests enter, the share entered by tests that fit the sandbox on all three systems. The median of the
+twelve (`python tools/fits.py <language>` gives every project, with its interval):
 
 | | All twelve | The eight by downloads | The four by stars |
 |---|---|---|---|
 | Python | 25% | 22% | 29% |
 | TypeScript | 67% | 86% | 44% |
-| Rust | 12% | 75% | 6% |
+| Rust | 0% | 0% | 6% |
 
-Rust's is the median of the eleven projects with a share: thiserror's tests enter no function with a branch. Counted as none, it brings the twelve to 6% and the eight
-to 38%. The eight are far apart: four at 75% or more, three at 0%.
+Rust's is the median of the eleven projects with a share: thiserror's tests enter no function with a branch. The projects are far apart: four stand at 73% or more, one at
+12% and six at 0%. The sixth is rand: all its tests pass in the sandbox's runtime, and Verify takes no program with a function as large as its largest. Before that step rand
+stood at 100%, and Rust at 12% for the twelve and 75% for the eight. For Python and TypeScript the three systems changed nothing.
 
 **Noted apart, Python with stand-ins:** the same tests, with `zlib`, `ssl` and the missing names of sockets brought along by the test's own program (`carrier/python`; RULES.md,
 section 7), give 48% for the twelve, 57% for the eight and 29% for the four. requests goes from 0% to 70%, nothing else moves: cryptography, markitdown and urllib3's tests need compiled

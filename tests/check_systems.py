@@ -4,7 +4,7 @@
 import json, os, sys, tempfile
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, "tools"))
-import systems
+import fits, systems
 
 work = tempfile.mkdtemp()
 at = lambda *names: os.path.join(work, *names)
@@ -43,5 +43,18 @@ run("second", ["Pass", "NoResult"], ("macos-arm64", {0: 5}), ("windows-x64", {1:
 expect("after the second", {k.split(" | ")[-1]: systems.lacks(s) for k, s in state.items()}, {"one": [], "two": [], "three": ["windows", "macos"]})
 expect("the third taskset", asked("third"), ["three"])
 systems.look(state)
+
+# The measure: a share of the drawn tests that did not pass on all three takes the same share of it, and one that still lacks a system is no number yet.
+os.makedirs(at("results"))
+fits.HERE = work
+systems.keep(at("results", "three-systems.json"), state)
+try:
+    expect("a test that lacks a system", fits.on_three_systems(), "an error")
+except SystemExit as told:
+    expect("a test that lacks a system", str(told), "Rust | a__b | tests | three: not run yet on windows, macos")
+systems.keep(at("results", "three-systems.json"), {k: s for k, s in state.items() if not k.endswith("three")})
+expect("a project's drawn tests on three systems", fits.on_three_systems(), {("Rust", "a__b"): (2, 1)})
+whole = lambda *verify: fits.project(os.path.join(HERE, "results", "Rust", "rust-random__rand"), "", False, *verify)["measure"]
+expect("the measure of rand without Verify, with half and with none of its tests", [whole(), whole((29, 29)), whole((2, 1)), whole((29, 0))], [1.0, 1.0, 0.5, 0.0])
 print("all as expected" if not wrong else f"{len(wrong)} WRONG")
 sys.exit(bool(wrong))

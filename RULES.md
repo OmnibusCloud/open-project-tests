@@ -209,3 +209,13 @@ signed before it: 25%.
 - **What is run:** the same thirty tests of each project, by the same draw. A test that does not pass as before is tried once more with the stand-ins, and with an empty module in the place of any
   other that is missing.
 - **What it says and does not say:** how far Python would come if a task brought these three with it. It takes no part in the medians of the result.
+
+**2026-12-22, 14:36 UTC, after the runs in Verify.** What came of it, and how the tests came to all three systems. Nothing in what counts was changed on the way.
+
+- **555 of the 584 drawn tests that had passed on one system pass on all three,** in every run, with the same fuel to the unit. The other 29 are rand's and stand in the one program that is refused.
+  By the rule above they do not fit, and rand goes from 100% to 0%.
+- **How they came there.** One machine of the seven has macOS, and which machines a task goes to is Verify's to say. A test that lacked a system went into the next taskset, as the note before
+  the runs has it. From the seventh taskset on it stood there several times over, as often as filled the taskset up: a copy is a task of its own, so more machines take one. A test counts once however
+  often it ran, and one failure among its copies would have been a failure of the test. There was none.
+- **What rand's refusal says.** It is of the program cargo makes of all its tests together, for size and with nothing left out. Whether another way of building it passes was not tried: the packing was
+  fixed before the run.
