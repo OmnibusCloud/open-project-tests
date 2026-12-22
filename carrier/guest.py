@@ -9,9 +9,8 @@ import os
 import posixpath
 import stat as modes
 import sys
-import types
 
-PLAN = "@PLAN@"  # argv, cwd, path, environ, and files: name -> [offset, length]
+PLAN = "@PLAN@"  # argv, cwd, path, environ, folders, size, and files: name -> [offset, length]
 DATA = b"@DATA@"  # all files one after another, not compressed: the sandbox's Python has no zlib
 
 plan = json.loads(PLAN)
@@ -271,11 +270,6 @@ def put_in():
     sys.meta_path.append(Finder)
     os.environ.clear()
     os.environ.update(plan["environ"])
-    for missing in plan["stubs"]:
-        try:
-            __import__(missing)
-        except ImportError:
-            sys.modules[missing] = types.ModuleType(missing)
 
 
 class Told:

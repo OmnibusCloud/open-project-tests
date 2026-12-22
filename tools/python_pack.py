@@ -9,7 +9,7 @@ import argparse, json, os, random, shutil, sys, tempfile, time
 from python_look import read, why_not
 from python_run import HERE, INSTALL_S, WORK, step
 SEED, VERSION, FUEL, MEMORY, OF_A_TASK = 20261218, "3.14", 240_000_000_000, 2 << 30, 8_000_000
-STUBS = ("_ctypes", "fcntl", "termios", "resource", "pwd", "grp", "_posixsubprocess", "readline")
+UNASKED = {"hypothesis": "hypothesispytest"}   # plugins that pytest loads by itself, by package: they stay out of a program whose test does not need the package
 
 
 def candidates(folder, suite, which):
@@ -20,16 +20,21 @@ def candidates(folder, suite, which):
         if t["outcome"] == "passed" == ends.get(t["id"]):
             reasons = why_not(t)
             if not reasons if which == "fits" else reasons and set(reasons) <= {"read", "written"}:
-                yield t["id"]
+                yield t["id"], tuple(t["needs"] + t["may need"])
 
 
-def program(asked, env, python, cwd, root, args, log):
+def program(asked, needs, env, python, cwd, root, args, log):
     """(the program, why there is none)"""
     names = os.path.join(tempfile.mkdtemp(), "files")
     env = dict(env, FILES_OF_OUT=names, PYTHONPYCACHEPREFIX=os.path.join(tempfile.mkdtemp(), "none"), PYTHONDONTWRITEBYTECODE="1")
     steps = []
     options = ["-p", "no:cacheprovider", "-p", "no:faulthandler", "--capture=sys", "--assert=plain"]
-    if not step(steps, "files of", [python, os.path.join(HERE, "carrier", "files_of.py"), *options, *args, asked], 600, log, cwd=cwd, env=env):
+    unasked = [x for package, plugin in UNASKED.items() if package not in needs for x in ("-p", "no:" + plugin)]
+    for left_out in ([*options, *unasked], options):
+        if step(steps, "files of", [python, os.path.join(HERE, "carrier", "files_of.py"), *left_out, *args, asked], 600, log, cwd=cwd, env=env):
+            options = left_out
+            break
+    else:
         return None, "does not pass alone on " + VERSION
     lines = [x.rstrip("\n").split("\t") for x in open(names, encoding="utf-8")]
     ours = (root + os.sep, env["VIRTUAL_ENV"] + os.sep)
@@ -42,7 +47,7 @@ def program(asked, env, python, cwd, root, args, log):
         blob += data
     keep = {k: v for k, v in env.items() if k in ("PYTHONWARNINGS", "CI", "MPLBACKEND")}
     plan = {"argv": [*options, *args], "cwd": cwd, "path": [n for k, n in lines if k == "path" and inside(n)], "environ": {"HOME": "/home", "PATH": "/bin", "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "", **keep},
-            "size": len(blob), "files": index, "folders": [n for k, n in lines if k == "folder" and inside(n)] + [cwd, "/tmp", "/home"], "stubs": STUBS}
+            "size": len(blob), "files": index, "folders": [n for k, n in lines if k == "folder" and inside(n)] + [cwd, "/tmp", "/home"]}
     plan["environ"].pop("PYTEST_DISABLE_PLUGIN_AUTOLOAD")
     guest = open(os.path.join(HERE, "carrier", "guest.py"), encoding="utf-8").read()
     text = guest.replace('"@PLAN@"', repr(json.dumps(plan))).replace('b"@DATA@"', repr(bytes(blob)))
@@ -101,7 +106,7 @@ def main():
     folder = os.path.join(os.path.abspath(o.results), o.repository.replace("/", "__"))
     about = next(p for p in json.load(open(os.path.join(HERE, "picks", "Python.json"), encoding="utf-8"))["taken"] if p["repository"] == o.repository)
     suites = {s.get("name", "tests"): s for s in json.load(open(os.path.join(HERE, "projects", "Python.json"), encoding="utf-8"))[o.repository]}
-    all_ = sorted((name, t) for name in suites for t in candidates(folder, name, o.of))
+    all_ = sorted((name, *t) for name in suites for t in candidates(folder, name, o.of))
     drawn = sorted(random.Random(SEED).sample(all_, min(o.draw, len(all_))))
     print(f"{o.repository}: {len(drawn)} drawn of {len(all_)}", flush=True)
     root, steps, tried, sandbox = os.path.join(WORK, "code"), [], [], Sandbox(o.runtime)
@@ -113,14 +118,14 @@ def main():
     if not step(steps, "fetch", fetch, INSTALL_S, log, cwd=root):
         sys.exit("no code")
     with open(os.path.join(out, "tasks.jsonl"), "w", encoding="utf-8", newline="\n") as tasks:
-        for name in dict.fromkeys(n for n, _ in drawn):
+        for name in dict.fromkeys(n for n, *_ in drawn):
             suite, venv = suites[name], os.path.join(WORK, f"venv-{name}")
             env = dict(clean, VIRTUAL_ENV=venv, PATH=os.path.join(venv, "bin") + os.pathsep + clean["PATH"], **suite.get("env", {}))
             good = all(step(steps, "before", c, INSTALL_S, log, cwd=root) for c in suite.get("before", ()))
             good = good and step(steps, "python", f"uv venv -q --python {VERSION} {venv}", 600, log, cwd=root, env=env)
             for command in suite["install"]:
                 good = good and step(steps, "install", command, INSTALL_S, log, cwd=os.path.join(root, suite.get("install in", ".")), env=env)
-            for asked in [t for n, t in drawn if n == name]:
+            for asked, needs in [x[1:] for x in drawn if x[0] == name]:
                 row = {"suite": name, "id": asked}
                 tried.append(row)
                 if not good:
@@ -128,7 +133,7 @@ def main():
                     continue
                 cwd = os.path.normpath(os.path.join(root, suite.get("dir", ".")))
                 rootdir = os.path.normpath(os.path.join(cwd, "."))
-                text, why = program(asked, env, os.path.join(venv, "bin", "python"), rootdir, root, [a for a in suite["args"] if a.startswith("-")], log)
+                text, why = program(asked, needs, env, os.path.join(venv, "bin", "python"), rootdir, root, [a for a in suite["args"] if a.startswith("-")], log)
                 if why:
                     row["no program"] = why
                     print(f"  {asked}: {why}", flush=True)
