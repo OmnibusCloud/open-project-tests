@@ -68,7 +68,7 @@ class Sandbox:
         wasi = w.WasiConfig()
         wasi.argv = ["python.wasm", "-P", "-B", "-c", text, *args]
         wasi.env = [("PYTHONHOME", "/"), ("PYTHONHASHSEED", "0"), ("PYTHONDONTWRITEBYTECODE", "1"), ("PYTHONUNBUFFERED", "1")]
-        wasi.preopen_dir(self.runtime, "/", w.DirPerms.READ_ONLY, w.FilePerms.READ_ONLY)
+        wasi.preopen_dir(self.runtime, "/", False)
         wasi.stdout_file, wasi.stderr_file = out, err
         store = w.Store(self.engine)
         store.set_limits(memory_size=MEMORY)
