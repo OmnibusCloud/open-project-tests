@@ -143,4 +143,5 @@ no code and no test. Section 4 leaves these open:
 
 **2026-12-22, after four Rust projects were tried and before the other eight.** Seen before this note: getrandom and bitflags build for the sandbox and all but one test
 of each may fit; hashbrown does not build, for its `criterion`, a tool for benchmarks no test needs, refuses the target. By the note above it has none that may fit, and that
-stands. **Noted apart, outside the result:** whether the tests build and pass there without the packages for tests alone that do not compile for the target.
+stands. **Noted apart, outside the result:** whether the tests build and pass there without the packages for tests alone that do not compile for the target, or that need
+such a package in their turn.

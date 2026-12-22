@@ -88,15 +88,18 @@ def run_project(repository, commit, source, project, out):
         leave()
         with open(log, "rb") as f:
             f.seek(begin)
-            return sorted(set(re.findall(r"could not compile `([^`]+)`", f.read().decode("utf-8", "replace"))))
+            text = f.read().decode("utf-8", "replace")
+        return sorted(set(re.findall(r"could not compile `([^`]+)`", text) + re.findall(r"custom build command for `([^` ]+)", text)))
 
     modules, apart, without = {}, {}, set()
     lost = {args: built(args, WASM, modules) for args in project["tests"]}
-    # Noted apart, and only after all is built as it is: whether they build without the packages for tests alone that do not (a tool for benchmarks, mostly).
+    done["does not compile for the sandbox"] = sorted({x for crates in lost.values() for x in crates})
+    # Noted apart, and only after all is built as it is: whether they build without the packages for tests alone that do not, or that bring one that does not.
     for args, crates in lost.items():
         manifest = re.search(r"--manifest-path (\S+)", args)
-        of_tests = [x for x in crates if subprocess.run(["cargo", "remove", "--dev", x, *(["--manifest-path", manifest[1]] if manifest else [])], cwd=root, env=clean, capture_output=True).returncode == 0]
-        without.update(of_tests)
+        for member, package in (for_tests_only(crates, root, clean, manifest[1] if manifest else None) if crates else ()):
+            if subprocess.run(["cargo", "remove", "--dev", package, "--manifest-path", member], cwd=root, env=clean, capture_output=True).returncode == 0:
+                without.add(package)
         if crates and without:
             built(args, WASM + " without " + " ".join(sorted(without)), apart)
     done["modules"] = [{"package": p, "target": t, "bytes": [os.path.getsize(m) for m in ms]} for (p, t), ms in sorted(modules.items())]
@@ -125,6 +128,29 @@ def run_project(repository, commit, source, project, out):
     write(os.path.join(out, "tests.touch.jsonl.gz"), {"mode": "touch", "rust": toolchain, "functions": [[f, first, name, True] for f, first, _, name in table], "packages": {}}, unique(rows))
     leave()
     print(f"{len(unique(plain))} tests, {len(unique(rows))} watched, {sum(1 for r in unique(rows) if r['module'])} of them build for the sandbox, {sum(1 for r in unique(rows) if r.get('tried', {}).get('passed'))} pass there, {sum(1 for r in unique(rows) if r.get('apart', {}).get('tried', {}).get('passed'))} more without {', '.join(sorted(without)) or 'nothing'}; {len(table)} functions with a branch", flush=True)
+
+
+def for_tests_only(crates, root, env, manifest):
+    """(manifest of a package, a package only its tests ask for) wherever that one is, or needs in turn, a crate that does not compile."""
+    said = subprocess.run(["cargo", "metadata", "--format-version", "1", "--all-features", *(["--manifest-path", manifest] if manifest else [])], cwd=root, env=env, capture_output=True, text=True, errors="replace")
+    if said.returncode != 0:
+        return []
+    all_ = json.loads(said.stdout)
+    packages, nodes, found = {p["id"]: p for p in all_["packages"]}, {n["id"]: n for n in all_["resolve"]["nodes"]}, []
+    for member in all_["workspace_members"]:
+        for dep in nodes[member]["deps"]:
+            if any(k["kind"] != "dev" for k in dep["dep_kinds"]):
+                continue
+            seen, more = {dep["pkg"]}, [dep["pkg"]]
+            while more:
+                for inner in nodes[more.pop()]["deps"]:
+                    if inner["pkg"] not in seen and any(k["kind"] != "dev" for k in inner["dep_kinds"]):
+                        seen.add(inner["pkg"])
+                        more.append(inner["pkg"])
+            if any(packages[i]["name"] in crates for i in seen):
+                named = next((d for d in packages[member]["dependencies"] if d["name"] == packages[dep["pkg"]]["name"] and d["kind"] == "dev"), None)
+                found.append((packages[member]["manifest_path"], (named or {}).get("rename") or packages[dep["pkg"]]["name"]))
+    return found
 
 
 class Trial:
