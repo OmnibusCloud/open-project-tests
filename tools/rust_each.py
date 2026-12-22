@@ -35,14 +35,19 @@ def run_all(binary, env):
 
 def touched(trace, binary, root, own):
     """kind -> up to five examples, from what strace wrote."""
-    touch, threads, execs = {}, 0, 0
+    touch, threads = {}, 0
 
     def note(kind, what):
         known = touch.setdefault(kind, [])
         what = what.replace(root + "/", "")[:200]
         if len(known) < 5 and what not in known:
             known.append(what)
-    for line in open(trace, encoding="utf-8", errors="replace"):
+    lines = open(trace, encoding="utf-8", errors="replace").read().splitlines()
+    # What comes before the harness starts the test's thread is the loader's and the harness's own.
+    begin = next((i for i, line in enumerate(lines) if "CLONE_THREAD" in line), None)
+    if begin is None:
+        note("unwatched", "the test has no thread of its own")
+    for line in lines[begin or 0:]:
         found = CALL.match(line)
         if not found:
             continue
@@ -53,16 +58,14 @@ def touched(trace, binary, root, own):
             else:
                 note("processes", name)
         elif name in ("execve", "execveat"):
-            execs += 1
-            if execs > 1:
-                note("processes", (TEXT.search(rest) or [None, name])[1])
+            note("processes", (TEXT.search(rest) or [None, name])[1])
         elif name in NETWORK:
             note("network", name + " " + rest.split(",")[0][:40])
         elif name == "getrandom":
             note("chance", name)
         elif name in ("open", "openat", "openat2") or name in WRITES or name in LOOKS:
             path = (TEXT.search(rest) or [None, ""])[1]
-            if not path or path == binary or path.startswith((*IGNORED, own)) or path == "/":
+            if not path or path == binary or path.startswith((*IGNORED, own)) or own.startswith(path.rstrip("/") + "/"):   # the last: the runtime of the coverage makes the folders above its file
                 continue
             writes = name in WRITES or re.search(r"O_WRONLY|O_RDWR|O_CREAT", rest)
             note("written" if writes else "looks" if name in LOOKS else "read", path)

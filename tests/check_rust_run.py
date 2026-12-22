@@ -37,7 +37,7 @@ for case, (touch, functions, there) in CASES.items():
     got = (plain.get(case, {}).get("outcome"), said.get("outcome"), set(said.get("touch", ())) - {"chance"}, {head["functions"][i][2] for i in said.get("functions", ())}, said.get("tried", {}).get("passed"))
     if got != ("passed", "passed", touch - {"chance"}, functions, there) or "chance" in touch and "chance" not in said["touch"]:
         wrong += 1
-        print("WRONG", case, got, "and not", (touch, functions, there), said)
+        print("WRONG", case, got, "and not", (touch, functions, there), json.dumps(said)[:900])
 ends = {c: plain.get(c, {}).get("outcome") for c in ("tests::fails", "tests::left_out")}
 if ends != {"tests::fails": "failed", "tests::left_out": "skipped"} or "tests::fails" in seen:
     wrong += 1
