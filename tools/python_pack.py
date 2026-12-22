@@ -137,7 +137,7 @@ def main():
                         "suite": [{"expected_stdout": "passed\n"}], "limits": {"fuel": FUEL, "memory": MEMORY}}
                 tasks.write(json.dumps(task) + "\n")
                 row.update(characters=len(text), **sandbox.run(text, [asked]))
-                print(f"  {asked}: {'passed' if row['passed'] else 'NOT'} {row['fuel'] / 1e9:.1f}e9 {row['seconds']} s {row['trap'] or ''} {'' if row['passed'] else row['said'][-300:] + row['err'][-1500:]}", flush=True)
+                print(f"  {asked}: {'passed' if row['passed'] else 'NOT'} {row['fuel'] / 1e9:.1f}e9 {row['seconds']} s {row['trap'] or ''} {'' if row['passed'] else row['said'][-300:] + row['err'][-700:]}", flush=True)
             shutil.rmtree(venv, ignore_errors=True)
     with open(os.path.join(out, "tried.json"), "w", encoding="utf-8") as f:
         json.dump({"repository": o.repository, "commit": about["commit"], "of": o.of, "may fit": len(all_), "drawn": len(drawn), "steps": steps, "tried": tried}, f, indent=1)

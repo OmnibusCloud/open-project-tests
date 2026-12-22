@@ -19,6 +19,7 @@ blob = DATA
 if len(blob) != plan["size"]:
     sys.exit("the files did not arrive whole")
 files = {name: blob[at:at + size] for name, (at, size) in plan["files"].items()}
+files["/dev/null"] = b""
 folders = {"/"}
 here = plan["cwd"]
 REAL = {name: getattr(os, name) for name in ("stat", "lstat", "listdir", "scandir", "open", "access") if hasattr(os, name)}
@@ -153,13 +154,10 @@ def open_(file, mode="r", buffering=-1, encoding=None, errors=None, newline=None
     if kind[0] == "x" and name in files:
         fail(errno.EEXIST, file)
     if kind[0] == "r" and name not in files:
-        if name == "/dev/null":
-            files[name] = b""
-        else:
-            fail(errno.ENOENT, file)
+        fail(errno.ENOENT, file)
     if posixpath.dirname(name) not in folders:
         fail(errno.ENOENT, file)
-    if kind == "r":
+    if kind == "r" or name == "/dev/null":
         raw = io.BytesIO(files[name])
         raw.name = file
     else:
