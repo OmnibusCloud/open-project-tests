@@ -16,6 +16,39 @@ give('global', globalThis)
 give('Event', Event)
 give('EventTarget', EventTarget)
 
+globalThis.__env__ = { NODE_ENV: 'test', CI: 'true', TZ: 'UTC' }   // what unenv takes for the environment; without it, it takes all globals for one
+
+const bytesOf = part => part instanceof Blob ? part.held : ArrayBuffer.isView(part) ? new Uint8Array(part.buffer, part.byteOffset, part.byteLength) : part instanceof ArrayBuffer ? new Uint8Array(part) : new TextEncoder().encode(String(part))
+class Blob {
+  constructor (parts = [], { type = '' } = {}) {
+    const all = [...parts].map(bytesOf)
+    Object.defineProperty(this, 'held', { value: new Uint8Array(all.reduce((n, b) => n + b.length, 0)) })
+    let at = 0
+    for (const b of all) { this.held.set(b, at); at += b.length }
+    this.type = String(type).toLowerCase()
+  }
+  get size () { return this.held.length }
+  async bytes () { return this.held.slice() }
+  async arrayBuffer () { return this.held.slice().buffer }
+  async text () { return new TextDecoder().decode(this.held) }
+  slice (from, to, type = '') { return new Blob([this.held.slice(from, to)], { type }) }
+  get [Symbol.toStringTag] () { return 'Blob' }
+}
+give('Blob', Blob)
+give('File', class File extends Blob { constructor (parts, name, o = {}) { super(parts, o); this.name = String(name); this.lastModified = o.lastModified ?? Date.now() } get [Symbol.toStringTag] () { return 'File' } })
+give('CustomEvent', class CustomEvent extends Event { constructor (type, o = {}) { super(type, o); Object.defineProperty(this, 'detail', { value: o.detail ?? null }) } })
+give('MessageEvent', class MessageEvent extends Event { constructor (type, o = {}) { super(type, o); Object.defineProperty(this, 'data', { value: o.data ?? null }) } })
+class MessagePort extends EventTarget {
+  onmessage = null
+  postMessage (data) { const to = this.other; os.setTimeout(() => { const e = new MessageEvent('message', { data }); to.onmessage?.(e); to.dispatchEvent(e) }, 0) }
+  start () {}
+  close () {}
+  ref () {}
+  unref () {}
+}
+give('MessagePort', MessagePort)
+give('MessageChannel', class MessageChannel { constructor () { this.port1 = new MessagePort(); this.port2 = new MessagePort(); this.port1.other = this.port2; this.port2.other = this.port1 } })
+
 class Timeout {
   constructor (start, stop) { this.start = start; this.stop = stop; this.handle = start(); this.gone = false }
   ref () { return this }
