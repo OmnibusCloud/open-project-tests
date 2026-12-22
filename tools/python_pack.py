@@ -28,7 +28,7 @@ def program(asked, env, python, cwd, root, args, log):
     names = os.path.join(tempfile.mkdtemp(), "files")
     env = dict(env, FILES_OF_OUT=names, PYTHONPYCACHEPREFIX=os.path.join(tempfile.mkdtemp(), "none"), PYTHONDONTWRITEBYTECODE="1")
     steps = []
-    options = ["-p", "no:cacheprovider", "--capture=sys", "--assert=plain"]
+    options = ["-p", "no:cacheprovider", "-p", "no:faulthandler", "--capture=sys", "--assert=plain"]
     if not step(steps, "files of", [python, os.path.join(HERE, "carrier", "files_of.py"), *options, *args, asked], 600, log, cwd=cwd, env=env):
         return None, "does not pass alone on " + VERSION
     lines = [x.rstrip("\n").split("\t") for x in open(names, encoding="utf-8")]
