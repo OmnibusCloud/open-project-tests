@@ -1,0 +1,361 @@
+{
+ "repository": "fb55/entities",
+ "commit": "8078acb890d3047b4734f5ae61b53ce1123d7ffe",
+ "of": "fits",
+ "may fit": 542,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.4
+  },
+  {
+   "step": "install: npm ci",
+   "exit": 0,
+   "seconds": 1.8
+  },
+  {
+   "step": "build: npm run build",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 0.6
+  }
+ ],
+ "tried": [
+  {
+   "id": "src/decode-stream.spec.ts > Streaming entity decoders > exhaustive full-map agreement with the sync decoders > should reuse a XML decoder across every name split",
+   "characters": 1175942,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1581225730,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode-stream.spec.ts > Streaming entity decoders > legacy matches at chunk boundaries > should emit a multi-chunk legacy match via end()",
+   "characters": 1175942,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1554712987,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (all at once) > attribute mode > should decode &#x41;x \u2192 Ax",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1867664522,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (all at once) > attribute mode > should decode &gt> \u2192 >>",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1867671655,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (all at once) > should HTML decode &amp;#X26;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863629221,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (all at once) > should XML decode &#X26;#38;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863599754,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (all at once) > should XML decode &>",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863488544,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (all at once) > should XML decode &gt;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863572550,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (char-by-char) > attribute mode > should decode &not \u2192 \u00ac",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1867678849,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (char-by-char) > non-entities with legacy-like prefixes stay literal > should not decode \"&bepsix\"",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1864762924,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (char-by-char) > numeric reference replacement > should not remap C1 references in XML",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1864606591,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (char-by-char) > should HTML decode &#x26;#38;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863647969,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (char-by-char) > should HTML decode &amp;amp;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863639437,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (char-by-char) > should HTML decode legacy entities according to spec",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1861720006,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (char-by-char) > should XML decode &amp;#38;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863618579,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (char-by-char) > should XML decode &quot;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863629245,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: streaming (char-by-char) > should back out of legacy entities",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1861443970,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: sync > attribute mode > should decode &#65x \u2192 Ax",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1867925329,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: sync > attribute mode > should decode &#x41x \u2192 Ax",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1867930645,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: sync > full entity maps (regression guard for data generation) > should decode every XML entity",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1864890648,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: sync > should HTML decode &#X26;#38;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863257703,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: sync > should HTML decode &#x26;#38;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863259279,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: sync > should HTML decode &quot;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863266541,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: sync > should XML decode &#X26;#38;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863241410,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > Decode test: sync > should XML decode &amp;#x26;",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863229161,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > HtmlEntityDecoder > overlong numeric entities > should report full consumed for 2046 hex digits",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863961204,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "src/decode.spec.ts > HtmlEntityDecoder > should not fail if nothing is written",
+   "characters": 1186488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1854182737,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/encode.spec.ts > Encode->decode test > should HTML encode all ASCII characters",
+   "characters": 1140928,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1634699121,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "src/encode.spec.ts > encodeNonAsciiHTML > should encode emojis",
+   "characters": 1140928,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1563692669,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "src/index.spec.ts > should apply the HTML Windows-1252 C1 remap",
+   "characters": 1176834,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1586664683,
+   "seconds": 0.2,
+   "suite": "tests"
+  }
+ ]
+}

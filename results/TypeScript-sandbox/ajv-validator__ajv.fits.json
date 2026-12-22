@@ -1,0 +1,381 @@
+{
+ "repository": "ajv-validator/ajv",
+ "commit": "f177fe323420ccb23e1a79445fd470cbf80aee7c",
+ "of": "fits",
+ "may fit": 7593,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 3.2
+  },
+  {
+   "step": "install: npm install",
+   "exit": 0,
+   "seconds": 63.8
+  },
+  {
+   "step": "install: npm run build",
+   "exit": 0,
+   "seconds": 2.0
+  },
+  {
+   "step": "install: npm run json-tests",
+   "exit": 0,
+   "seconds": 0.2
+  },
+  {
+   "step": "install: npm link",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "install: npm link --legacy-peer-deps ajv",
+   "exit": 0,
+   "seconds": 2.8
+  },
+  {
+   "step": "build: npm run build",
+   "exit": 0,
+   "seconds": 2.0
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 4.4
+  }
+ ],
+ "tried": [
+  {
+   "id": "spec/async_schemas.spec.ts > asynchronous schemas tests of 8 ajv instances with different options async schemas keyword async user-defined keywords (validated with errors) another valid object",
+   "characters": 947119,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 6890686389,
+   "seconds": 2.2,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/async_validate.spec.ts > async schemas, formats and keywords async referenced schemas should validate refs between two async schemas",
+   "characters": 881425,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 3408963318,
+   "seconds": 1.1,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/extras.spec.ts > Extra keywords schemas tests of 32 ajv instances with different options extras $data/absolute_ref items in one array are equal to items in another (limited length) [absolute JSON pointer] equal arrays are valid",
+   "characters": 1001530,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:58069)\n    at getStandalone (<cmdline>:27:59015)\n    at compile (<cmdline>:27:58842)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:58754)\n    at doTest (<cmdline>:27:110489)\n    at forEach (native)\n\n",
+   "fuel": 24768723751,
+   "seconds": 7.9,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2019: 16 ajv instances with different options tests if-then-else validate against correct branch, then vs else valid through then",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 30058078672,
+   "seconds": 9.8,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2019: 16 ajv instances with different options tests optional/ecmascript-regex ECMA 262 \\d matches ascii digits only NKO DIGIT ZERO does not match (unlike e.g. Python)",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29965787365,
+   "seconds": 9.6,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2019: 16 ajv instances with different options tests optional/format/ipv6 validation of IPv6 addresses an IPv6 address containing illegal characters",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29941136116,
+   "seconds": 9.8,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2019: 16 ajv instances with different options tests optional/refOfUnknownKeyword reference of an arbitrary keyword of a sub-schema match",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 30035190889,
+   "seconds": 9.7,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2020: 16 ajv instances with different options tests additionalProperties additionalProperties allows a schema which should validate an additional valid property is valid",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29988305278,
+   "seconds": 9.6,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2020: 16 ajv instances with different options tests const const with 0 does not match other zero-like types float zero is valid",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29910517746,
+   "seconds": 9.8,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2020: 16 ajv instances with different options tests dependentRequired empty dependents object with one property",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29900376150,
+   "seconds": 9.7,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2020: 16 ajv instances with different options tests enum enums in properties both properties are valid",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 30091359692,
+   "seconds": 9.7,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2020: 16 ajv instances with different options tests exclusiveMaximum exclusiveMaximum validation boundary point is invalid",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29926871553,
+   "seconds": 9.6,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2020: 16 ajv instances with different options tests format relative-json-pointer format all string formats ignore integers",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29932039209,
+   "seconds": 9.7,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2020: 16 ajv instances with different options tests prefixItems prefixItems with boolean schemas array with one item is valid",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29936447668,
+   "seconds": 9.6,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2020: 16 ajv instances with different options tests propertyNames propertyNames validation ignores arrays",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29983396646,
+   "seconds": 9.7,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-2020: 16 ajv instances with different options tests unevaluatedProperties dynamic evalation inside nested refs b + c is invalid",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 30723342389,
+   "seconds": 9.9,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-6: 16 ajv instances with different options tests const const with 0 does not match other zero-like types integer zero is valid",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29894364681,
+   "seconds": 9.6,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-6: 16 ajv instances with different options tests format json-pointer format all string formats ignore integers",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29921145249,
+   "seconds": 9.6,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-6: 16 ajv instances with different options tests oneOf oneOf with boolean schemas, more than one true any value is invalid",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29969660551,
+   "seconds": 9.6,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-6: 16 ajv instances with different options tests refRemote base URI change - change folder in subschema number is valid",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 30283415276,
+   "seconds": 9.7,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-7: 16 ajv instances with different options tests default invalid string value for default still valid when the invalid default is used",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29975057336,
+   "seconds": 9.6,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-7: 16 ajv instances with different options tests optional/format/time validation of time strings valid leap second, large negative time-offset",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29917453868,
+   "seconds": 9.5,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/json-schema.spec.ts > JSON-Schema Test Suite draft-7: 16 ajv instances with different options tests type number type matches numbers a float with zero fractional part is a number (and an integer)",
+   "characters": 1639999,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:69609)\n    at getStandalone (<cmdline>:27:70555)\n    at compile (<cmdline>:27:70382)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:70294)\n    at doTest (<cmdline>:27:122029)\n    at forEach (native)\n\n",
+   "fuel": 29897009401,
+   "seconds": 7.7,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/jtd-schema.spec.ts > JSON Type Definition parse tests nst/JSONTestSuite number should parse number real capital e neg exp",
+   "characters": 1194242,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: RangeError: Maximum call stack size exceeded\n    at _newName (<cmdline>:21:152160)\n    at name (<cmdline>:21:152088)\n    at toName (<cmdline>:21:152024)\n    at _def (<cmdline>:21:164320)\n    at let (<cmdline>:21:164595)\n    at extendSubschemaData (<cmdline>:24:14532)\n    at subschema (<cmdline>:24:35276)\n    at <anonymous> (<cmdline>:24:7525)\n    at <anonymous> (<cmdline>:21:166054)\n    at code (<cmdline>:21:164937)\n\n",
+   "fuel": 1079941160,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/jtd-schema.spec.ts > JSON Type Definition parse tests nst/JSONTestSuite string should parse as string: string with del character",
+   "characters": 1194242,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: RangeError: Maximum call stack size exceeded\n    at _newName (<cmdline>:21:152160)\n    at name (<cmdline>:21:152088)\n    at toName (<cmdline>:21:152024)\n    at _def (<cmdline>:21:164320)\n    at let (<cmdline>:21:164595)\n    at extendSubschemaData (<cmdline>:24:14532)\n    at subschema (<cmdline>:24:35276)\n    at <anonymous> (<cmdline>:24:7525)\n    at <anonymous> (<cmdline>:21:166054)\n    at code (<cmdline>:21:164937)\n\n",
+   "fuel": 1079967195,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/jtd-schema.spec.ts > JSON Type Definition serialize timestamp type schema - 1990-12-31T23:59:60Z should serialize data",
+   "characters": 1194242,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: RangeError: Maximum call stack size exceeded\n    at _newName (<cmdline>:21:152160)\n    at name (<cmdline>:21:152088)\n    at toName (<cmdline>:21:152024)\n    at _def (<cmdline>:21:164320)\n    at let (<cmdline>:21:164595)\n    at extendSubschemaData (<cmdline>:24:14532)\n    at subschema (<cmdline>:24:35276)\n    at <anonymous> (<cmdline>:24:7525)\n    at <anonymous> (<cmdline>:21:166054)\n    at code (<cmdline>:21:164937)\n\n",
+   "fuel": 1079941102,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/jtd-schema.spec.ts > JSON Type Definition validation string type schema - boolean should be invalid",
+   "characters": 1194242,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: RangeError: Maximum call stack size exceeded\n    at _newName (<cmdline>:21:152160)\n    at name (<cmdline>:21:152088)\n    at toName (<cmdline>:21:152024)\n    at _def (<cmdline>:21:164320)\n    at let (<cmdline>:21:164595)\n    at extendSubschemaData (<cmdline>:24:14532)\n    at subschema (<cmdline>:24:35276)\n    at <anonymous> (<cmdline>:24:7525)\n    at <anonymous> (<cmdline>:21:166054)\n    at code (<cmdline>:21:164937)\n\n",
+   "fuel": 1079981697,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/schema-tests.spec.ts > Schema tests of 16 ajv instances with different options Schema tests issues/170_ref_and_id_in_sibling sibling schema in anyOf has id schema #0 valid number",
+   "characters": 1065611,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:38737)\n    at getStandalone (<cmdline>:27:39683)\n    at compile (<cmdline>:27:39510)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:39422)\n    at doTest (<cmdline>:27:91157)\n    at forEach (native)\n\n",
+   "fuel": 6345560434,
+   "seconds": 2.0,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/schema-tests.spec.ts > Schema tests of 16 ajv instances with different options Schema tests rules/allOf allOf with two schemas, the second is empty number is valid",
+   "characters": 1065611,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:38737)\n    at getStandalone (<cmdline>:27:39683)\n    at compile (<cmdline>:27:39510)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:39422)\n    at doTest (<cmdline>:27:91157)\n    at forEach (native)\n\n",
+   "fuel": 6128656432,
+   "seconds": 1.9,
+   "suite": "tests"
+  },
+  {
+   "id": "spec/schema-tests.spec.ts > Schema tests of 16 ajv instances with different options Schema tests rules/uniqueItems uniqueItems with multiple types when the list of types includes array array of unique items is valid",
+   "characters": 1065611,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] module._nodeModulePaths is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247511)\n    at fn (<cmdline>:1:247636)\n    at requireFromString (<cmdline>:27:38737)\n    at getStandalone (<cmdline>:27:39683)\n    at compile (<cmdline>:27:39510)\n    at validate (<cmdline>:24:82489)\n    at call (native)\n    at validate (<cmdline>:27:39422)\n    at doTest (<cmdline>:27:91157)\n    at forEach (native)\n\n",
+   "fuel": 6204733898,
+   "seconds": 1.6,
+   "suite": "tests"
+  }
+ ]
+}

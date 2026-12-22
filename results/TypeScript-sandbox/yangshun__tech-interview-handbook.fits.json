@@ -1,0 +1,141 @@
+{
+ "repository": "yangshun/tech-interview-handbook",
+ "commit": "54acdfaf4024a4b8075af35ca5f1635e33194ad5",
+ "of": "fits",
+ "may fit": 10,
+ "drawn": 10,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 1.0
+  },
+  {
+   "step": "before: npm install -g pnpm@10.32.1",
+   "exit": 0,
+   "seconds": 0.7
+  },
+  {
+   "step": "install: pnpm install --frozen-lockfile",
+   "exit": 0,
+   "seconds": 8.6
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 0.5
+  }
+ ],
+ "tried": [
+  {
+   "id": "apps/website/src/components/odometer.test.js > 100k to 144k advances the tens wheel only when the ones wheel rolls over",
+   "characters": 1084567,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1427751552,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "apps/website/src/components/odometer.test.js > counts full revolutions independently for each counter",
+   "characters": 1084567,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1368318615,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "apps/website/src/components/workbook/progress.test.js > blocked storage keeps toggles working for this tab",
+   "characters": 1134232,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: vi.resetModules needs vitest's own loader of modules\n    at <anonymous> (<cmdline>:90:30894)\n    at <anonymous> (<cmdline>:90:82322)\n    at <anonymous> (<cmdline>:70:38364)\n    at wrapper2 (<cmdline>:71:5083)\n    at <anonymous> (<cmdline>:78:5689)\n    at run (<cmdline>:71:12048)\n    at limiterFn (<cmdline>:71:12303)\n    at runHook (<cmdline>:78:5632)\n    at callSuiteHook (<cmdline>:78:5895)\n    at <anonymous> (<cmdline>:78:12894)\n\n",
+   "fuel": 1419503476,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "apps/website/src/components/workbook/progress.test.js > reading and review tasks persist separately from Grind 75",
+   "characters": 1134232,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: vi.resetModules needs vitest's own loader of modules\n    at <anonymous> (<cmdline>:90:30894)\n    at <anonymous> (<cmdline>:90:82322)\n    at <anonymous> (<cmdline>:70:38364)\n    at wrapper2 (<cmdline>:71:5083)\n    at <anonymous> (<cmdline>:78:5689)\n    at run (<cmdline>:71:12048)\n    at limiterFn (<cmdline>:71:12303)\n    at runHook (<cmdline>:78:5632)\n    at callSuiteHook (<cmdline>:78:5895)\n    at <anonymous> (<cmdline>:78:12894)\n\n",
+   "fuel": 1419522178,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "apps/website/src/components/workbook/progress.test.js > syncs other tabs and ignores unrelated storage changes",
+   "characters": 1134232,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: vi.resetModules needs vitest's own loader of modules\n    at <anonymous> (<cmdline>:90:30894)\n    at <anonymous> (<cmdline>:90:82322)\n    at <anonymous> (<cmdline>:70:38364)\n    at wrapper2 (<cmdline>:71:5083)\n    at <anonymous> (<cmdline>:78:5689)\n    at run (<cmdline>:71:12048)\n    at limiterFn (<cmdline>:71:12303)\n    at runHook (<cmdline>:78:5632)\n    at callSuiteHook (<cmdline>:78:5895)\n    at <anonymous> (<cmdline>:78:12894)\n\n",
+   "fuel": 1419510190,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "apps/website/src/data/workbook.test.js > exercises have distinct prompts, hints, answers and review tasks",
+   "characters": 1126336,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1661457164,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "apps/website/src/remark/practice.test.js > a table uses its link even if the displayed title is ambiguous",
+   "characters": 1116593,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1425630182,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "apps/website/src/remark/practice.test.js > only actual problems get a checkbox in nested practice lists",
+   "characters": 1116593,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1426737904,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "apps/website/src/remark/practice.test.js > premium labels stay outside the linked title and other text is preserved",
+   "characters": 1116593,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1426533474,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "apps/website/src/remark/practice.test.js > problem links and study plan entries share the same IDs",
+   "characters": 1116593,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1464314640,
+   "seconds": 0.2,
+   "suite": "tests"
+  }
+ ]
+}

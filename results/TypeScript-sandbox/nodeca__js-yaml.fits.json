@@ -1,0 +1,366 @@
+{
+ "repository": "nodeca/js-yaml",
+ "commit": "18af21fa17262d41e4209fcf7c873d61c6c8425e",
+ "of": "fits",
+ "may fit": 322,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.6
+  },
+  {
+   "step": "install: npm ci",
+   "exit": 0,
+   "seconds": 38.8
+  },
+  {
+   "step": "build: npm run build",
+   "exit": 0,
+   "seconds": 1.5
+  },
+  {
+   "step": "build: npm run spec:get",
+   "exit": 0,
+   "seconds": 0.5
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 1.3
+  }
+ ],
+ "tried": [
+  {
+   "id": "test/core/ast/presenter.test.mjs > ast presenter > applies flow recursively to descendants",
+   "characters": 702717,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 760829069,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/ast/presenter.test.mjs > ast presenter > counts Unicode code points in the block simple-key limit",
+   "characters": 702717,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 781025532,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/ast/presenter.test.mjs > ast presenter > keeps property-only flow sequence items unquoted",
+   "characters": 702717,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 764068779,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/dist.test.mjs > dist build > exports the expected ESM API from js-yaml.mjs",
+   "characters": 769638,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 931766470,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/parser/parser.test.mjs > parser > preserves leading spaces in a root block scalar with explicit indentation",
+   "characters": 672666,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 720190878,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/binary.test.mjs > tags > Resolving explicit !!binary on empty node",
+   "characters": 693679,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 746844419,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/boolean.test.mjs > tags > boolean/common > JSON common part",
+   "characters": 693188,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 748354234,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/custom.test.mjs > tags > keeps recursive aliases for tags whose carrier is the result",
+   "characters": 701664,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 762510787,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/custom.test.mjs > tags > rejects an unknown scalar tag named after an Object.prototype property",
+   "characters": 701664,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 763042550,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/int.test.mjs > tags/int > tags/int/JSON schema",
+   "characters": 694611,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 752445835,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/int.test.mjs > tags/int > tags/int/common > Core fail explicit tag",
+   "characters": 694611,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 750065962,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/int.test.mjs > tags/int > tags/int/common > JSON Resolving explicit !!int on empty node",
+   "characters": 694611,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 750056912,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/int.test.mjs > tags/int > tags/int/common > YAML 1.1 Resolving explicit !!int on empty node",
+   "characters": 694611,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 750055400,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/int.test.mjs > tags/int > tags/int/common > YAML 1.1 round-trip of large integers",
+   "characters": 694611,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 761586929,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/map.test.mjs > tags/map > tags/map/common > LEGACY_OBJ_MAP Resolving explicit !!map on empty node",
+   "characters": 695038,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 755583593,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/map.test.mjs > tags/map > tags/map/common > PLAIN_OBJ_MAP common part",
+   "characters": 695038,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 756469652,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/map.test.mjs > tags/map > tags/map/common > PLAIN_OBJ_MAP merge",
+   "characters": 695038,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 756613430,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/map.test.mjs > tags/map > tags/map/legacy stringified keys > stringifies a sequence key",
+   "characters": 695038,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 756166615,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/omap.test.mjs > tags > omap with Map items throws on duplicated keys",
+   "characters": 673386,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 723925136,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/omap.test.mjs > tags > omap with Map items throws on multiple keys",
+   "characters": 673386,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 723735024,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/pairs.test.mjs > tags/pair > throws on a Map item with multiple keys (realMapTag)",
+   "characters": 673241,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 723387764,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/tags/set.test.mjs > tags > Resolving explicit !!set on empty node",
+   "characters": 692325,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 746080183,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/units/dump-options.test.mjs > dump options > indent \u2014 sets block indentation width",
+   "characters": 697592,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 757998297,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/units/dump-options.test.mjs > dump options > skipInvalid \u2014 drops unrepresentable values instead of throwing",
+   "characters": 697592,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 755497622,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/units/dump-options.test.mjs > dump options > sortKeys \u2014 leaves non-scalar (complex) keys in their original order",
+   "characters": 697592,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 755748408,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/units/dump-scalar-styles.test.mjs > Scalar style dump: > Folded style > should not fold a more-indented last line",
+   "characters": 698393,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 761123549,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/units/load-error.test.mjs > load errors > exclamation mark inside tag suffix",
+   "characters": 675542,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 724800890,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/units/load-error.test.mjs > load errors > forbid flow indicators at the start of block plain scalars",
+   "characters": 675542,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 732191801,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/units/load-error.test.mjs > load errors > tab indentation in a later block sequence entry",
+   "characters": 675542,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 725018647,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/core/units/load-error.test.mjs > load errors > unterminated verbatim tag",
+   "characters": 675542,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 724754131,
+   "seconds": 0.1,
+   "suite": "tests"
+  }
+ ]
+}

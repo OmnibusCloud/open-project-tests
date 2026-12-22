@@ -1,0 +1,347 @@
+{
+ "repository": "freeCodeCamp/freeCodeCamp",
+ "commit": "93a9bcc97af7319fca293491986fef826ebbe4f6",
+ "of": "fits",
+ "may fit": 1833,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 32.3
+  },
+  {
+   "step": "before: npm install -g pnpm@12.29.0",
+   "exit": 0,
+   "seconds": 1.9
+  },
+  {
+   "step": "before: docker compose -f docker/docker-compose.yml -f docker/docker-compose.ports.yml up -d",
+   "exit": 0,
+   "seconds": 17.6
+  },
+  {
+   "step": "install: pnpm install",
+   "exit": 0,
+   "seconds": 18.6
+  },
+  {
+   "step": "build: pnpm turbo run setup --force --env-mode=loose",
+   "exit": 0,
+   "seconds": 91.1
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 13.3
+  }
+ ],
+ "tried": [
+  {
+   "id": "api/src/schema.test.ts > Schemas do not use obviously dangerous validation > schema askSocrates > response 500 is secure",
+   "characters": 1759014,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 4635358748,
+   "seconds": 1.2,
+   "suite": "api"
+  },
+  {
+   "id": "api/src/schema.test.ts > Schemas do not use obviously dangerous validation > schema backendChallengeCompleted > response 403 is secure",
+   "characters": 1759014,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 4635218857,
+   "seconds": 1.3,
+   "suite": "api"
+  },
+  {
+   "id": "api/src/schema.test.ts > Schemas do not use obviously dangerous validation > schema classroomGetUserIdSchema > response 400 is secure",
+   "characters": 1759014,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 4634978276,
+   "seconds": 1.3,
+   "suite": "api"
+  },
+  {
+   "id": "api/src/schema.test.ts > Schemas do not use obviously dangerous validation > schema updateMyUsername > should use querystring instead of query",
+   "characters": 1759014,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 4634704971,
+   "seconds": 1.2,
+   "suite": "api"
+  },
+  {
+   "id": "api/src/utils/logger.test.ts > genReqId > passes through a valid cf-ray header",
+   "characters": 2300596,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: \n    at createTestConnectionURL (<cmdline>:471:78996)\n    at api/src/utils/env.ts (<cmdline>:481:4036)\n    at __init (<cmdline>:1:643)\n    at api/src/utils/logger.ts (<cmdline>:481:6541)\n    at __init (<cmdline>:1:643)\n    at api/src/utils/logger.test.ts (<cmdline>:481:8544)\n    at __init (<cmdline>:1:643)\n    at <anonymous> (<cmdline>:482:4119)\n\n",
+   "fuel": 3494340696,
+   "seconds": 1.1,
+   "suite": "api"
+  },
+  {
+   "id": "api/src/utils/redirection.test.ts > redirection > getPrefixedLandingPath > should handle empty pathPrefix",
+   "characters": 1318490,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: TypeError: object prototype may only be an Object or null\n    at create (native)\n    at inherits (<cmdline>:19:7039)\n    at node_modules/.pnpm/jws@4.0.1/node_modules/jws/lib/data-stream.js (<cmdline>:106:35987)\n    at __require2 (<cmdline>:1:739)\n    at node_modules/.pnpm/jws@4.0.1/node_modules/jws/lib/sign-stream.js (<cmdline>:106:48183)\n    at __require2 (<cmdline>:1:739)\n    at node_modules/.pnpm/jws@4.0.1/node_modules/jws/index.js (<cmdline>:106:53297)\n    at __require2 (<cmdline>:1:739)\n    at node_modules/.pnpm/jsonwebtoken@9.0.3/node_modules/jsonwebtoken/decode.js (<cmdline>:106:53929)\n    at __require2 (<cmdline>:1:739)\n\n",
+   "fuel": 1791579499,
+   "seconds": 0.5,
+   "suite": "api"
+  },
+  {
+   "id": "api/src/utils/sentry.test.ts > scrubRedundantLogAttributes > redacts secrets nested inside an array attribute value",
+   "characters": 1109993,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1452322287,
+   "seconds": 0.6,
+   "suite": "api"
+  },
+  {
+   "id": "tools/challenge-helper-scripts/helpers/project-content-type.test.ts > project content types > maps javascript to its lab and workshop challenge types",
+   "characters": 1094973,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1407748141,
+   "seconds": 0.4,
+   "suite": "challenge-helper-scripts"
+  },
+  {
+   "id": "tools/challenge-helper-scripts/helpers/utils.test.ts > insertInto > should insert at the beginning if the index is <= 0",
+   "characters": 1086129,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1369419291,
+   "seconds": 0.4,
+   "suite": "challenge-helper-scripts"
+  },
+  {
+   "id": "tools/challenge-parser/parser/plugins/add-fill-in-the-blank.test.js > fill-in-the-blanks plugin > should generate a fillInTheBlank object from a fill-in-the-blank challenge AST",
+   "characters": 1890837,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: it ended as skip\n",
+   "fuel": 2319026205,
+   "seconds": 0.6,
+   "suite": "challenge-parser"
+  },
+  {
+   "id": "tools/challenge-parser/parser/plugins/add-frontmatter.test.js > process-frontmatter plugin > should maintain an object for the `file.data` property",
+   "characters": 1568799,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: it ended as skip\n",
+   "fuel": 1910719137,
+   "seconds": 0.5,
+   "suite": "challenge-parser"
+  },
+  {
+   "id": "tools/challenge-parser/parser/plugins/add-hooks.test.js > add-before-hook plugin > adds a `hooks` property to `file.data`",
+   "characters": 1533142,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: it ended as skip\n",
+   "fuel": 1875809176,
+   "seconds": 0.5,
+   "suite": "challenge-parser"
+  },
+  {
+   "id": "tools/challenge-parser/parser/plugins/add-quizzes.test.js > add-quizzes plugin > should generate a quizzes array from a quizzes challenge AST",
+   "characters": 1890978,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: it ended as skip\n",
+   "fuel": 2316880203,
+   "seconds": 0.6,
+   "suite": "challenge-parser"
+  },
+  {
+   "id": "tools/challenge-parser/parser/plugins/add-quizzes.test.js > add-quizzes plugin > should render Chinese hanzi (pinyin) in quizzes when lang is zh-CN and the text contains hanzi (pinyin) format",
+   "characters": 1890978,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: it ended as skip\n",
+   "fuel": 2317072967,
+   "seconds": 0.6,
+   "suite": "challenge-parser"
+  },
+  {
+   "id": "client/src/client-only-routes/show-certification.test.tsx > <CertificateDisplay /> > renders the responsive-web-design-v9 certificate title",
+   "no program": "larger than a task may be: 9,033,123 characters",
+   "suite": "client"
+  },
+  {
+   "id": "client/src/client-only-routes/show-daily-coding-challenge.test.tsx > <ShowDailyCodingChallenge /> > fetches the challenge by year-agnostic month-day, not the full date",
+   "no program": "Could not resolve \"monaco-editor/esm/vs/editor/editor.api\" (node_modules/.pnpm/react-monaco-editor@0.59.0_monaco-editor@0.55.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-monaco-editor/lib/diff.js:12); Could not resolve \"monaco-editor/esm/vs/editor/editor.api\" (node_modules/.pnpm/react-monaco-editor@0.59.0_monaco-editor@0.55.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-monaco-editor/lib/editor.js:23); Could not resolve \"monaco-editor/esm/vs/editor/editor.api\" (node_modules/.pnpm/react-monaco-editor@0.59.0_monaco-editor@0.55.1_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-monaco-editor/lib/index.js:1)",
+   "suite": "client"
+  },
+  {
+   "id": "client/src/components/Intro/intro.test.tsx > <Intro /> > has a blockquote when loggedIn",
+   "no program": "larger than a task may be: 9,254,730 characters",
+   "suite": "client"
+  },
+  {
+   "id": "client/src/components/formHelpers/form-validators.test.ts > Form validators > localhostValidator",
+   "characters": 1157706,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1477043638,
+   "seconds": 0.4,
+   "suite": "client"
+  },
+  {
+   "id": "client/src/components/profile/components/experience-display.test.tsx > <ExperienceDisplay /> > renders multiple experience items",
+   "characters": 3706702,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: vi.mock needs vitest's own loader of modules\n    at <anonymous> (<cmdline>:90:30925)\n    at client/src/components/profile/components/experience-display.test.tsx (<cmdline>:281:60115)\n    at __init (<cmdline>:1:650)\n    at <anonymous> (<cmdline>:299:8706)\n\n",
+   "fuel": 6585299568,
+   "seconds": 1.7,
+   "suite": "client"
+  },
+  {
+   "id": "client/src/components/profile/components/portfolio-projects.test.tsx > <PortfolioProjects /> > shows add button only for session users",
+   "characters": 3594481,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: vi.mock needs vitest's own loader of modules\n    at <anonymous> (<cmdline>:90:30923)\n    at client/src/components/profile/components/portfolio-projects.test.tsx (<cmdline>:281:58433)\n    at __init (<cmdline>:1:650)\n    at <anonymous> (<cmdline>:299:8703)\n\n",
+   "fuel": 6016228738,
+   "seconds": 1.7,
+   "suite": "client"
+  },
+  {
+   "id": "client/src/components/settings/reset-modal.test.tsx > <ResetModal /> > enables reset when the verification text matches",
+   "characters": 2471000,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: ReferenceError: document is not defined\n    at render2 (<cmdline>:120:13671)\n    at renderResetModal (<cmdline>:147:75363)\n    at <anonymous> (<cmdline>:147:78643)\n    at <anonymous> (<cmdline>:70:38333)\n    at <anonymous> (<cmdline>:77:6871)\n    at <anonymous> (<cmdline>:77:17576)\n    at Promise (native)\n    at runWithCancel (<cmdline>:77:17472)\n    at <anonymous> (<cmdline>:78:13211)\n    at run (<cmdline>:71:12046)\n\n",
+   "fuel": 3098566904,
+   "seconds": 0.9,
+   "suite": "client"
+  },
+  {
+   "id": "client/src/templates/Challenges/classic/content-widget-events.test.tsx > content widget event handling > dispatches wheel scroll for vertical touch drags and stops propagation",
+   "characters": 1101390,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: ReferenceError: document is not defined\n    at createDomTree (<cmdline>:90:40520)\n    at <anonymous> (<cmdline>:106:1821)\n    at <anonymous> (<cmdline>:70:38333)\n    at <anonymous> (<cmdline>:77:6871)\n    at <anonymous> (<cmdline>:77:17573)\n    at Promise (native)\n    at runWithCancel (<cmdline>:77:17469)\n    at <anonymous> (<cmdline>:78:13211)\n    at run (<cmdline>:71:12043)\n    at limiterFn (<cmdline>:71:12298)\n\n",
+   "fuel": 1393221797,
+   "seconds": 0.4,
+   "suite": "client"
+  },
+  {
+   "id": "client/src/templates/Challenges/components/scene/scene-helpers.test.ts > scene-helpers > buildTranscript > should wrap dialogue lines in p tags and speakers in b tags",
+   "characters": 1089269,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1377242605,
+   "seconds": 0.4,
+   "suite": "client"
+  },
+  {
+   "id": "client/src/templates/Challenges/exam/components/finish-exam-modal.test.tsx > <FinishExamModal /> > calls finishExam and closes when the user finishes the exam",
+   "no program": "larger than a task may be: 9,428,203 characters",
+   "suite": "client"
+  },
+  {
+   "id": "client/src/templates/Introduction/components/block-intros.test.tsx > <BlockIntros /> > renders each intro paragraph",
+   "characters": 2171050,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: ReferenceError: document is not defined\n    at render2 (<cmdline>:120:13647)\n    at <anonymous> (<cmdline>:120:17412)\n    at <anonymous> (<cmdline>:70:38333)\n    at <anonymous> (<cmdline>:77:6871)\n    at <anonymous> (<cmdline>:77:17576)\n    at Promise (native)\n    at runWithCancel (<cmdline>:77:17472)\n    at <anonymous> (<cmdline>:78:13211)\n    at run (<cmdline>:71:12046)\n    at limiterFn (<cmdline>:71:12301)\n\n",
+   "fuel": 2678088629,
+   "seconds": 0.8,
+   "suite": "client"
+  },
+  {
+   "id": "client/src/templates/Introduction/components/super-block-search.test.tsx > SuperBlockSearch > should clear the input and call onSearch with empty string when clear button is clicked",
+   "characters": 2846008,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: TypeError: cannot read property 'Node prepared with document state workarounds' of undefined\n    at prepareDocument (<cmdline>:150:52962)\n    at setupMain (<cmdline>:152:18351)\n    at <anonymous> (<cmdline>:179:78187)\n    at <anonymous> (<cmdline>:70:38341)\n    at <anonymous> (<cmdline>:77:6879)\n    at <anonymous> (<cmdline>:77:17589)\n    at Promise (native)\n    at runWithCancel (<cmdline>:77:17485)\n    at <anonymous> (<cmdline>:78:13219)\n    at run (<cmdline>:71:12048)\n\n",
+   "fuel": 3944691330,
+   "seconds": 1.1,
+   "suite": "client"
+  },
+  {
+   "id": "client/src/utils/handled-error.test.ts > client/src utilities > handled-error.js > wrapHandledError > returns an error with a handledError property",
+   "characters": 1109333,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1483634046,
+   "seconds": 0.4,
+   "suite": "client"
+  },
+  {
+   "id": "curriculum/src/build-superblock.test.js > buildSuperblock pure functions > transformSuperBlock > should handle superblock data with other properties",
+   "characters": 2098443,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2628469158,
+   "seconds": 0.7,
+   "suite": "curriculum"
+  },
+  {
+   "id": "packages/shared/src/config/curriculum.test.ts > generateSuperBlockList > should return an array of SuperBlocks without Upcoming when { showUpcomingChanges: false }",
+   "characters": 1098600,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1389165773,
+   "seconds": 0.4,
+   "suite": "shared"
+  },
+  {
+   "id": "packages/shared/src/utils/validate.test.ts > isMicrosoftTranscriptLink > should reject links to domains other than learn.microsoft.com",
+   "characters": 1089218,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1385614670,
+   "seconds": 0.3,
+   "suite": "shared"
+  }
+ ]
+}

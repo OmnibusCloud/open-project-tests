@@ -12,9 +12,22 @@ This repository counts them for twelve projects each in Python, TypeScript and R
 |---|---|
 | The rules | signed 2026-12-22 |
 | The lists and the thirty-six projects | done: [`lists`](lists), [`picks`](picks), with everything that was passed over and why |
-| The projects' own tests, what each touches and the functions it enters | Python: done, [`results/Python`](results/Python). TypeScript: done, [`results/TypeScript`](results/TypeScript). Rust: two of twelve still run, [`results/Rust`](results/Rust) |
-| Thirty tests of each project in the sandbox's own runtime, on one system | Python: done, [`results/Python-sandbox`](results/Python-sandbox). TypeScript: begins. Rust: every test that may fit was run, the numbers are in `results/Rust` |
+| The projects' own tests, what each touches and the functions it enters | Python: done, [`results/Python`](results/Python). TypeScript: done, [`results/TypeScript`](results/TypeScript). Rust: one of twelve still runs, [`results/Rust`](results/Rust) |
+| Thirty tests of each project in the sandbox's own runtime, on one system | Python: done, [`results/Python-sandbox`](results/Python-sandbox). TypeScript: done, [`results/TypeScript-sandbox`](results/TypeScript-sandbox). Rust: every test that may fit was run, the numbers are in `results/Rust` |
 | The same tests in the sandbox on Windows, Linux and macOS | not begun |
+
+The measure so far: of the functions with a branch that a project's passing tests enter, the share entered by tests that fit the sandbox. The median of the twelve,
+before the three systems (`python tools/fits.py <language>` gives every project, with its interval):
+
+| | All twelve | The eight by downloads | The four by stars |
+|---|---|---|---|
+| Python | 25% | 22% | 29% |
+| TypeScript | 67% | 86% | 44% |
+| Rust | one project still runs | | |
+
+What keeps tests out of the sandbox is mostly not what they test. Python's lacks `zlib`, `ssl` and sockets, and the HTTP family does not load without them. TypeScript's tests want a page,
+or a runner that swaps modules under them. syn, hashbrown and base64 in Rust ask, for their
+tests alone, for a package that does not compile for WebAssembly.
 
 ## What is here
 

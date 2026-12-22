@@ -1,0 +1,361 @@
+{
+ "repository": "postcss/postcss",
+ "commit": "15825c9ff059a0564aeddcd691a677a643ca87e9",
+ "of": "fits",
+ "may fit": 781,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "before: npm install -g pnpm@12",
+   "exit": 0,
+   "seconds": 1.7
+  },
+  {
+   "step": "install: pnpm install --frozen-lockfile",
+   "exit": 0,
+   "seconds": 1.4
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 3.2
+  }
+ ],
+ "tried": [
+  {
+   "id": "container.test.ts > container.test.ts > append() appends multiple children",
+   "characters": 844869,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 853054447,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "container.test.ts > container.test.ts > append() has declaration shortcut",
+   "characters": 844869,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 852924418,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "container.test.ts > container.test.ts > forces Declaration#value to be string",
+   "characters": 844869,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 852675355,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "css-syntax-error.test.ts > css-syntax-error.test.ts > saves source with ranges #3",
+   "characters": 885312,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 877224975,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "input.test.ts > input.test.ts > origin() returns false without source map",
+   "characters": 825159,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 831967369,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "list.test.ts > list.test.ts > comma() keeps every empty value",
+   "characters": 825564,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 833238588,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "location.test.ts > location.test.ts > counts CR as a line break in source positions",
+   "characters": 828167,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 836474291,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "location.test.ts > location.test.ts > root",
+   "characters": 828167,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 835350365,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "map.test.ts > map.test.ts > misses source map annotation, if user ask",
+   "characters": 845757,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 853831533,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "map.test.ts > map.test.ts > preserves absolute urls in `to`",
+   "characters": 845757,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 853553042,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "map.test.ts > map.test.ts > supports previous inline map with empty processor",
+   "characters": 845757,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 864075957,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "map.test.ts > map.test.ts > works with different types of maps",
+   "characters": 845757,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 871017449,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "no-work-result.test.ts > no-work-result.test.ts > has content alias for css",
+   "characters": 828988,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 834921124,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "no-work-result.test.ts > no-work-result.test.ts > has sync() method",
+   "characters": 828988,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 835294404,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "node.test.ts > node.test.ts > before() insert before current node",
+   "characters": 848543,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 855908084,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "node.test.ts > node.test.ts > cleanRaws() keeps between on request",
+   "characters": 848543,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 856539081,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "node.test.ts > node.test.ts > positionBy() returns position for index",
+   "characters": 848543,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 855736115,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "parse.test.ts > parse.test.ts > parses a functional property",
+   "characters": 855699,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] fs.readdirSync is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247559)\n    at fn (<cmdline>:1:247684)\n    at eachTest (<cmdline>:5:10969)\n    at test/parse.test.ts (<cmdline>:5:272281)\n    at __require (<cmdline>:1:434)\n    at <anonymous> (<cmdline>:23:7414)\n\n",
+   "fuel": 907977059,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "parse.test.ts > parse.test.ts > parses an unquoted url with spaces",
+   "characters": 855699,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] fs.readdirSync is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247559)\n    at fn (<cmdline>:1:247684)\n    at eachTest (<cmdline>:5:10969)\n    at test/parse.test.ts (<cmdline>:5:272281)\n    at __require (<cmdline>:1:434)\n    at <anonymous> (<cmdline>:23:7414)\n\n",
+   "fuel": 907977130,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "parse.test.ts > parse.test.ts > parses double semicolon after rule",
+   "characters": 855699,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] fs.readdirSync is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247559)\n    at fn (<cmdline>:1:247684)\n    at eachTest (<cmdline>:5:10969)\n    at test/parse.test.ts (<cmdline>:5:272281)\n    at __require (<cmdline>:1:434)\n    at <anonymous> (<cmdline>:23:7414)\n\n",
+   "fuel": 907977130,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "parse.test.ts > parse.test.ts > parses no-selector.css",
+   "characters": 855699,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] fs.readdirSync is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:247559)\n    at fn (<cmdline>:1:247684)\n    at eachTest (<cmdline>:5:10969)\n    at test/parse.test.ts (<cmdline>:5:272281)\n    at __require (<cmdline>:1:434)\n    at <anonymous> (<cmdline>:23:7414)\n\n",
+   "fuel": 907983884,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "postcss.test.ts > postcss.test.ts > allows to build own CSS with Document",
+   "characters": 827341,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 836305402,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "previous-map.test.ts > previous-map.test.ts > accepts upper-case charset in URI maps",
+   "characters": 833172,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 841411188,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "previous-map.test.ts > previous-map.test.ts > decodes URI UTF-8 maps",
+   "characters": 833172,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 841281094,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "processor.test.ts > processor.test.ts > adds new processors from object",
+   "characters": 838298,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 846780715,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "result.test.ts > result.test.ts > returns only warnings",
+   "characters": 822748,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 829331999,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "stringifier.test.js > stringifier.test.js > does not insert BOM of Root inside Document",
+   "characters": 836078,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 842323412,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "stringifier.test.js > stringifier.test.js > handles document with one root and before and after",
+   "characters": 836078,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 841334898,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "tokenize.test.js > tokenize.test.js > supports carriage return",
+   "characters": 828355,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 838360864,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "visitor.test.ts > visitor.test.ts > allows runtime listeners",
+   "characters": 854840,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 860211360,
+   "seconds": 0.3,
+   "suite": "tests"
+  }
+ ]
+}

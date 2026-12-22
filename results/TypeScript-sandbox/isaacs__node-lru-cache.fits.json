@@ -1,0 +1,361 @@
+{
+ "repository": "isaacs/node-lru-cache",
+ "commit": "189e9686eee140799bcaa57e67126c34535468a6",
+ "of": "fits",
+ "may fit": 537,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.6
+  },
+  {
+   "step": "install: npm install",
+   "exit": 0,
+   "seconds": 3.8
+  },
+  {
+   "step": "build: npm run build",
+   "exit": 0,
+   "seconds": 1.8
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 1.5
+  }
+ ],
+ "tried": [
+  {
+   "id": "test/basic.test.ts > setting ttl with non-integer values",
+   "characters": 758764,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1015072218,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/contract-boundaries.test.ts > has() does not update recency, set() of the same value does",
+   "characters": 705098,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 911430459,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/dispose-refresh.test.ts > after: clear, previous ",
+   "characters": 707110,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 916076962,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/dispose-refresh.test.ts > after: delete last, previous 0",
+   "characters": 707110,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 916104014,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/fetch.test.ts > fetchMethod throws",
+   "characters": 739469,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/fetch.test.ts > fetchMethod throws\",\"status\":\"fail\",\"ms\":6,\"asserts\":8,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":6,\"column\":25060},\"kind\":\"error\",\"message\":\"Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":6,\"column\":25060},{\"file\":\"../<cmdline>\",\"line\":19,\"column\":144},{\"file\":\"../<cmdline>\",\"line\":161,\"column\":3639},{\"file\":\"../<cmdline>\",\"line\":167,\"column\":42694}]}}\n",
+   "fuel": 984337850,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/fetch.test.ts > staleFetchTimeout > abort before timeout",
+   "characters": 739469,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 979147661,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/fetch.test.ts > staleFetchTimeout > set in the fetchMethod",
+   "characters": 739469,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 979004879,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/fetch.test.ts > verify inflight works as expected",
+   "characters": 739469,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/fetch.test.ts > verify inflight works as expected\",\"status\":\"fail\",\"ms\":0,\"asserts\":8,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":6,\"column\":25060},\"kind\":\"error\",\"message\":\"Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":6,\"column\":25060},{\"file\":\"../<cmdline>\",\"line\":19,\"column\":144},{\"file\":\"../<cmdline>\",\"line\":161,\"column\":3639},{\"file\":\"../<cmdline>\",\"line\":167,\"column\":48267}]}}\n",
+   "fuel": 979959271,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/frozen-options.test.ts > frozen options, diagnostics true > memo, status true",
+   "characters": 707508,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 917933261,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/memo.test.ts > memoMethod validation",
+   "characters": 710996,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 925865574,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/perf.test.ts > perf is Date if no performance global",
+   "characters": 682728,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/perf.test.ts > perf is Date if no performance global\",\"status\":\"fail\",\"ms\":0,\"asserts\":0,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":20021},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":2978},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306808},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":3505}]}}\n",
+   "fuel": 912082485,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/purge-stale-exhaustive.test.ts > exhaustive tests > order=04132",
+   "characters": 721105,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1063999647,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/purge-stale-exhaustive.test.ts > exhaustive tests > order=10324",
+   "characters": 721105,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1063952452,
+   "seconds": 0.7,
+   "suite": "tests"
+  },
+  {
+   "id": "test/purge-stale-exhaustive.test.ts > exhaustive tests > order=12304",
+   "characters": 721105,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1064075007,
+   "seconds": 0.7,
+   "suite": "tests"
+  },
+  {
+   "id": "test/purge-stale-exhaustive.test.ts > exhaustive tests > order=14032",
+   "characters": 721105,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1064088045,
+   "seconds": 0.7,
+   "suite": "tests"
+  },
+  {
+   "id": "test/purge-stale-exhaustive.test.ts > exhaustive tests > order=20314",
+   "characters": 721105,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1063984789,
+   "seconds": 0.6,
+   "suite": "tests"
+  },
+  {
+   "id": "test/purge-stale-exhaustive.test.ts > exhaustive tests > order=20413",
+   "characters": 721105,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1063993386,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/purge-stale-exhaustive.test.ts > exhaustive tests > order=23140",
+   "characters": 721105,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1064170844,
+   "seconds": 0.7,
+   "suite": "tests"
+  },
+  {
+   "id": "test/purge-stale-exhaustive.test.ts > exhaustive tests > order=23410",
+   "characters": 721105,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1064186761,
+   "seconds": 0.7,
+   "suite": "tests"
+  },
+  {
+   "id": "test/purge-stale-exhaustive.test.ts > exhaustive tests > order=31420",
+   "characters": 721105,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1064159874,
+   "seconds": 0.7,
+   "suite": "tests"
+  },
+  {
+   "id": "test/tracing.test.ts > aborted fetch rejects later, after the entry is replaced",
+   "characters": 882743,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: afterEach failed: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/tracing.test.ts > aborted fetch rejects later, after the entry is replaced\",\"status\":\"fail\",\"ms\":5,\"asserts\":7,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},\"kind\":\"cleanup\",\"message\":\"afterEach failed: Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},{\"file\":\"../<cmdline>\",\"line\":20,\"column\":155},{\"file\":\"../<cmdline>\",\"line\":162,\"column\":3882},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":187559},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":307405},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":4993}]}}\n",
+   "fuel": 1200263736,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/tracing.test.ts > disposal",
+   "characters": 882743,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: afterEach failed: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/tracing.test.ts > disposal\",\"status\":\"fail\",\"ms\":0,\"asserts\":69,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},\"kind\":\"cleanup\",\"message\":\"afterEach failed: Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},{\"file\":\"../<cmdline>\",\"line\":20,\"column\":155},{\"file\":\"../<cmdline>\",\"line\":162,\"column\":3882},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":187559},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":307405},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":4993}]}}\n",
+   "fuel": 1205063876,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/tracing.test.ts > emits warning",
+   "characters": 882743,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: afterEach failed: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/tracing.test.ts > emits warning\",\"status\":\"fail\",\"ms\":0,\"asserts\":2,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},\"kind\":\"cleanup\",\"message\":\"afterEach failed: Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},{\"file\":\"../<cmdline>\",\"line\":20,\"column\":155},{\"file\":\"../<cmdline>\",\"line\":162,\"column\":3882},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":187559},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":307405},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":4993}]}}\n",
+   "fuel": 1198005156,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/tracing.test.ts > has false for pending fetch without stale val",
+   "characters": 882743,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: afterEach failed: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/tracing.test.ts > has false for pending fetch without stale val\",\"status\":\"fail\",\"ms\":4,\"asserts\":17,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},\"kind\":\"cleanup\",\"message\":\"afterEach failed: Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},{\"file\":\"../<cmdline>\",\"line\":20,\"column\":155},{\"file\":\"../<cmdline>\",\"line\":162,\"column\":3882},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":187559},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":307405},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":4993}]}}\n",
+   "fuel": 1199840865,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/tracing.test.ts > maxEntrySize larger than maxSize is rejected",
+   "characters": 882743,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: afterEach failed: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/tracing.test.ts > maxEntrySize larger than maxSize is rejected\",\"status\":\"fail\",\"ms\":0,\"asserts\":6,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},\"kind\":\"cleanup\",\"message\":\"afterEach failed: Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},{\"file\":\"../<cmdline>\",\"line\":20,\"column\":155},{\"file\":\"../<cmdline>\",\"line\":162,\"column\":3882},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":187559},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":307405},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":4993}]}}\n",
+   "fuel": 1198652895,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/tracing.test.ts > pre-aborted sync fetch is cached, ignoreFetchAbort=false",
+   "characters": 882743,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: afterEach failed: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/tracing.test.ts > pre-aborted sync fetch is cached, ignoreFetchAbort=false\",\"status\":\"fail\",\"ms\":0,\"asserts\":8,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},\"kind\":\"cleanup\",\"message\":\"afterEach failed: Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},{\"file\":\"../<cmdline>\",\"line\":20,\"column\":155},{\"file\":\"../<cmdline>\",\"line\":162,\"column\":3882},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":187559},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":307405},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":4993}]}}\n",
+   "fuel": 1198869087,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/tracing.test.ts > tests using Date.now() > ttl tests defaults",
+   "characters": 882743,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/tracing.test.ts > tests using Date.now() > ttl tests defaults\",\"status\":\"fail\",\"ms\":0,\"asserts\":1,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":22474},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":151468},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":3175}]}}\n",
+   "fuel": 1200064479,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/tracing.test.ts > tests with performance.now() > ttl tests defaults",
+   "characters": 882743,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/tracing.test.ts > tests with performance.now() > ttl tests defaults\",\"status\":\"fail\",\"ms\":10,\"asserts\":56,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},\"kind\":\"error\",\"message\":\"Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},{\"file\":\"../<cmdline>\",\"line\":20,\"column\":155},{\"file\":\"../<cmdline>\",\"line\":162,\"column\":3882},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":142812}]}}\n",
+   "fuel": 1210441099,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/tracing.test.ts > tests with performance.now() > ttlAutopurge",
+   "characters": 882743,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/tracing.test.ts > tests with performance.now() > ttlAutopurge\",\"status\":\"fail\",\"ms\":4,\"asserts\":10,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},\"kind\":\"error\",\"message\":\"Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":5007},{\"file\":\"../<cmdline>\",\"line\":20,\"column\":155},{\"file\":\"../<cmdline>\",\"line\":162,\"column\":3882},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":144151}]}}\n",
+   "fuel": 1202372845,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/ttl-autopurge-fetch.test.ts > ttlAutopurge: a fetch that fails after the old value expired",
+   "characters": 717188,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 937634155,
+   "seconds": 0.1,
+   "suite": "tests"
+  }
+ ]
+}

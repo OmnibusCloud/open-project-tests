@@ -1,0 +1,355 @@
+{
+ "repository": "pillarjs/iconv-lite",
+ "commit": "ed6fc4995a707110780e3e6e1bf3b34211368521",
+ "of": "fits",
+ "may fit": 3562,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.8
+  },
+  {
+   "step": "install: npm install",
+   "exit": 0,
+   "seconds": 18.6
+  },
+  {
+   "step": "build: npm run build",
+   "exit": 0,
+   "seconds": 4.7
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 3.1
+  }
+ ],
+ "tried": [
+  {
+   "id": "test/ascii-encoder.test.ts > ASCII and scratch-buffer encoding paths > gbk returns bytes that later calls don't change #2",
+   "characters": 1456452,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 3598351141,
+   "seconds": 0.7,
+   "suite": "tests"
+  },
+  {
+   "id": "test/backend-output-web.test.ts > Web backend byte output > returns the written prefix of 1 bytes in its own memory #2",
+   "characters": 1089242,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1398079696,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/backend-output.node.test.ts > Node backend byte output > initializes all 1024 bytes and returns only the written prefix #2",
+   "characters": 1082079,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1397825368,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/dbcs-fast-path.test.ts > DBCS fast loops and their fallback > big5 decodes a4a4 8862 a4a4 fa40 a4a4",
+   "characters": 1457260,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2241414415,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/dbcs-streaming.test.ts > DBCS streaming > decodes 81 30 81 ff 41 as gb18030 at every chunk boundary",
+   "characters": 1464777,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2795884436,
+   "seconds": 0.6,
+   "suite": "tests"
+  },
+  {
+   "id": "test/dbcs-streaming.test.ts > DBCS streaming > decodes 87 87 40 as big5 while the caller reuses its input buffer #2",
+   "characters": 1464777,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2363477591,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/dbcs-streaming.test.ts > DBCS streaming > decodes f0 40 41 as shiftjis while the caller reuses its input buffer #2",
+   "characters": 1464777,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2090095095,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "test/decoder-replacement-options.test.ts > Decoder replacement options > utf32be distinguishes input BOMs from replacement \"\ufeff\"",
+   "characters": 1460993,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 5555674742,
+   "seconds": 1.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/decoder-units.test.ts > Decoding around the size limits of the native and shared-buffer paths > euc-jp decodes mixed and ASCII text of every length",
+   "characters": 1456826,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: [unenv] buffer.isAscii is not implemented yet!\n    at createNotImplementedError (<cmdline>:1:248316)\n    at fn2 (<cmdline>:1:248442)\n    at write (<cmdline>:90:121719)\n    at decode (<cmdline>:90:394942)\n    at <anonymous> (<cmdline>:90:406917)\n    at <anonymous> (<cmdline>:70:38387)\n    at <anonymous> (<cmdline>:77:6871)\n    at <anonymous> (<cmdline>:77:17573)\n    at Promise (native)\n    at runWithCancel (<cmdline>:77:17469)\n\n",
+   "fuel": 1960083074,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "test/esm.node.test.ts > ES module entry points > keeps Node and Web entry points independent",
+   "no program": "Cannot read directory \"lib/index-node.ts\": not a directory (:); Could not resolve \"./lib/index-node.ts/package.json\" (originally \"iconv-lite/package.json\") (test/esm.node.test.ts:87)",
+   "suite": "tests"
+  },
+  {
+   "id": "test/gb18030.test.ts > GB18030 pointer ranges > decodes assigned and unassigned gb18030 boundaries at every chunk split",
+   "characters": 1459066,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2698867487,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/gbk.test.ts > GBK tests > GBK applies all 18 private-use mappings with a handler",
+   "characters": 1466088,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2741572907,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/gbk.test.ts > GBK tests > GBK keeps U+E5E5 unencodable and private-use mappings asymmetric",
+   "characters": 1466088,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2706965188,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/gbk.test.ts > GBK tests > csiso58gb231280 preserves GBK encoding across every split without a handler",
+   "characters": 1466088,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2720984264,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/gbk.test.ts > GBK tests > gb2312 preserves GBK decoding across every byte split, including fatal mode #2",
+   "characters": 1466088,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2730766212,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/iso2022jp.test.ts > ISO-2022-JP codec > keeps encoder state across writes",
+   "characters": 1837730,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2464367532,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/iso2022jp.test.ts > ISO-2022-JP codec > preserves Roman state when replacing \"\\udc00\"",
+   "characters": 1837730,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2464074631,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/iso2022jp.test.ts > ISO-2022-JP codec > replaces ill-formed input with U+FFFD (WHATWG) #2",
+   "characters": 1837730,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2468506428,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/iso2022jp.test.ts > ISO-2022-JP with invalidCharHandler > switches back to ASCII after the replacement for a trailing lone surrogate #2",
+   "characters": 1837730,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2448677920,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/main.test.ts > Windows Unicode code page aliases (#109) > 12000 preserves BOM options #2",
+   "characters": 1467419,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1740818517,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "test/sbcs-ascii.test.ts > SBCS ASCII decoding > uses the table for ASCII bytes that a codec remaps #2",
+   "characters": 1462153,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1677558320,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/sbcs-encoder-options.test.ts > SBCS encoder replacement settings > shares one table across encoders with independent replacement options",
+   "characters": 1466697,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1700525277,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "test/sbcs-encoder-surrogates.test.ts > SBCS encoding by code point (#368) > preserves output across UTF-16 chunk boundaries (replacement 0, handler undefined) #2",
+   "characters": 1458014,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1863456733,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "test/sbcs.test.ts > Full SBCS encoding tests > Decode SBCS encoding macturkish",
+   "characters": 1668460,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2175688017,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "test/streams.node.test.ts > Streaming mode > cp20127 decodes Unicode one byte at a time in Node streams",
+   "characters": 1471750,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1747658614,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "test/utf16.test.ts > UTF-16 decoder > prefers the BOM over the default encoding #2",
+   "characters": 1472042,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1731235937,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "test/utf7.test.ts > UTF-7 codec > fits the densest output and encodes UTF-7-IMAP the same in one call or in chunks #2",
+   "characters": 1466602,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1709131140,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/web-streams.test.ts > Web Streams > cp28601 preserves its original mapping in Web Streams",
+   "characters": 1472511,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: ReferenceError: ReadableStream is not defined\n    at source (<cmdline>:90:406060)\n    at <anonymous> (<cmdline>:90:415127)\n    at <anonymous> (<cmdline>:70:38405)\n    at <anonymous> (<cmdline>:77:6881)\n    at <anonymous> (<cmdline>:77:17585)\n    at Promise (native)\n    at runWithCancel (<cmdline>:77:17481)\n    at <anonymous> (<cmdline>:78:13211)\n    at run (<cmdline>:71:12045)\n    at limiterFn (<cmdline>:71:12300)\n\n",
+   "fuel": 1730796604,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "test/web-streams.test.ts > Web Streams > windows-1255 propagates fatal errors to both Web Stream sides",
+   "characters": 1472511,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: iconv-lite Web Streams require a global TransformStream implementation.\n    at #checkWebStreams (<cmdline>:90:395595)\n    at decodeWebStream (<cmdline>:90:395450)\n    at <anonymous> (<cmdline>:90:419470)\n    at <anonymous> (<cmdline>:70:38405)\n    at <anonymous> (<cmdline>:77:6881)\n    at <anonymous> (<cmdline>:77:17585)\n    at Promise (native)\n    at runWithCancel (<cmdline>:77:17481)\n    at <anonymous> (<cmdline>:78:13211)\n    at run (<cmdline>:71:12045)\n\n",
+   "fuel": 1730745417,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "test/windows-sbcs.test.ts > Windows single-byte WHATWG mappings > windows-1256 accepts C1 mappings in input and handler replacements",
+   "characters": 1468787,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1868028092,
+   "seconds": 0.3,
+   "suite": "tests"
+  }
+ ]
+}

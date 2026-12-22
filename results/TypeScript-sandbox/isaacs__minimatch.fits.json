@@ -1,0 +1,361 @@
+{
+ "repository": "isaacs/minimatch",
+ "commit": "d5b24bb16fd2a7c6149c344a5ecb6a10a99997a0",
+ "of": "fits",
+ "may fit": 469,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 1.5
+  },
+  {
+   "step": "install: npm install",
+   "exit": 0,
+   "seconds": 1.7
+  },
+  {
+   "step": "build: npm run build",
+   "exit": 0,
+   "seconds": 0.4
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 1.3
+  }
+ ],
+ "tried": [
+  {
+   "id": "test/basic.js > globstar matches zero or more path portions > **/*.html",
+   "characters": 741091,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1006225287,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/basic.js > globstar matches zero or more path portions > path/**",
+   "characters": 741091,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1005562298,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/basic.js > preprocess out multiple ** portions, opt 2",
+   "characters": 741091,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1005169362,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/escape-literal.js > win32 > private use characters do not defeat the fix",
+   "characters": 741705,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/escape-literal.js > win32 > private use characters do not defeat the fix\",\"status\":\"fail\",\"ms\":0,\"asserts\":0,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":20031},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":61396},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":61629},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":60590},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306913}]}}\n",
+   "fuel": 1029869813,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/extglob-unfinished.js > !",
+   "characters": 724520,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 977921215,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/merge-rows.ts > merging is not quadratic in the pattern length",
+   "characters": 726671,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 10739600393,
+   "seconds": 1.4,
+   "suite": "tests"
+  },
+  {
+   "id": "test/nested-extglob.ts > nested extglobs match in linear time",
+   "characters": 725064,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1011221084,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/optimization-level-0.ts > preprocess out multiple ** portions, opt 0",
+   "characters": 741316,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1005928682,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/optimization-level-2.ts > do not create empty pattern via ..",
+   "characters": 755882,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1051231645,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/optimization-level-2.ts > explicit pattern coalescing and optimization > linux > **/../x",
+   "characters": 755882,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/optimization-level-2.ts > explicit pattern coalescing and optimization > linux > **/../x\",\"status\":\"fail\",\"ms\":0,\"asserts\":0,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":20031},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":74274},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":75388},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306913},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":3505}]}}\n",
+   "fuel": 1053985843,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/optimization-level-2.ts > explicit pattern coalescing and optimization > linux > */../**",
+   "characters": 755882,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/optimization-level-2.ts > explicit pattern coalescing and optimization > linux > */../**\",\"status\":\"fail\",\"ms\":0,\"asserts\":0,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":20031},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":74274},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":75388},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306913},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":3505}]}}\n",
+   "fuel": 1054023205,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/optimization-level-2.ts > explicit pattern coalescing and optimization > linux > */../**/?/*/[a-z]",
+   "characters": 755882,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/optimization-level-2.ts > explicit pattern coalescing and optimization > linux > */../**/?/*/[a-z]\",\"status\":\"fail\",\"ms\":0,\"asserts\":0,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":20031},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":74274},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":75388},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306913},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":3505}]}}\n",
+   "fuel": 1053970998,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/optimization-level-2.ts > explicit pattern coalescing and optimization > linux > ./**/../x/y",
+   "characters": 755882,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/optimization-level-2.ts > explicit pattern coalescing and optimization > linux > ./**/../x/y\",\"status\":\"fail\",\"ms\":0,\"asserts\":0,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":20031},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":74274},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":75388},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306913},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":3505}]}}\n",
+   "fuel": 1053949148,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/optimization-level-2.ts > explicit pattern coalescing and optimization > win32 > a/b/c/**///../x/y/z",
+   "characters": 755882,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/optimization-level-2.ts > explicit pattern coalescing and optimization > win32 > a/b/c/**///../x/y/z\",\"status\":\"fail\",\"ms\":0,\"asserts\":0,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":20031},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":74274},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":75388},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306913},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":3505}]}}\n",
+   "fuel": 1053932993,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/optimization-level-2.ts > explicit pattern coalescing and optimization > win32 > a/b/c/..///d",
+   "characters": 755882,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/optimization-level-2.ts > explicit pattern coalescing and optimization > win32 > a/b/c/..///d\",\"status\":\"fail\",\"ms\":0,\"asserts\":0,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":20031},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":74274},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":75388},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306913},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":3505}]}}\n",
+   "fuel": 1053950500,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/optimization-level-2.ts > explicit pattern coalescing and optimization > win32 > {a,*,b}",
+   "characters": 755882,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/optimization-level-2.ts > explicit pattern coalescing and optimization > win32 > {a,*,b}\",\"status\":\"fail\",\"ms\":0,\"asserts\":0,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4816},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":20031},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":74274},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":75388},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306913},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":3505}]}}\n",
+   "fuel": 1054000752,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/optimization-level-2.ts > preprocess out multiple ** portions, opt 2",
+   "characters": 755882,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1052221443,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/preprocess-limits.ts > ** rows are not merged with rows of another shape",
+   "characters": 726269,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 981025103,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/split-cache.ts > level 2 does not change the shared parts",
+   "characters": 725117,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 978172188,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/unc.ts > UNC drive letter paths match normal paths > f=//./share/x p=//share/* o={\"optimizationLevel\":2} > both \\",
+   "characters": 728701,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 991736269,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/unc.ts > UNC drive letter paths match normal paths > f=//?/UNC/host/s1/x p=//h*/s?/x > pattern \\",
+   "characters": 728701,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 992008963,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/unc.ts > UNC drive letter paths match normal paths > f=//?/d:/x p=//?/c:/* > both \\",
+   "characters": 728701,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 991616366,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/unc.ts > UNC drive letter paths match normal paths > f=//HOST/share/z p=//h*/share/* > / only",
+   "characters": 728701,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 991770321,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/unc.ts > UNC drive letter paths match normal paths > f=//host/share/Z p=//HOST/SHARE/z o={\"nocase\":true} > file \\",
+   "characters": 728701,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 991537386,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/unc.ts > UNC drive letter paths match normal paths > f=//host/share/z p=//Host/Share/z > file \\",
+   "characters": 728701,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 991356731,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/unc.ts > UNC drive letter paths match normal paths > f=//x/c:/x p=//?/c:/* > file \\",
+   "characters": 728701,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 991524388,
+   "seconds": 0.1,
+   "suite": "tests"
+  },
+  {
+   "id": "test/unc.ts > UNC drive letter paths match normal paths > f=c:/x p=//?/C:/* > file \\",
+   "characters": 728701,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 991422175,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/win-path-sep.js > override with options",
+   "characters": 738110,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: mockImport does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/win-path-sep.js > override with options\",\"status\":\"fail\",\"ms\":0,\"asserts\":0,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4813},\"kind\":\"error\",\"message\":\"Error: mockImport does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":7,\"column\":4813},{\"file\":\"../<cmdline>\",\"line\":6,\"column\":20031},{\"file\":\"../<cmdline>\",\"line\":172,\"column\":58158},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306913},{\"file\":\"../<cmdline>\",\"line\":165,\"column\":3505}]}}\n",
+   "fuel": 1020553327,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/windows-no-magic-root.ts > no magic the root > //host/share/",
+   "characters": 725339,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: assert.snapshot does not work in the Workers runtime {\"type\":\"test-end\",\"id\":\"test/windows-no-magic-root.ts > no magic the root > //host/share/\",\"status\":\"fail\",\"ms\":0,\"asserts\":1,\"failure\":{\"at\":{\"file\":\"../<cmdline>\",\"line\":6,\"column\":23305},\"kind\":\"error\",\"message\":\"Error: assert.snapshot does not work in the Workers runtime\",\"stack\":[{\"file\":\"../<cmdline>\",\"line\":6,\"column\":23305},{\"file\":\"../<cmdline>\",\"line\":19,\"column\":144},{\"file\":\"../<cmdline>\",\"line\":161,\"column\":3626},{\"file\":\"../<cmdline>\",\"line\":167,\"column\":57543},{\"file\":\"../<cmdline>\",\"line\":1,\"column\":306906},{\"file\":\"../<cmdline>\",\"line\":164,\"column\":3505}]}}\n",
+   "fuel": 982015688,
+   "seconds": 0.2,
+   "suite": "tests"
+  },
+  {
+   "id": "test/windows-root-dotdot.ts > match results",
+   "characters": 725854,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 989664648,
+   "seconds": 0.1,
+   "suite": "tests"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "repository": "iptv-org/iptv",
+ "commit": "5e20e341ce4598a7b8748ecedd98555b43cd77c3",
+ "of": "fits",
+ "may fit": 7,
+ "drawn": 7,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.6
+  },
+  {
+   "step": "install: npm install",
+   "exit": 0,
+   "seconds": 42.4
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 0.8
+  }
+ ],
+ "tried": [
+  {
+   "id": "tests/proxyParser.test.ts > ProxyParser > decodes URL-encoded credentials",
+   "characters": 1699777,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2718356447,
+   "seconds": 0.8,
+   "suite": "tests"
+  },
+  {
+   "id": "tests/proxyParser.test.ts > ProxyParser > decodes credentials once and preserves literal plus signs",
+   "characters": 1699777,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2718097488,
+   "seconds": 0.8,
+   "suite": "tests"
+  },
+  {
+   "id": "tests/proxyParser.test.ts > ProxyParser > does not add authentication when credentials are absent",
+   "characters": 1699777,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2717056641,
+   "seconds": 0.8,
+   "suite": "tests"
+  },
+  {
+   "id": "tests/proxyParser.test.ts > ProxyParser > preserves plain credentials",
+   "characters": 1699777,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2717287143,
+   "seconds": 0.8,
+   "suite": "tests"
+  },
+  {
+   "id": "tests/utils.test.ts > parseStreamInfo > reads the resolution of a master playlist without CODECS",
+   "characters": 2675939,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 4384120597,
+   "seconds": 0.6,
+   "suite": "tests"
+  },
+  {
+   "id": "tests/utils.test.ts > parseStreamInfo > reads the resolution of a master playlist without FRAME-RATE",
+   "characters": 2675939,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 4384941975,
+   "seconds": 0.9,
+   "suite": "tests"
+  },
+  {
+   "id": "tests/utils.test.ts > parseStreamInfo > returns nothing for a media playlist or a master playlist without RESOLUTION",
+   "characters": 2675939,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 4384666482,
+   "seconds": 0.9,
+   "suite": "tests"
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "repository": "colinhacks/zod",
+ "commit": "a68a1aee7b3b4c189bac19680dd6f0a1ac9e9e9f",
+ "of": "fits",
+ "may fit": 7453,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.6
+  },
+  {
+   "step": "before: npm install -g @nubjs/nub@0.8.3",
+   "exit": 0,
+   "seconds": 2.0
+  },
+  {
+   "step": "install: nub install --frozen-lockfile",
+   "exit": 0,
+   "seconds": 15.9
+  },
+  {
+   "step": "install: grep -rl typecheck --include='vitest*' --exclude-dir=node_modules . | xargs sed -i 's/enabled: true/enabled: false/'",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "build: nub run build",
+   "exit": 0,
+   "seconds": 14.0
+  },
+  {
+   "step": "pack",
+   "exit": 0,
+   "seconds": 4.4
+  }
+ ],
+ "tried": [
+  {
+   "id": "packages/zod/src/v3/tests/catch.test.ts > catch replace wrong types #2",
+   "characters": 1177539,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1560429684,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v3/tests/catch.test.ts > removeCatch #2",
+   "characters": 1177539,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1553639969,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v3/tests/error.test.ts > literal default error message",
+   "characters": 1179523,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1559737877,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v3/tests/transformer.test.ts > sync coercion async error",
+   "characters": 1170139,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1536128713,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/async-parsing.test.ts > promise async parse bad",
+   "characters": 1249640,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1850725708,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/codec-examples.test.ts > numberToBigInt codec",
+   "characters": 1262326,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1879964320,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/cyclic-data.test.ts > a cycle that closes after an await is a back-edge, not a wait #3",
+   "characters": 1704873,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2534269492,
+   "seconds": 0.6,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/detached-methods.test.ts > detached chained calls work \u2014 schema.optional then parse #3",
+   "characters": 1228913,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1761381434,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/discriminated-unions.test.ts > nested discriminated unions #2",
+   "characters": 1256935,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1870932284,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/enum.test.ts > get options #3",
+   "characters": 1212675,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1680541850,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/error-utils.test.ts > regular error #2",
+   "characters": 1684811,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2432866229,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/error-utils.test.ts > z.formatError handles Object.prototype property path: __proto__",
+   "characters": 1684811,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2433380520,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/error.test.ts > custom path",
+   "characters": 1749992,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2677414516,
+   "seconds": 0.6,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/index.test.ts > z.enum #2",
+   "characters": 1695576,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2511214703,
+   "seconds": 0.6,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/index.test.ts > z.iso.time #2",
+   "characters": 1695576,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2525677092,
+   "seconds": 0.6,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/intersection.test.ts > invalid array merge (incompatible lengths) #3",
+   "characters": 1255296,
+   "passed": false,
+   "said": "",
+   "trap": "exit 1",
+   "err": "NOT PASSED: Error: Snapshot `invalid array merge (incompatible lengths) 1` mismatched\n    at createMismatchError (<cmdline>:85:2392)\n    at assert (<cmdline>:86:8564)\n    at <anonymous> (<cmdline>:90:26090)\n    at apply (native)\n    at methodWrapper (<cmdline>:5:28008)\n    at <anonymous> (<cmdline>:111:1809)\n    at <anonymous> (<cmdline>:70:38356)\n    at <anonymous> (<cmdline>:77:6885)\n    at <anonymous> (<cmdline>:77:17594)\n    at Promise (native)\n\n",
+   "fuel": 1844297628,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/number.test.ts > Infinity validation #2",
+   "characters": 1290254,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1889864904,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/object.test.ts > extend() should return schema with new key #2",
+   "characters": 1317680,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2018007123,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/object.test.ts > unknownkeys merging #3",
+   "characters": 1317680,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2020094993,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/properties.test.ts > z.properties async",
+   "characters": 1667152,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2360543998,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/registries.test.ts > z.registry",
+   "characters": 1239046,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1790863540,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/to-json-schema.test.ts > id is stripped from definitions entries (draft-04) #2",
+   "characters": 2205165,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 3410011244,
+   "seconds": 0.7,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/classic/tests/to-json-schema.test.ts > toJSONSchema > nullable compacts to a type array #3",
+   "characters": 2205165,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 3437653973,
+   "seconds": 0.8,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/core/tests/compile-differential.test.ts > readonly",
+   "characters": 1345830,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2115828875,
+   "seconds": 0.5,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/core/tests/compile.test.ts > ipv6 compiled rejects regex-passing but URL-rejecting values #2",
+   "characters": 1728200,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2723793413,
+   "seconds": 0.6,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/core/tests/compile.test.ts > withParser rejects a parser whose output contradicts the schema",
+   "characters": 1728200,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 2709157528,
+   "seconds": 0.6,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/core/tests/locales/ru.test.ts > Russian localization > pluralization rules > set pluralization > correctly pluralizes 11 set #2",
+   "characters": 1095941,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1396676066,
+   "seconds": 0.3,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/mini/tests/index.test.ts > def typing #2",
+   "characters": 1303677,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1978850524,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/mini/tests/index.test.ts > z.symbol",
+   "characters": 1303677,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1950773536,
+   "seconds": 0.4,
+   "suite": "tests"
+  },
+  {
+   "id": "packages/zod/src/v4/mini/tests/string.test.ts > z.e164 #2",
+   "characters": 1132322,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "",
+   "fuel": 1548325801,
+   "seconds": 0.3,
+   "suite": "tests"
+  }
+ ]
+}
