@@ -11,10 +11,12 @@ import stat as modes
 import sys
 
 PLAN = "@PLAN@"  # argv, cwd, path, environ, folders, size, and files: name -> [offset, length]
-DATA = b"@DATA@"  # all files one after another, not compressed: the sandbox's Python has no zlib
+WORDS = "@WORDS@"  # frequent words, each of which is one character of DATA from FIRST on: the sandbox's Python has no zlib, and a task is counted in characters
+DATA = "@DATA@"  # all files one after another, a character a byte
+FIRST = 0x4E00
 
 plan = json.loads(PLAN)
-blob = DATA
+blob = DATA.translate({FIRST + i: word for i, word in enumerate(WORDS.split("\0"))}).encode("latin-1")
 if len(blob) != plan["size"]:
     sys.exit("the files did not arrive whole")
 files = {name: blob[at:at + size] for name, (at, size) in plan["files"].items()}
@@ -22,7 +24,7 @@ files["/dev/null"] = b""
 folders = {"/"}
 here = plan["cwd"]
 REAL = {name: getattr(os, name) for name in ("stat", "lstat", "listdir", "scandir", "open", "access") if hasattr(os, name)}
-real_open = io.open
+real_open, real_get_data = io.open, importlib.machinery.SourceFileLoader.get_data
 
 
 def add_folder(path):
@@ -215,17 +217,14 @@ def readlink(path, **_):
     fail(errno.EINVAL, path)
 
 
-class Loader(importlib.machinery.SourceFileLoader):
-    def get_data(self, path):
-        if full(path) not in files:
-            fail(errno.ENOENT, path)
+def get_data(self, path):
+    if full(path) in files:
         return files[full(path)]
+    return real_get_data(self, path)
 
-    def path_stats(self, path):
-        return {"mtime": 0, "size": len(files[full(path)])}
 
-    def set_data(self, path, data, *, _mode=0o666):
-        pass
+def path_stats(self, path):
+    return {"mtime": 0, "size": stat(path).st_size}
 
 
 class Finder:
@@ -236,7 +235,7 @@ class Finder:
             base = posixpath.join(full(folder or "."), last)
             for file, inside in ((base + "/__init__.py", [base]), (base + ".py", None)):
                 if file in files:
-                    return importlib.util.spec_from_file_location(name, file, loader=Loader(name, file), submodule_search_locations=inside)
+                    return importlib.util.spec_from_file_location(name, file, submodule_search_locations=inside)
             if base in folders:
                 spaces.append(base)
         if spaces:
@@ -264,6 +263,10 @@ def put_in():
     for name, value in dict(getuid=lambda: 0, geteuid=lambda: 0, umask=lambda mask: 0o22).items():
         if not hasattr(os, name):
             setattr(os, name, value)
+    for loader in (importlib.machinery.SourceFileLoader, importlib.machinery.SourcelessFileLoader):
+        loader.get_data = get_data
+    importlib.machinery.SourceFileLoader.path_stats = path_stats
+    importlib.machinery.SourceFileLoader.set_data = lambda *a, **k: None
     builtins.open = io.open = open_
     io.open_code = lambda path: open_(path, "rb")
     sys.path[:] = [p for p in sys.path if p] + plan["path"]
@@ -287,7 +290,8 @@ def main():
     sys.stdout = sys.stderr
     code = pytest.main([*plan["argv"], asked], plugins=[told])
     sys.stdout = out
-    good = told.ends.get(asked) == ["passed"] * 3
+    ends = told.ends.get(asked, [])   # set up, called, torn down, and one more for each subtest
+    good = int(code) == 0 and len(ends) >= 3 and set(ends) == {"passed"}
     print("passed" if good else f"not passed: exit {int(code)}, {told.ends}"[:2000])
     sys.stdout.flush()
 

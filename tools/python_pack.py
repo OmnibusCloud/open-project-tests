@@ -5,7 +5,7 @@ For GitHub's runners only: it runs a stranger's code.
 
 --of fits draws among the tests that touch nothing the sandbox lacks; --of files among those whose only touch is files, read or written, which the
 program carries along. Needs the package wasmtime. Leaves tasks.jsonl (a taskset of Verify) and tried.json."""
-import argparse, json, os, random, shutil, sys, tempfile, time
+import argparse, collections, glob, json, os, random, re, shutil, sys, tempfile, time
 from python_look import read, why_not
 from python_run import HERE, INSTALL_S, WORK, step
 SEED, VERSION, FUEL, MEMORY, OF_A_TASK = 20261218, "3.14", 240_000_000_000, 2 << 30, 8_000_000
@@ -21,6 +21,22 @@ def candidates(folder, suite, which):
             reasons = why_not(t)
             if not reasons if which == "fits" else reasons and set(reasons) <= {"read", "written"}:
                 yield t["id"], tuple(t["needs"] + t["may need"])
+
+
+def literal(text):
+    """A string literal of the text that is as long as the text, all but for what must be escaped."""
+    text = text.replace("\\", "\\\\").replace("\r", "\\r").replace("\0", "\\x00").replace("'", "\\'")
+    return "'''" + text + "'''"
+
+
+def shorter(blob):
+    """(words, text): the bytes as characters, each frequent word as one character."""
+    text, first, most = blob.decode("latin-1"), 0x4E00, 20_000
+    word = re.compile(r"[ \n]*[A-Za-z_][A-Za-z_0-9]*|[ \n]+|[-=#.\"]{4,}")
+    counts = collections.Counter(word.findall(text))
+    best = sorted(counts, key=lambda w: (len(w) + 1 - (len(w) - 1) * counts[w], w))[:most]
+    codes = {w: chr(first + i) for i, w in enumerate(w for w in best if (len(w) - 1) * counts[w] > len(w) + 1)}
+    return "\0".join(codes), word.sub(lambda m: codes.get(m[0], m[0]), text)
 
 
 def program(asked, needs, env, python, cwd, root, args, log):
@@ -40,17 +56,22 @@ def program(asked, needs, env, python, cwd, root, args, log):
     ours = (root + os.sep, env["VIRTUAL_ENV"] + os.sep)
     inside = lambda path: path == root or path.startswith(ours)
     index, blob = {}, bytearray()
-    for name in sorted({n for k, n in lines if k == "file" and inside(n) and not n.endswith((".so", ".pyc", ".pyd"))}):
+    wanted = {n for k, n in lines if k == "file" and inside(n)}
+    for name in [n for n in wanted if n.endswith(".so") and os.sep + "site-packages" + os.sep in n]:
+        home, _, rest = name.partition(os.sep + "site-packages" + os.sep)   # what a package uses where its compiled part is missing was not opened here: all of its source goes along
+        if os.sep in rest:
+            wanted.update(glob.glob(os.path.join(home, "site-packages", rest.split(os.sep)[0], "**", "*.py"), recursive=True))
+    for name in sorted(n for n in wanted if not n.endswith((".so", ".pyc", ".pyd"))):
         with open(name, "rb") as f:
             data = f.read()
         index[name] = [len(blob), len(data)]
         blob += data
     keep = {k: v for k, v in env.items() if k in ("PYTHONWARNINGS", "CI", "MPLBACKEND")}
-    plan = {"argv": [*options, *args], "cwd": cwd, "path": [n for k, n in lines if k == "path" and inside(n)], "environ": {"HOME": "/home", "PATH": "/bin", "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "", **keep},
+    plan = {"argv": [*options, *args], "cwd": cwd, "path": [n for k, n in lines if k == "path" and inside(n)], "environ": {"HOME": "/home", "PATH": "/bin", **keep},
             "size": len(blob), "files": index, "folders": [n for k, n in lines if k == "folder" and inside(n)] + [cwd, "/tmp", "/home"]}
-    plan["environ"].pop("PYTEST_DISABLE_PLUGIN_AUTOLOAD")
     guest = open(os.path.join(HERE, "carrier", "guest.py"), encoding="utf-8").read()
-    text = guest.replace('"@PLAN@"', repr(json.dumps(plan))).replace('b"@DATA@"', repr(bytes(blob)))
+    words, data = shorter(bytes(blob))
+    text = guest.replace('"@PLAN@"', literal(json.dumps(plan))).replace('"@WORDS@"', literal(words)).replace('"@DATA@"', literal(data))
     return (text, None) if len(text) <= OF_A_TASK else (None, f"larger than a task may be: {len(text):,} characters")
 
 
@@ -142,7 +163,7 @@ def main():
                         "suite": [{"expected_stdout": "passed\n"}], "limits": {"fuel": FUEL, "memory": MEMORY}}
                 tasks.write(json.dumps(task) + "\n")
                 row.update(characters=len(text), **sandbox.run(text, [asked]))
-                print(f"  {asked}: {'passed' if row['passed'] else 'NOT'} {row['fuel'] / 1e9:.1f}e9 {row['seconds']} s {row['trap'] or ''} {'' if row['passed'] else row['said'][-300:] + row['err'][-700:]}", flush=True)
+                print(f"  {asked}: {'passed' if row['passed'] else 'NOT'} {row['characters']:,} characters {row['fuel'] / 1e9:.1f}e9 {row['seconds']} s {row['trap'] or ''} {'' if row['passed'] else row['said'][-300:] + row['err'][-700:]}", flush=True)
             shutil.rmtree(venv, ignore_errors=True)
     with open(os.path.join(out, "tried.json"), "w", encoding="utf-8") as f:
         json.dump({"repository": o.repository, "commit": about["commit"], "of": o.of, "may fit": len(all_), "drawn": len(drawn), "steps": steps, "tried": tried}, f, indent=1)
