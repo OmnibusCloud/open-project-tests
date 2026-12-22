@@ -164,3 +164,12 @@ such a package in their turn.
 - *Seen before this note:* four tests of each project, by the same draw, several times over while the packing was made. At the last look before it all four passed for zod,
   entities, js-yaml, iptv and iconv-lite, three for postcss (the fourth's file reads a folder while it is loaded), two for tech-interview-handbook (`vi.resetModules`); ajv,
   minimatch, lru-cache and freeCodeCamp had not got through yet. TradingAgents has no tests.
+
+**2026-12-22, before the thirty tests of each TypeScript project were tried.** How the share that fits is applied to the functions (section 4, points 4 and 5), which was left open. Python's
+numbers were known when this was written.
+
+- **The measure of a project** is the functions entered by the tests that may fit, times the share of the drawn tests that fit, out of all that passing tests enter. This is the
+  careful side: a function that many tests enter needs only one of them. The interval is Wilson's, 95%, of that share. Where every test that may fit was run, the functions are those of the
+  tests that fit, and nothing is estimated.
+- **A project whose tests enter no function with a branch** has no share. The median is given without such projects, and with them counted as none.
+- **A test runs in the sandbox's own runtime on one system first.** Only what passes there goes on to Windows, Linux and macOS; what does not pass there does not fit.
