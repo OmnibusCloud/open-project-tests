@@ -1,0 +1,61 @@
+{
+ "repository": "rust-lang/hashbrown",
+ "commit": "b904f429334da7da91aa10e3cabf43889e3cfc11",
+ "language": "Rust",
+ "rust": "stable",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.5
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 4.8
+    },
+    {
+     "step": "outcomes: ",
+     "exit": 0,
+     "seconds": 18.0
+    },
+    {
+     "step": "outcomes: --features rustc-internal-api,serde,rayon",
+     "exit": 0,
+     "seconds": 5.8
+    },
+    {
+     "step": "touch: ",
+     "exit": 0,
+     "seconds": 42.0
+    },
+    {
+     "step": "touch: --features rustc-internal-api,serde,rayon",
+     "exit": 0,
+     "seconds": 34.7
+    },
+    {
+     "step": "build for wasm32-wasip1: ",
+     "exit": 101
+    },
+    {
+     "step": "build for wasm32-wasip1: --features rustc-internal-api,serde,rayon",
+     "exit": 101
+    },
+    {
+     "step": "build for wasm32-wasip1 without criterion: ",
+     "exit": 0
+    },
+    {
+     "step": "build for wasm32-wasip1 without criterion: --features rustc-internal-api,serde,rayon",
+     "exit": 0
+    }
+   ]
+  }
+ ],
+ "doctests": 573,
+ "modules": []
+}

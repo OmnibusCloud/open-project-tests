@@ -46,8 +46,9 @@ const carry = runner => ({
     // A file is told the place it would have in the project.
     build.onLoad({ filter: /\.[cm]?[jt]sx?$/ }, async a => {
       const inside = path.relative(root, a.path).split(path.sep).join('/')
-      if (inside.startsWith('..') || inside.includes('node_modules/')) return
+      if (inside.startsWith('..')) return
       let text = await fs.promises.readFile(a.path, 'utf8')
+      if (inside.includes('node_modules/') && !/import\.meta\.|__filename|__dirname/.test(text)) return
       const place = `${GUEST_ROOT}/${inside}`, loader = LOADERS[path.extname(a.path)]
       text = text.replaceAll('import.meta.url', JSON.stringify('file://' + place)).replaceAll('import.meta.filename', JSON.stringify(place)).replaceAll('import.meta.dirname', JSON.stringify(path.posix.dirname(place)))
       const names = Object.entries({ __filename: place, __dirname: path.posix.dirname(place) }).filter(([n]) => new RegExp(`(?<![\\w$.])${n}\\b`).test(text) && !new RegExp(`(const|let|var|function|class) +${n}\\b`).test(text))

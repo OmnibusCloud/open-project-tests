@@ -1,0 +1,366 @@
+{
+ "repository": "yaml/pyyaml",
+ "commit": "a93e028b5f193cbd80e188f983fa2ff8d30c02f2",
+ "of": "fits",
+ "may fit": 32,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.5
+  },
+  {
+   "step": "before",
+   "exit": 0,
+   "seconds": 1.1
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 8.4
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/test_dump_load.py::test_dump",
+   "characters": 923468,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_dump_load.py .                                                [100%]\n\n============================== 1 passed in 0.13s ===============================\n",
+   "fuel": 9895335402,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_dump_load.py::test_load_no_loader",
+   "characters": 923478,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_dump_load.py .                                                [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9896099773,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_dump_load.py::test_load_safeloader",
+   "characters": 923479,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_dump_load.py .                                                [100%]\n\n============================== 1 passed in 0.13s ===============================\n",
+   "fuel": 9896215915,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_libyaml_recursion_control.py::test_recursion_controls",
+   "characters": 924278,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/test_libyaml_recursion_control.py ___________\ntests/test_libyaml_recursion_control.py:34: in <module>\n    @pytest.mark.parametrize(\"loader\", [yaml.CLoader, yaml.CBaseLoader, yaml.CSafeLoader, yaml.CFullLoader, yaml.CUnsafeLoader])\n                                        ^^^^^^^^^^^^\nE   AttributeError: module 'yaml' has no attribute 'CLoader'. Did you mean: 'Loader'?\n=========================== short test summary info ============================\nERROR tests/test_libyaml_recursion_control.py - AttributeError: module 'yaml' has no attribute 'CLoader'. Did you mean: 'Loader'?\n=============================== 1 error in 0.15s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_libyaml_recursion_control.py::test_recursion_controls\n\n",
+   "fuel": 10005110716,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_cyclic_merge[&a {<<: {y: 9, x: 9, <<: [*a]}, x: 1}-expected2]",
+   "characters": 928315,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9967887294,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_cyclic_merge[&a {x: 1, <<: &b {y: 2, <<: *a}}-expected1]",
+   "characters": 928310,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9967551566,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_cyclic_merge[&a {x: 1, <<: *a}-expected0]",
+   "characters": 928295,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9965631988,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_duplicate_merge_keys",
+   "characters": 928274,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9965635069,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_flatten_mapping_deduplicates_fanout_merge_keys[CSafeLoader]",
+   "characters": 928313,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items\n\n============================ no tests ran in 0.14s =============================\nERROR: not found: /home/runner/work/_temp/project/code/tests/test_merge.py::test_flatten_mapping_deduplicates_fanout_merge_keys\n(no match in any of [<Module test_merge.py>])\n\n",
+   "fuel": 9956723632,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_flatten_mapping_deduplicates_fanout_merge_keys[SafeLoader]",
+   "characters": 928312,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 10001300148,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_flatten_mapping_skips_duplicate_direct_merge_nodes[CSafeLoader]",
+   "characters": 928317,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items\n\n============================ no tests ran in 0.14s =============================\nERROR: not found: /home/runner/work/_temp/project/code/tests/test_merge.py::test_flatten_mapping_skips_duplicate_direct_merge_nodes\n(no match in any of [<Module test_merge.py>])\n\n",
+   "fuel": 9955938738,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_flatten_mapping_skips_duplicate_direct_merge_nodes[SafeLoader]",
+   "characters": 928316,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9968285702,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_flatten_mapping_skips_duplicate_sequence_merge_nodes[CSafeLoader]",
+   "characters": 928319,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items\n\n============================ no tests ran in 0.14s =============================\nERROR: not found: /home/runner/work/_temp/project/code/tests/test_merge.py::test_flatten_mapping_skips_duplicate_sequence_merge_nodes\n(no match in any of [<Module test_merge.py>])\n\n",
+   "fuel": 9955885397,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_flatten_mapping_skips_duplicate_sequence_merge_nodes[SafeLoader]",
+   "characters": 928318,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9968604843,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_flatten_mapping_skips_nested_duplicate_merge_nodes[CSafeLoader]",
+   "characters": 928317,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items\n\n============================ no tests ran in 0.14s =============================\nERROR: not found: /home/runner/work/_temp/project/code/tests/test_merge.py::test_flatten_mapping_skips_nested_duplicate_merge_nodes\n(no match in any of [<Module test_merge.py>])\n\n",
+   "fuel": 9955938161,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_flatten_mapping_skips_nested_duplicate_merge_nodes[SafeLoader]",
+   "characters": 928316,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9973120057,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_flatten_subclass_override[t: {<<: [[1, 2]]}-ConstructorError]",
+   "characters": 928315,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9967357567,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_flatten_subclass_override[t: {<<: [{a: 1}, 5]}-ConstructorError]",
+   "characters": 928318,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9967637471,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_merge_key_passthru",
+   "characters": 928272,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9968321379,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_merge_key_spec_order",
+   "characters": 928274,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9966954233,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_merge_nonscalar_keys",
+   "characters": 928274,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9970001714,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_merged_insertion_order_preserved[t: {<<: {1: a}, true: b}-expected1]",
+   "characters": 928322,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9967606289,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_merged_insertion_order_preserved[{b: &b {x: 1, y: 2}, t: {<<: *b, z: 3} }-expected0]",
+   "characters": 928338,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.16s ===============================\n",
+   "fuel": 9968790687,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_merged_insertion_order_preserved[{s: &s {1: a, true: b}, t: {<<: *s}}-expected2]",
+   "characters": 928334,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9968252697,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_node_hash_eq[ScalarNode]",
+   "characters": 928278,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9962207506,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_node_hash_eq[SequenceNode]",
+   "characters": 928280,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9961866951,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_nonhashable_key_merge",
+   "characters": 928275,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9969776220,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_tagged_merge_keys",
+   "characters": 928271,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9972173207,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_merge.py::test_value_tag_conversion",
+   "characters": 928274,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_merge.py .                                                    [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9963042631,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_type_quirks.py::test_sexagesimal_int_place_limit",
+   "characters": 923623,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_type_quirks.py .                                              [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9947097186,
+   "seconds": 1.5
+  }
+ ]
+}

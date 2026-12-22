@@ -1,0 +1,346 @@
+{
+ "repository": "TheAlgorithms/Python",
+ "commit": "9059f70e80e3be3c987b9e7c20d63f5053b0d440",
+ "of": "fits",
+ "may fit": 3004,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 1.2
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 1.4
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "bit_manipulation/binary_and_operator.py::bit_manipulation.binary_and_operator.binary_and",
+   "characters": 853548,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nbit_manipulation/binary_and_operator.py .                                [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9079119981,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "bit_manipulation/bitwise_addition_recursive.py::bit_manipulation.bitwise_addition_recursive.bitwise_addition_recursive",
+   "characters": 853083,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nbit_manipulation/bitwise_addition_recursive.py .                         [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9075509658,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "boolean_algebra/quine_mc_cluskey.py::boolean_algebra.quine_mc_cluskey.decimal_to_binary",
+   "characters": 854752,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nboolean_algebra/quine_mc_cluskey.py .                                    [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9086332319,
+   "seconds": 1.2
+  },
+  {
+   "suite": "tests",
+   "id": "data_structures/binary_tree/is_sum_tree.py::data_structures.binary_tree.is_sum_tree.Node.is_sum_node",
+   "characters": 854093,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ndata_structures/binary_tree/is_sum_tree.py .                             [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9104752716,
+   "seconds": 1.2
+  },
+  {
+   "suite": "tests",
+   "id": "data_structures/heap/heap.py::data_structures.heap.heap.Heap.parent_index",
+   "characters": 855866,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ndata_structures/heap/heap.py .                                           [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9113347283,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "data_structures/linked_list/singly_linked_list.py::data_structures.linked_list.singly_linked_list.LinkedList.print_list",
+   "characters": 859897,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ndata_structures/linked_list/singly_linked_list.py .                      [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9169512606,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "data_structures/stacks/stack_tracking_min_max.py::data_structures.stacks.stack_tracking_min_max.MinMaxStack.get_current_max",
+   "characters": 854137,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ndata_structures/stacks/stack_tracking_min_max.py .                       [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9094797138,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "divide_and_conquer/convex_hull.py::divide_and_conquer.convex_hull._validate_input",
+   "characters": 860094,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ndivide_and_conquer/convex_hull.py .                                      [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9134250405,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "genetic_algorithm/travelling_salesman_problem.py::genetic_algorithm.travelling_salesman_problem.crossing",
+   "characters": 859320,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ngenetic_algorithm/travelling_salesman_problem.py .                       [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9123470997,
+   "seconds": 1.2
+  },
+  {
+   "suite": "tests",
+   "id": "geometry/geometry.py::geometry.geometry.Polygon.get_vertices",
+   "characters": 858701,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ngeometry/geometry.py .                                                   [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9167030220,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "geometry/rotating_calipers.py::geometry.rotating_calipers.cross_product",
+   "characters": 856177,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ngeometry/rotating_calipers.py .                                          [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9093235634,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "graphs/ant_colony_optimization_algorithms.py::graphs.ant_colony_optimization_algorithms.distance",
+   "characters": 857170,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ngraphs/ant_colony_optimization_algorithms.py .                           [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9095952209,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "graphs/breadth_first_search_shortest_path.py::graphs.breadth_first_search_shortest_path.Graph.shortest_path",
+   "characters": 853883,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ngraphs/breadth_first_search_shortest_path.py .                           [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9076339534,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "graphs/connected_components.py::graphs.connected_components.dfs",
+   "characters": 853312,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ngraphs/connected_components.py .                                         [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9068858621,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "graphs/finding_bridges.py::graphs.finding_bridges.compute_bridges",
+   "characters": 853861,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ngraphs/finding_bridges.py .                                              [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9075725923,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "graphs/graph_centrality.py::graphs.graph_centrality.test_cyclic_graph",
+   "characters": 858672,
+   "runtime": "python-3.14.6-numpy-2.5.4"
+  },
+  {
+   "suite": "tests",
+   "id": "graphs/tests/test_min_spanning_tree_kruskal.py::test_kruskal_successful_result",
+   "characters": 853941,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ngraphs/tests/test_min_spanning_tree_kruskal.py .                         [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9081616396,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "maths/collatz_sequence.py::maths.collatz_sequence.collatz_sequence",
+   "characters": 853904,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nmaths/collatz_sequence.py .                                              [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9076293563,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "maths/double_factorial.py::maths.double_factorial.double_factorial_iterative",
+   "characters": 853163,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nmaths/double_factorial.py .                                              [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9074114072,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "maths/largest_of_very_large_numbers.py::maths.largest_of_very_large_numbers.res",
+   "characters": 853036,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nmaths/largest_of_very_large_numbers.py .                                 [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9067229277,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "maths/numerical_analysis/adams_bashforth.py::maths.numerical_analysis.adams_bashforth.AdamsBashforth.step_2",
+   "characters": 856292,
+   "runtime": "python-3.14.6-numpy-2.5.4"
+  },
+  {
+   "suite": "tests",
+   "id": "maths/special_numbers/disarum_number.py::maths.special_numbers.disarum_number.is_disarium_number",
+   "characters": 853160,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nmaths/special_numbers/disarum_number.py .                                [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9079645868,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "maths/test_prime_check.py::Test::test_not_primes",
+   "characters": 853381,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nmaths/test_prime_check.py .                                              [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9079868639,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "maths/volume.py::maths.volume.vol_conical_frustum",
+   "characters": 860498,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nmaths/volume.py .                                                        [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9148678067,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "matrix/max_area_of_island.py::matrix.max_area_of_island.find_max_area",
+   "characters": 854331,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nmatrix/max_area_of_island.py .                                           [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9075599583,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "physics/grahams_law.py::physics.grahams_law.second_effusion_rate",
+   "characters": 855133,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nphysics/grahams_law.py .                                                 [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9089878512,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "sorts/odd_even_sort.py::sorts.odd_even_sort.odd_even_sort",
+   "characters": 853468,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nsorts/odd_even_sort.py .                                                 [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9074163318,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "strings/anagrams.py::strings.anagrams.anagram",
+   "characters": 3346169,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\nstrings/anagrams.py .                                                    [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 2.74s ===============================\n",
+   "fuel": 32664393156,
+   "seconds": 4.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_sorts.py::test_sort_matches_builtin[[1.1, -1.1, -1, 1, 0]-binary_insertion_sort]",
+   "characters": 913843,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_sorts.py .                                                    [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.11s ===============================\n",
+   "fuel": 9740874804,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_sorts.py::test_sort_matches_builtin[[3, 3, 1, 2, 2, 1]-patience_sort]",
+   "characters": 913832,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_sorts.py .                                                    [100%]\n\n============================= slowest 10 durations =============================\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n============================== 1 passed in 0.12s ===============================\n",
+   "fuel": 9739932248,
+   "seconds": 1.3
+  }
+ ]
+}

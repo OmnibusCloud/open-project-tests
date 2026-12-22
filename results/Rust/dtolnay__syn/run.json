@@ -1,0 +1,39 @@
+{
+ "repository": "dtolnay/syn",
+ "commit": "7774c5a926eb6902dd4f56dab2a92d8ca53ffe68",
+ "language": "Rust",
+ "rust": "nightly",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.9
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 17.9
+    },
+    {
+     "step": "outcomes: --all-features --release --tests",
+     "exit": 0,
+     "seconds": 118.6
+    },
+    {
+     "step": "touch: --all-features --release --tests",
+     "exit": 0,
+     "seconds": 389.3
+    },
+    {
+     "step": "build for wasm32-wasip1: --all-features --release --tests",
+     "exit": 101
+    }
+   ]
+  }
+ ],
+ "doctests": 0,
+ "modules": []
+}

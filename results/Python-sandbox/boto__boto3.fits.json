@@ -1,0 +1,715 @@
+{
+ "repository": "boto/boto3",
+ "commit": "7be6b63b1e7a335a39340447c025763b2afac68d",
+ "of": "fits",
+ "may fit": 492,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.9
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.4
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 17.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 4.6
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 1.8
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/functional/test_s3.py::TestS3MethodInjection::test_transfer_methods_injected_to_bucket",
+   "characters": 2858082,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_________________ ERROR collecting tests/functional/test_s3.py _________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/functional/test_s3.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR functional/test_s3.py\n=============================== 1 error in 0.33s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/functional/test_s3.py::TestS3MethodInjection::test_transfer_methods_injected_to_bucket\n\n",
+   "fuel": 16162803574,
+   "seconds": 2.0,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_________________ ERROR collecting tests/functional/test_s3.py _________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/functional/test_s3.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nfunctional/test_s3.py:16: in <module>\n    import botocore.stub\n../../venv-tests/src/botocore/botocore/stub.py:17: in <module>\n    from botocore.awsrequest import AWSResponse\n../../venv-tests/src/botocore/botocore/awsrequest.py:22: in <module>\n    import botocore.utils\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR functional/test_s3.py\n=============================== 1 error in 0.56s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/functional/test_s3.py::TestS3MethodInjection::test_transfer_methods_injected_to_bucket\n\n",
+    "fuel": 17891278352,
+    "seconds": 2.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/functional/test_s3.py::TestS3MethodInjection::test_transfer_methods_injected_to_object",
+   "characters": 2858082,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_________________ ERROR collecting tests/functional/test_s3.py _________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/functional/test_s3.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR functional/test_s3.py\n=============================== 1 error in 0.33s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/functional/test_s3.py::TestS3MethodInjection::test_transfer_methods_injected_to_object\n\n",
+   "fuel": 16165525750,
+   "seconds": 2.0,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_________________ ERROR collecting tests/functional/test_s3.py _________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/functional/test_s3.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nfunctional/test_s3.py:16: in <module>\n    import botocore.stub\n../../venv-tests/src/botocore/botocore/stub.py:17: in <module>\n    from botocore.awsrequest import AWSResponse\n../../venv-tests/src/botocore/botocore/awsrequest.py:22: in <module>\n    import botocore.utils\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR functional/test_s3.py\n=============================== 1 error in 0.56s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/functional/test_s3.py::TestS3MethodInjection::test_transfer_methods_injected_to_object\n\n",
+    "fuel": 17891278061,
+    "seconds": 2.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_conditions.py::TestA::test_and",
+   "characters": 1788602,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.32s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestA::test_and\n\n",
+   "fuel": 12945319789,
+   "seconds": 1.8,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_conditions.py:18: in <module>\n    from boto3.dynamodb.conditions import (\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.35s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestA::test_and\n\n",
+    "fuel": 13148507131,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_conditions.py::TestConditionExpressionBuilder::test_build_expression_between",
+   "characters": 1788648,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestConditionExpressionBuilder::test_build_expression_between\n\n",
+   "fuel": 12948126129,
+   "seconds": 1.7,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_conditions.py:18: in <module>\n    from boto3.dynamodb.conditions import (\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.35s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestConditionExpressionBuilder::test_build_expression_between\n\n",
+    "fuel": 13146141911,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_conditions.py::TestConditionExpressionBuilder::test_build_many_map_parts_with_trailing_bracket_is_fast",
+   "characters": 1788674,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestConditionExpressionBuilder::test_build_many_map_parts_with_trailing_bracket_is_fast\n\n",
+   "fuel": 12948326192,
+   "seconds": 1.7,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_conditions.py:18: in <module>\n    from boto3.dynamodb.conditions import (\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.35s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestConditionExpressionBuilder::test_build_many_map_parts_with_trailing_bracket_is_fast\n\n",
+    "fuel": 13146865117,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_conditions.py::TestConditions::test_and_operator_throws_excepetion",
+   "characters": 1788638,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestConditions::test_and_operator_throws_excepetion\n\n",
+   "fuel": 12947318626,
+   "seconds": 1.8,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_conditions.py:18: in <module>\n    from boto3.dynamodb.conditions import (\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.34s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestConditions::test_and_operator_throws_excepetion\n\n",
+    "fuel": 13146335696,
+    "seconds": 1.7
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_conditions.py::TestConditions::test_lt",
+   "characters": 1788610,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.33s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestConditions::test_lt\n\n",
+   "fuel": 12945749631,
+   "seconds": 1.8,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_conditions.py:18: in <module>\n    from boto3.dynamodb.conditions import (\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.35s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestConditions::test_lt\n\n",
+    "fuel": 13146620364,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_conditions.py::TestK::test_lte_equality",
+   "characters": 1788611,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestK::test_lte_equality\n\n",
+   "fuel": 12947333166,
+   "seconds": 1.7,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/dynamodb/test_conditions.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_conditions.py:18: in <module>\n    from boto3.dynamodb.conditions import (\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_conditions.py\n=============================== 1 error in 0.33s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_conditions.py::TestK::test_lte_equality\n\n",
+    "fuel": 13147095810,
+    "seconds": 1.7
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_table.py::BaseTransformationTest::test_batch_write_does_not_immediately_write",
+   "characters": 1780760,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n______________ ERROR collecting tests/unit/dynamodb/test_table.py ______________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_table.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_table.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_table.py::BaseTransformationTest::test_batch_write_does_not_immediately_write\n\n",
+   "fuel": 12927531205,
+   "seconds": 1.7,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n______________ ERROR collecting tests/unit/dynamodb/test_table.py ______________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_table.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_table.py:13: in <module>\n    from boto3.dynamodb.table import BatchWriter\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_table.py\n=============================== 1 error in 0.33s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_table.py::BaseTransformationTest::test_batch_write_does_not_immediately_write\n\n",
+    "fuel": 13007403763,
+    "seconds": 1.7
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_table.py::BaseTransformationTest::test_never_send_more_than_max_batch_size",
+   "characters": 1780757,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n______________ ERROR collecting tests/unit/dynamodb/test_table.py ______________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_table.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_table.py\n=============================== 1 error in 0.32s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_table.py::BaseTransformationTest::test_never_send_more_than_max_batch_size\n\n",
+   "fuel": 12927999215,
+   "seconds": 1.7,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n______________ ERROR collecting tests/unit/dynamodb/test_table.py ______________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_table.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_table.py:13: in <module>\n    from boto3.dynamodb.table import BatchWriter\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_table.py\n=============================== 1 error in 0.35s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_table.py::BaseTransformationTest::test_never_send_more_than_max_batch_size\n\n",
+    "fuel": 13007003819,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_transform.py::TestDynamoDBHighLevelResource::test_instantiation",
+   "characters": 1795667,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/dynamodb/test_transform.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_transform.py\n=============================== 1 error in 0.33s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py::TestDynamoDBHighLevelResource::test_instantiation\n\n",
+   "fuel": 12963091553,
+   "seconds": 1.8,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/dynamodb/test_transform.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_transform.py:13: in <module>\n    from botocore.model import OperationModel, ServiceModel\n../../venv-tests/src/botocore/botocore/model.py:18: in <module>\n    from botocore.auth import resolve_auth_type\n../../venv-tests/src/botocore/botocore/auth.py:48: in <module>\n    from botocore.utils import (\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_transform.py\n=============================== 1 error in 0.59s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py::TestDynamoDBHighLevelResource::test_instantiation\n\n",
+    "fuel": 15154646173,
+    "seconds": 2.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_transform.py::TestDynamoDBHighLevelResource::test_instantiation_without_document_modified_shape",
+   "characters": 1795699,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/dynamodb/test_transform.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_transform.py\n=============================== 1 error in 0.29s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py::TestDynamoDBHighLevelResource::test_instantiation_without_document_modified_shape\n\n",
+   "fuel": 12961267418,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/dynamodb/test_transform.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_transform.py:13: in <module>\n    from botocore.model import OperationModel, ServiceModel\n../../venv-tests/src/botocore/botocore/model.py:18: in <module>\n    from botocore.auth import resolve_auth_type\n../../venv-tests/src/botocore/botocore/auth.py:48: in <module>\n    from botocore.utils import (\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_transform.py\n=============================== 1 error in 0.55s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py::TestDynamoDBHighLevelResource::test_instantiation_without_document_modified_shape\n\n",
+    "fuel": 15152863442,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_transform.py::TestInputOutputTransformer::test_transform_map",
+   "characters": 1795664,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/dynamodb/test_transform.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_transform.py\n=============================== 1 error in 0.29s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py::TestInputOutputTransformer::test_transform_map\n\n",
+   "fuel": 12962115318,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/dynamodb/test_transform.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_transform.py:13: in <module>\n    from botocore.model import OperationModel, ServiceModel\n../../venv-tests/src/botocore/botocore/model.py:18: in <module>\n    from botocore.auth import resolve_auth_type\n../../venv-tests/src/botocore/botocore/auth.py:48: in <module>\n    from botocore.utils import (\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_transform.py\n=============================== 1 error in 0.57s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_transform.py::TestInputOutputTransformer::test_transform_map\n\n",
+    "fuel": 15157572576,
+    "seconds": 2.0
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_types.py::TestSerializer::test_serialize_list",
+   "characters": 1779251,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n______________ ERROR collecting tests/unit/dynamodb/test_types.py ______________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_types.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_types.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_types.py::TestSerializer::test_serialize_list\n\n",
+   "fuel": 12922475236,
+   "seconds": 1.7,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n______________ ERROR collecting tests/unit/dynamodb/test_types.py ______________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_types.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_types.py:17: in <module>\n    from boto3.dynamodb.types import Binary, TypeDeserializer, TypeSerializer\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_types.py\n=============================== 1 error in 0.32s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_types.py::TestSerializer::test_serialize_list\n\n",
+    "fuel": 12956049592,
+    "seconds": 1.7
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/dynamodb/test_types.py::TestSerializer::test_serialize_map",
+   "characters": 1779250,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n______________ ERROR collecting tests/unit/dynamodb/test_types.py ______________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_types.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_types.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_types.py::TestSerializer::test_serialize_map\n\n",
+   "fuel": 12922559238,
+   "seconds": 1.7,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n______________ ERROR collecting tests/unit/dynamodb/test_types.py ______________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/dynamodb/test_types.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/dynamodb/test_types.py:17: in <module>\n    from boto3.dynamodb.types import Binary, TypeDeserializer, TypeSerializer\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/dynamodb/test_types.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/dynamodb/test_types.py::TestSerializer::test_serialize_map\n\n",
+    "fuel": 12956125982,
+    "seconds": 1.7
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/resources/test_action.py::TestBatchActionCall::test_batch_action_with_positional_argument",
+   "characters": 1774896,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_____________ ERROR collecting tests/unit/resources/test_action.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_action.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/resources/test_action.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_action.py::TestBatchActionCall::test_batch_action_with_positional_argument\n\n",
+   "fuel": 12913099731,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_____________ ERROR collecting tests/unit/resources/test_action.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_action.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/resources/test_action.py:15: in <module>\n    from boto3.resources.action import BatchAction, ServiceAction, WaiterAction\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/resources/test_action.py\n=============================== 1 error in 0.32s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_action.py::TestBatchActionCall::test_batch_action_with_positional_argument\n\n",
+    "fuel": 12958116955,
+    "seconds": 1.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/resources/test_collection.py::TestResourceCollection::test_iteration_manager",
+   "characters": 1778562,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/resources/test_collection.py ___________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_collection.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/resources/test_collection.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_collection.py::TestResourceCollection::test_iteration_manager\n\n",
+   "fuel": 12922198881,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/resources/test_collection.py ___________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_collection.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/resources/test_collection.py:14: in <module>\n    from botocore.hooks import HierarchicalEmitter\n../../venv-tests/src/botocore/botocore/hooks.py:18: in <module>\n    from botocore.utils import EVENT_ALIASES\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/resources/test_collection.py\n=============================== 1 error in 0.49s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_collection.py::TestResourceCollection::test_iteration_manager\n\n",
+    "fuel": 14617605100,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/resources/test_collection.py::TestResourceCollection::test_repr",
+   "characters": 1778549,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/resources/test_collection.py ___________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_collection.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/resources/test_collection.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_collection.py::TestResourceCollection::test_repr\n\n",
+   "fuel": 12923031300,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________ ERROR collecting tests/unit/resources/test_collection.py ___________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_collection.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/resources/test_collection.py:14: in <module>\n    from botocore.hooks import HierarchicalEmitter\n../../venv-tests/src/botocore/botocore/hooks.py:18: in <module>\n    from botocore.utils import EVENT_ALIASES\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/resources/test_collection.py\n=============================== 1 error in 0.53s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_collection.py::TestResourceCollection::test_repr\n\n",
+    "fuel": 14620209745,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/resources/test_collection_smoke.py::test_all_collections_have_paginators_if_needed[collection_args18]",
+   "characters": 5714169,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________ ERROR collecting tests/unit/resources/test_collection_smoke.py ________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/resources/test_collection_smoke.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py::test_all_collections_have_paginators_if_needed\n\n",
+   "fuel": 24371247666,
+   "seconds": 2.5,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________ ERROR collecting tests/unit/resources/test_collection_smoke.py ________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/resources/test_collection_smoke.py:13: in <module>\n    import botocore.session\n../../venv-tests/src/botocore/botocore/session.py:26: in <module>\n    import botocore.client\n../../venv-tests/src/botocore/botocore/client.py:15: in <module>\n    from botocore import (\n../../venv-tests/src/botocore/botocore/waiter.py:20: in <module>\n    from botocore.docs.docstring import WaiterDocstring\n../../venv-tests/src/botocore/botocore/docs/__init__.py:15: in <module>\n    from botocore.docs.service import ServiceDocumenter\n../../venv-tests/src/botocore/botocore/docs/service.py:14: in <module>\n    from botocore.docs.client import (\n../../venv-tests/src/botocore/botocore/docs/client.py:18: in <module>\n    from botocore.docs.example import ResponseExampleDocumenter\n../../venv-tests/src/botocore/botocore/docs/example.py:13: in <module>\n    from botocore.docs.shape import ShapeDocumenter\n../../venv-tests/src/botocore/botocore/docs/shape.py:19: in <module>\n    from botocore.utils import is_json_value_header\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/resources/test_collection_smoke.py\n=============================== 1 error in 0.64s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py::test_all_collections_have_paginators_if_needed\n\n",
+    "fuel": 27222927633,
+    "seconds": 2.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/resources/test_collection_smoke.py::test_all_collections_have_paginators_if_needed[collection_args42]",
+   "characters": 5701522,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________ ERROR collecting tests/unit/resources/test_collection_smoke.py ________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/resources/test_collection_smoke.py\n=============================== 1 error in 0.28s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py::test_all_collections_have_paginators_if_needed\n\n",
+   "fuel": 24342394931,
+   "seconds": 2.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________ ERROR collecting tests/unit/resources/test_collection_smoke.py ________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/resources/test_collection_smoke.py:13: in <module>\n    import botocore.session\n../../venv-tests/src/botocore/botocore/session.py:26: in <module>\n    import botocore.client\n../../venv-tests/src/botocore/botocore/client.py:15: in <module>\n    from botocore import (\n../../venv-tests/src/botocore/botocore/waiter.py:20: in <module>\n    from botocore.docs.docstring import WaiterDocstring\n../../venv-tests/src/botocore/botocore/docs/__init__.py:15: in <module>\n    from botocore.docs.service import ServiceDocumenter\n../../venv-tests/src/botocore/botocore/docs/service.py:14: in <module>\n    from botocore.docs.client import (\n../../venv-tests/src/botocore/botocore/docs/client.py:18: in <module>\n    from botocore.docs.example import ResponseExampleDocumenter\n../../venv-tests/src/botocore/botocore/docs/example.py:13: in <module>\n    from botocore.docs.shape import ShapeDocumenter\n../../venv-tests/src/botocore/botocore/docs/shape.py:19: in <module>\n    from botocore.utils import is_json_value_header\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/resources/test_collection_smoke.py\n=============================== 1 error in 0.66s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py::test_all_collections_have_paginators_if_needed\n\n",
+    "fuel": 27191207305,
+    "seconds": 2.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/resources/test_collection_smoke.py::test_all_collections_have_paginators_if_needed[collection_args63]",
+   "characters": 5703902,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________ ERROR collecting tests/unit/resources/test_collection_smoke.py ________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/resources/test_collection_smoke.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py::test_all_collections_have_paginators_if_needed\n\n",
+   "fuel": 24349742096,
+   "seconds": 2.4,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________ ERROR collecting tests/unit/resources/test_collection_smoke.py ________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/resources/test_collection_smoke.py:13: in <module>\n    import botocore.session\n../../venv-tests/src/botocore/botocore/session.py:26: in <module>\n    import botocore.client\n../../venv-tests/src/botocore/botocore/client.py:15: in <module>\n    from botocore import (\n../../venv-tests/src/botocore/botocore/waiter.py:20: in <module>\n    from botocore.docs.docstring import WaiterDocstring\n../../venv-tests/src/botocore/botocore/docs/__init__.py:15: in <module>\n    from botocore.docs.service import ServiceDocumenter\n../../venv-tests/src/botocore/botocore/docs/service.py:14: in <module>\n    from botocore.docs.client import (\n../../venv-tests/src/botocore/botocore/docs/client.py:18: in <module>\n    from botocore.docs.example import ResponseExampleDocumenter\n../../venv-tests/src/botocore/botocore/docs/example.py:13: in <module>\n    from botocore.docs.shape import ShapeDocumenter\n../../venv-tests/src/botocore/botocore/docs/shape.py:19: in <module>\n    from botocore.utils import is_json_value_header\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/resources/test_collection_smoke.py\n=============================== 1 error in 0.65s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_collection_smoke.py::test_all_collections_have_paginators_if_needed\n\n",
+    "fuel": 27198507890,
+    "seconds": 2.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/resources/test_factory.py::TestResourceFactory::test_resource_loads_waiters",
+   "characters": 1781689,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/resources/test_factory.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_factory.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/resources/test_factory.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_factory.py::TestResourceFactory::test_resource_loads_waiters\n\n",
+   "fuel": 12928890790,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/resources/test_factory.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_factory.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/resources/test_factory.py:14: in <module>\n    from botocore.model import DenormalizedStructureBuilder, ServiceModel\n../../venv-tests/src/botocore/botocore/model.py:18: in <module>\n    from botocore.auth import resolve_auth_type\n../../venv-tests/src/botocore/botocore/auth.py:48: in <module>\n    from botocore.utils import (\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/resources/test_factory.py\n=============================== 1 error in 0.57s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_factory.py::TestResourceFactory::test_resource_loads_waiters\n\n",
+    "fuel": 15165704045,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/resources/test_factory.py::TestResourceFactoryDanglingResource::test_hash_resource_not_equal",
+   "characters": 1781706,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/resources/test_factory.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_factory.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/resources/test_factory.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_factory.py::TestResourceFactoryDanglingResource::test_hash_resource_not_equal\n\n",
+   "fuel": 12928458623,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/resources/test_factory.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_factory.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/resources/test_factory.py:14: in <module>\n    from botocore.model import DenormalizedStructureBuilder, ServiceModel\n../../venv-tests/src/botocore/botocore/model.py:18: in <module>\n    from botocore.auth import resolve_auth_type\n../../venv-tests/src/botocore/botocore/auth.py:48: in <module>\n    from botocore.utils import (\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/resources/test_factory.py\n=============================== 1 error in 0.57s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_factory.py::TestResourceFactoryDanglingResource::test_hash_resource_not_equal\n\n",
+    "fuel": 15164673451,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/resources/test_params.py::TestStructBuilder::test_nested_list_dict",
+   "characters": 1774468,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_____________ ERROR collecting tests/unit/resources/test_params.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_params.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/resources/test_params.py\n=============================== 1 error in 0.29s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_params.py::TestStructBuilder::test_nested_list_dict\n\n",
+   "fuel": 12911847086,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_____________ ERROR collecting tests/unit/resources/test_params.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_params.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/resources/test_params.py:15: in <module>\n    from boto3.exceptions import ResourceLoadException\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/resources/test_params.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_params.py::TestStructBuilder::test_nested_list_dict\n\n",
+    "fuel": 12935756314,
+    "seconds": 1.7
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/resources/test_response.py::TestBuildEmptyResponse::test_path_structure",
+   "characters": 1775337,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/resources/test_response.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_response.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/resources/test_response.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_response.py::TestBuildEmptyResponse::test_path_structure\n\n",
+   "fuel": 12913694474,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n____________ ERROR collecting tests/unit/resources/test_response.py ____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/resources/test_response.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/resources/test_response.py:15: in <module>\n    from boto3.resources.base import ResourceMeta, ServiceResource\n../boto3/__init__.py:17: in <module>\n    from boto3.compat import _warn_deprecated_python\n../boto3/compat.py:21: in <module>\n    from s3transfer.manager import TransferConfig\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/resources/test_response.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/resources/test_response.py::TestBuildEmptyResponse::test_path_structure\n\n",
+    "fuel": 12972596177,
+    "seconds": 1.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/s3/test_inject.py::TestBucketLoad::test_bucket_load_encounters_other_exception",
+   "characters": 1791636,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/unit/s3/test_inject.py _________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/s3/test_inject.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/s3/test_inject.py\n=============================== 1 error in 0.29s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/s3/test_inject.py::TestBucketLoad::test_bucket_load_encounters_other_exception\n\n",
+   "fuel": 12969721784,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/unit/s3/test_inject.py _________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/s3/test_inject.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/s3/test_inject.py:13: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR unit/s3/test_inject.py\n=============================== 1 error in 0.27s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/s3/test_inject.py::TestBucketLoad::test_bucket_load_encounters_other_exception\n\n",
+    "fuel": 12755104298,
+    "seconds": 1.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/s3/test_inject.py::TestObjectTransferMethods::test_upload_fileobj",
+   "characters": 1791623,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/unit/s3/test_inject.py _________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/s3/test_inject.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/s3/test_inject.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/s3/test_inject.py::TestObjectTransferMethods::test_upload_fileobj\n\n",
+   "fuel": 12966221857,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/unit/s3/test_inject.py _________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/s3/test_inject.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/s3/test_inject.py:13: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR unit/s3/test_inject.py\n=============================== 1 error in 0.28s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/s3/test_inject.py::TestObjectTransferMethods::test_upload_fileobj\n\n",
+    "fuel": 12754192167,
+    "seconds": 1.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/test_crt.py::TestRequiresCrt::test_requires_crt_runs_when_crt_available",
+   "characters": 2835758,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________________ ERROR collecting tests/unit/test_crt.py ____________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/test_crt.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/test_crt.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/test_crt.py::TestRequiresCrt::test_requires_crt_runs_when_crt_available\n\n",
+   "fuel": 16101498148,
+   "seconds": 1.8,
+   "with empty modules": {
+    "modules": [
+     "zlib",
+     "multiprocessing"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n___________________ ERROR collecting tests/unit/test_crt.py ____________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/test_crt.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/test_crt.py:15: in <module>\n    import s3transfer\n../../venv-tests/src/s3transfer/s3transfer/__init__.py:144: in <module>\n    import s3transfer.compat\n../../venv-tests/src/s3transfer/s3transfer/compat.py:94: in <module>\n    from multiprocessing.managers import BaseManager  # noqa: F401,E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'multiprocessing.managers'; 'multiprocessing' is not a package\n=========================== short test summary info ============================\nERROR unit/test_crt.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/test_crt.py::TestRequiresCrt::test_requires_crt_runs_when_crt_available\n\n",
+    "fuel": 16070825449,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/test_session.py::TestSession::test_can_access_region_name",
+   "characters": 1775888,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_________________ ERROR collecting tests/unit/test_session.py __________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/test_session.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/test_session.py\n=============================== 1 error in 0.30s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/test_session.py::TestSession::test_can_access_region_name\n\n",
+   "fuel": 12908815181,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_________________ ERROR collecting tests/unit/test_session.py __________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/test_session.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/test_session.py:14: in <module>\n    from botocore import loaders\n../../venv-tests/src/botocore/botocore/loaders.py:111: in <module>\n    from botocore.utils import deep_merge\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/test_session.py\n=============================== 1 error in 0.49s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/test_session.py::TestSession::test_can_access_region_name\n\n",
+    "fuel": 14500814538,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/unit/test_session.py::TestSession::test_create_client_with_aws_account_id",
+   "characters": 1775899,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_________________ ERROR collecting tests/unit/test_session.py __________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/test_session.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n__init__.py:18: in <module>\n    from botocore.compat import HAS_CRT\n../../venv-tests/src/botocore/botocore/compat.py:32: in <module>\n    from urllib3 import exceptions\n../../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\n../../venv-tests/lib/python3.14/site-packages/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\n../../venv-tests/lib/python3.14/site-packages/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\n../../venv-tests/lib/python3.14/site-packages/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR unit/test_session.py\n=============================== 1 error in 0.31s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/test_session.py::TestSession::test_create_client_with_aws_account_id\n\n",
+   "fuel": 12907710632,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_________________ ERROR collecting tests/unit/test_session.py __________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/unit/test_session.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\nunit/test_session.py:14: in <module>\n    from botocore import loaders\n../../venv-tests/src/botocore/botocore/loaders.py:111: in <module>\n    from botocore.utils import deep_merge\n../../venv-tests/src/botocore/botocore/utils.py:40: in <module>\n    import botocore.httpsession\n../../venv-tests/src/botocore/botocore/httpsession.py:24: in <module>\n    from urllib3.util.ssl_ import (\nE   ImportError: cannot import name 'ssl' from 'urllib3.util.ssl_' (/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/urllib3/util/ssl_.py)\n=========================== short test summary info ============================\nERROR unit/test_session.py\n=============================== 1 error in 0.51s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/unit/test_session.py::TestSession::test_create_client_with_aws_account_id\n\n",
+    "fuel": 14501707872,
+    "seconds": 1.9
+   }
+  }
+ ]
+}

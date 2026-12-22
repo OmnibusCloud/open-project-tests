@@ -1,0 +1,54 @@
+{
+ "repository": "rust-random/rand",
+ "commit": "8833a502d339ae0a6a2be6272d5404a5b6eb8d54",
+ "language": "Rust",
+ "rust": "nightly",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 14.0
+    },
+    {
+     "step": "outcomes: --all-features",
+     "exit": 0,
+     "seconds": 9.3
+    },
+    {
+     "step": "touch: --all-features",
+     "exit": 0,
+     "seconds": 14.8
+    },
+    {
+     "step": "build for wasm32-wasip1: --all-features",
+     "exit": 0
+    }
+   ]
+  }
+ ],
+ "doctests": 63,
+ "modules": [
+  {
+   "package": "rand",
+   "target": "fill",
+   "bytes": [
+    397113
+   ]
+  },
+  {
+   "package": "rand",
+   "target": "rand",
+   "bytes": [
+    1186499
+   ]
+  }
+ ]
+}

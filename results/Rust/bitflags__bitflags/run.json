@@ -1,0 +1,61 @@
+{
+ "repository": "bitflags/bitflags",
+ "commit": "8384f6f6e1fd1ab3f448ccf17d400a9e1d6a5280",
+ "language": "Rust",
+ "rust": "stable",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.6
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 4.4
+    },
+    {
+     "step": "outcomes: --all-features",
+     "exit": 0,
+     "seconds": 22.8
+    },
+    {
+     "step": "touch: --all-features",
+     "exit": 0,
+     "seconds": 48.5
+    },
+    {
+     "step": "build for wasm32-wasip1: --all-features",
+     "exit": 0
+    }
+   ]
+  }
+ ],
+ "doctests": 21,
+ "modules": [
+  {
+   "package": "bitflags",
+   "target": "basic",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "bitflags",
+   "target": "bitflags",
+   "bytes": [
+    523903
+   ]
+  },
+  {
+   "package": "bitflags",
+   "target": "compile",
+   "bytes": [
+    1115104
+   ]
+  }
+ ]
+}

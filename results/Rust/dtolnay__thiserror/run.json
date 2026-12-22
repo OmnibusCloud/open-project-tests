@@ -1,0 +1,159 @@
+{
+ "repository": "dtolnay/thiserror",
+ "commit": "03042ace0b96464ee6a5798763cda772a06b1259",
+ "language": "Rust",
+ "rust": "stable",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.5
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 4.6
+    },
+    {
+     "step": "outcomes: --workspace --exclude thiserror_no_std_test",
+     "exit": 0,
+     "seconds": 12.0
+    },
+    {
+     "step": "outcomes: --manifest-path tests/no-std/Cargo.toml",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "touch: --workspace --exclude thiserror_no_std_test",
+     "exit": 0,
+     "seconds": 7.6
+    },
+    {
+     "step": "touch: --manifest-path tests/no-std/Cargo.toml",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "build for wasm32-wasip1: --workspace --exclude thiserror_no_std_test",
+     "exit": 0
+    },
+    {
+     "step": "build for wasm32-wasip1: --manifest-path tests/no-std/Cargo.toml",
+     "exit": 0
+    }
+   ]
+  }
+ ],
+ "doctests": 10,
+ "modules": [
+  {
+   "package": "thiserror",
+   "target": "compiletest",
+   "bytes": [
+    1147484
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_backtrace",
+   "bytes": [
+    394652
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_display",
+   "bytes": [
+    414306
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_error",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_expr",
+   "bytes": [
+    403575
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_from",
+   "bytes": [
+    394604
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_generics",
+   "bytes": [
+    399231
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_lints",
+   "bytes": [
+    395064
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_option",
+   "bytes": [
+    394652
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_path",
+   "bytes": [
+    398540
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_source",
+   "bytes": [
+    398340
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "test_transparent",
+   "bytes": [
+    458516
+   ]
+  },
+  {
+   "package": "thiserror",
+   "target": "thiserror",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "thiserror-impl",
+   "target": "thiserror_impl",
+   "bytes": [
+    403368
+   ]
+  },
+  {
+   "package": "thiserror_no_std_test",
+   "target": "thiserror_no_std_test",
+   "bytes": [
+    396426
+   ]
+  }
+ ]
+}

@@ -4,7 +4,7 @@ For GitHub's runners only: it installs and builds a stranger's code.
     python tools/node_pack.py <owner/name> <results of the runs> <runtime folder> <folder for the programs> [--draw 30]
 
 Needs the package wasmtime, and in TOOLS the packages packages/node.json names. Leaves tasks.jsonl (a taskset of Verify) and tried.json."""
-import argparse, json, os, random, re, sys
+import argparse, collections, json, os, random, re, sys
 import sandbox
 from look import read, why_not
 from python_run import HERE, INSTALL_S, WORK, step
@@ -12,8 +12,12 @@ SEED, RUNTIME = 20261218, "quickjs-0.15.1"
 
 
 def candidates(folder, suite):
-    ends = {t["id"]: t["outcome"] for t in read(os.path.join(folder, suite + ".outcomes.jsonl.gz"))[1]}
-    return [t for t in read(os.path.join(folder, suite + ".touch.jsonl.gz"))[1] if t["outcome"] == "passed" == ends.get(t["id"]) and not why_not(t)]
+    plain = read(os.path.join(folder, suite + ".outcomes.jsonl.gz"))[1]
+    ends, places, counts = {t["id"]: t["outcome"] for t in plain}, {}, collections.Counter()
+    for t in plain:
+        places[t["id"]] = counts[t["file"]]
+        counts[t["file"]] += 1
+    return [dict(t, place=f"{places[t['id']]}/{counts[t['file']]}") for t in read(os.path.join(folder, suite + ".touch.jsonl.gz"))[1] if t["outcome"] == "passed" == ends.get(t["id"]) and not why_not(t)]
 
 
 def file_of(test, suite):
@@ -44,7 +48,7 @@ def tried(index, test, program, quickjs):
         return dict(row, **{"no program": program["error"]}), None
     if len(program["text"]) > sandbox.OF_A_TASK:
         return dict(row, **{"no program": f"larger than a task may be: {len(program['text']):,} characters"}), None
-    return dict(row, characters=len(program["text"]), **quickjs(program["text"], [test["id"]])), sandbox.task(index, RUNTIME, "test.js", program["text"], test["id"])
+    return dict(row, characters=len(program["text"]), **quickjs(program["text"], [test["id"], test["place"]])), sandbox.task(index, RUNTIME, "test.js", program["text"], test["id"], test["place"])
 
 
 def main():

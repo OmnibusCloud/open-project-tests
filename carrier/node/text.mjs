@@ -26,7 +26,7 @@ class TextEncoder {
   }
 }
 
-const NAMES = { 'utf-8': 'utf-8', utf8: 'utf-8', 'unicode-1-1-utf-8': 'utf-8', 'utf-16le': 'utf-16le', 'utf-16': 'utf-16le', 'ucs-2': 'utf-16le', latin1: 'windows-1252', 'iso-8859-1': 'windows-1252', ascii: 'windows-1252', 'us-ascii': 'windows-1252', 'windows-1252': 'windows-1252' }
+const NAMES = { 'utf-8': 'utf-8', utf8: 'utf-8', 'unicode-1-1-utf-8': 'utf-8', 'utf-16le': 'utf-16le', 'utf-16': 'utf-16le', 'ucs-2': 'utf-16le', 'utf-16be': 'utf-16be', latin1: 'windows-1252', 'iso-8859-1': 'windows-1252', ascii: 'windows-1252', 'us-ascii': 'windows-1252', 'windows-1252': 'windows-1252' }
 const UPPER = [0x20ac, 0x81, 0x201a, 0x192, 0x201e, 0x2026, 0x2020, 0x2021, 0x2c6, 0x2030, 0x160, 0x2039, 0x152, 0x8d, 0x17d, 0x8f, 0x90, 0x2018, 0x2019, 0x201c, 0x201d, 0x2022, 0x2013, 0x2014, 0x2dc, 0x2122, 0x161, 0x203a, 0x153, 0x9d, 0x17e, 0x178]
 class TextDecoder {
   constructor (label = 'utf-8', { fatal = false, ignoreBOM = false } = {}) {
@@ -44,8 +44,8 @@ class TextDecoder {
     this.kept = []
     const bad = () => { if (this.fatal) { this.kept = []; this.begun = false; throw Object.assign(new TypeError(`The encoded data was not valid for encoding ${this.encoding}`), { code: 'ERR_ENCODING_INVALID_ENCODED_DATA' }) } codes.push(0xfffd) }
     if (this.encoding === 'windows-1252') for (const b of bytes) codes.push(b >= 0x80 && b < 0xa0 ? UPPER[b - 0x80] : b)
-    else if (this.encoding === 'utf-16le') {
-      const unit = i => bytes[i] | bytes[i + 1] << 8
+    else if (this.encoding !== 'utf-8') {
+      const unit = this.encoding === 'utf-16le' ? i => bytes[i] | bytes[i + 1] << 8 : i => bytes[i] << 8 | bytes[i + 1]
       let i = 0
       for (; i + 1 < bytes.length; i += 2) {
         const u = unit(i)

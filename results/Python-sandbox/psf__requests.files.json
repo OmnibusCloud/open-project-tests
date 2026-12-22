@@ -1,0 +1,290 @@
+{
+ "repository": "psf/requests",
+ "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+ "of": "files",
+ "may fit": 12,
+ "drawn": 12,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.6
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 1.5
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_conflicting_post_params",
+   "characters": 1976388,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13952613285,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13954592720,
+    "seconds": 2.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_unicode_multipart_post_fieldnames",
+   "characters": 1976263,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13956270585,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13954177872,
+    "seconds": 2.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestExtractZippedPaths::test_invalid_unc_path",
+   "characters": 1943430,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13870580721,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13872928686,
+    "seconds": 2.2
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestExtractZippedPaths::test_unzipped_paths_unchanged[/etc/invalid/location]",
+   "characters": 1943461,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13870494018,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13870617181,
+    "seconds": 2.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestExtractZippedPaths::test_zipped_paths_extracted",
+   "characters": 1943436,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13870270432,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13870240785,
+    "seconds": 2.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestGetNetrcAuth::test_empty_default_credentials_ignored",
+   "characters": 1943441,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13870847804,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13869990686,
+    "seconds": 2.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestGetNetrcAuth::test_not_vulnerable_to_bad_url_parsing",
+   "characters": 1943441,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13870847825,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13869988808,
+    "seconds": 2.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestGetNetrcAuth::test_works",
+   "characters": 1943413,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13871621533,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13870208132,
+    "seconds": 2.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestSuperLen::test_file[r-1]",
+   "characters": 1943413,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13872212497,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13870211133,
+    "seconds": 2.2
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestSuperLen::test_file[rb-0]",
+   "characters": 1943414,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13870213801,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13870257613,
+    "seconds": 2.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestSuperLen::test_super_len_with_fileno",
+   "characters": 1943425,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13871474365,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13873074285,
+    "seconds": 2.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestSuperLen::test_tarfile_member",
+   "characters": 1943418,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 13869647258,
+   "seconds": 2.1,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 13871118851,
+    "seconds": 2.1
+   }
+  }
+ ]
+}

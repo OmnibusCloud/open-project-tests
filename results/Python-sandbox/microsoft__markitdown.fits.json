@@ -1,0 +1,15 @@
+{
+ "repository": "microsoft/markitdown",
+ "commit": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+ "of": "fits",
+ "may fit": 0,
+ "drawn": 0,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 1.0
+  }
+ ],
+ "tried": []
+}

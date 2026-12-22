@@ -1,0 +1,15 @@
+{
+ "repository": "pyca/cryptography",
+ "commit": "598f73975ae7f43fa847bac34e0f845c00c8472e",
+ "of": "files",
+ "may fit": 0,
+ "drawn": 0,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 2.3
+  }
+ ],
+ "tried": []
+}

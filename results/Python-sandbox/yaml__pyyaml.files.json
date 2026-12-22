@@ -1,0 +1,366 @@
+{
+ "repository": "yaml/pyyaml",
+ "commit": "a93e028b5f193cbd80e188f983fa2ff8d30c02f2",
+ "of": "files",
+ "may fit": 1628,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.5
+  },
+  {
+   "step": "before",
+   "exit": 0,
+   "seconds": 2.9
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.4
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 9.1
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_canonical_error::spec-07-12a.data",
+   "characters": 952242,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_______________ ERROR collecting tests/legacy_tests/test_yaml.py _______________\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:361: in from_call\n    result: TResult | None = func()\n                             ^^^^^^\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:406: in collect\n    return list(collector.collect())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: 'NoneType' object is not iterable\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml.py::test_canonical_error - TypeError: 'NoneType' object is not iterable\n=============================== 1 error in 0.11s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml.py::test_canonical_error::spec-07-12a.data\n\n",
+   "fuel": 10514426734,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_canonical_error::spec-08-03.data",
+   "characters": 952234,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_______________ ERROR collecting tests/legacy_tests/test_yaml.py _______________\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:361: in from_call\n    result: TResult | None = func()\n                             ^^^^^^\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:406: in collect\n    return list(collector.collect())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: 'NoneType' object is not iterable\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml.py::test_canonical_error - TypeError: 'NoneType' object is not iterable\n=============================== 1 error in 0.10s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml.py::test_canonical_error::spec-08-03.data\n\n",
+   "fuel": 10515221871,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_canonical_error::spec-09-27.data",
+   "characters": 952237,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_______________ ERROR collecting tests/legacy_tests/test_yaml.py _______________\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:361: in from_call\n    result: TResult | None = func()\n                             ^^^^^^\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:406: in collect\n    return list(collector.collect())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: 'NoneType' object is not iterable\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml.py::test_canonical_error - TypeError: 'NoneType' object is not iterable\n=============================== 1 error in 0.11s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml.py::test_canonical_error::spec-09-27.data\n\n",
+   "fuel": 10514557853,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_canonical_scanner::spec-10-03.canonical",
+   "characters": 952305,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10288195920,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_composer::spec-08-05.data",
+   "characters": 952435,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10292002477,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_composer::spec-10-12.data",
+   "characters": 952382,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10291175281,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_constructor_types::utf8.data",
+   "characters": 952299,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10292842172,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_emitter_on_canonical::spec-10-15.canonical",
+   "characters": 952349,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10311529738,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-05-14.data",
+   "characters": 952321,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_______________ ERROR collecting tests/legacy_tests/test_yaml.py _______________\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:361: in from_call\n    result: TResult | None = func()\n                             ^^^^^^\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:406: in collect\n    return list(collector.collect())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: 'NoneType' object is not iterable\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml.py::test_emitter_on_data - TypeError: 'NoneType' object is not iterable\n=============================== 1 error in 0.10s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-05-14.data\n\n",
+   "fuel": 10514844164,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-07-07a.data",
+   "characters": 952225,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_______________ ERROR collecting tests/legacy_tests/test_yaml.py _______________\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:361: in from_call\n    result: TResult | None = func()\n                             ^^^^^^\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:406: in collect\n    return list(collector.collect())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: 'NoneType' object is not iterable\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml.py::test_emitter_on_data - TypeError: 'NoneType' object is not iterable\n=============================== 1 error in 0.10s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-07-07a.data\n\n",
+   "fuel": 10515347677,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-09-03.data",
+   "characters": 952240,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_______________ ERROR collecting tests/legacy_tests/test_yaml.py _______________\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:361: in from_call\n    result: TResult | None = func()\n                             ^^^^^^\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:406: in collect\n    return list(collector.collect())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: 'NoneType' object is not iterable\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml.py::test_emitter_on_data - TypeError: 'NoneType' object is not iterable\n=============================== 1 error in 0.10s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-09-03.data\n\n",
+   "fuel": 10515689927,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-09-17.data",
+   "characters": 952228,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_______________ ERROR collecting tests/legacy_tests/test_yaml.py _______________\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:361: in from_call\n    result: TResult | None = func()\n                             ^^^^^^\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:406: in collect\n    return list(collector.collect())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: 'NoneType' object is not iterable\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml.py::test_emitter_on_data - TypeError: 'NoneType' object is not iterable\n=============================== 1 error in 0.10s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-09-17.data\n\n",
+   "fuel": 10515438855,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-09-23.data",
+   "characters": 952316,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_______________ ERROR collecting tests/legacy_tests/test_yaml.py _______________\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:361: in from_call\n    result: TResult | None = func()\n                             ^^^^^^\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:406: in collect\n    return list(collector.collect())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: 'NoneType' object is not iterable\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml.py::test_emitter_on_data - TypeError: 'NoneType' object is not iterable\n=============================== 1 error in 0.11s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-09-23.data\n\n",
+   "fuel": 10515039730,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-10-13.data",
+   "characters": 952247,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_______________ ERROR collecting tests/legacy_tests/test_yaml.py _______________\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:361: in from_call\n    result: TResult | None = func()\n                             ^^^^^^\n../venv-tests/lib/python3.14/site-packages/_pytest/runner.py:406: in collect\n    return list(collector.collect())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: 'NoneType' object is not iterable\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml.py::test_emitter_on_data - TypeError: 'NoneType' object is not iterable\n=============================== 1 error in 0.10s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml.py::test_emitter_on_data::spec-10-13.data\n\n",
+   "fuel": 10515514923,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_emitter_styles::emit-block-scalar-in-simple-key-context-bug.data",
+   "characters": 952469,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.08s ===============================\n",
+   "fuel": 10332833790,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_loader_error::undefined-constructor.loader-error",
+   "characters": 952249,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10287789640,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_loader_error_string::document-separator-in-quoted-scalar.loader-error",
+   "characters": 952345,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10289764491,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_loader_error_string::invalid-pairs-1.loader-error",
+   "characters": 952259,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10288623158,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_loader_error_string::invalid-tag-handle-1.loader-error",
+   "characters": 952261,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.20s ===============================\n",
+   "fuel": 10286721633,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_parser::spec-08-05.data",
+   "characters": 952433,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10292599644,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_parser::spec-09-28.data",
+   "characters": 952371,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.08s ===============================\n",
+   "fuel": 10288927148,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_parser::spec-10-03.data",
+   "characters": 952405,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10294537500,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_parser_on_canonical::spec-07-04.canonical",
+   "characters": 952239,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.08s ===============================\n",
+   "fuel": 10288855083,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_representer_types::construct-str-ascii.code",
+   "characters": 952231,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.08s ===============================\n",
+   "fuel": 10304083407,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml.py::test_scanner::spec-09-20.data",
+   "characters": 952454,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/legacy_tests/test_yaml.py .                                        [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 10292469651,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml_ext.py::test_c_parser::spec-09-29.data",
+   "characters": 952846,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_____________ ERROR collecting tests/legacy_tests/test_yaml_ext.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml_ext.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/legacy_tests/test_yaml_ext.py:1: in <module>\n    import yaml._yaml, yaml\nE   ModuleNotFoundError: No module named 'yaml._yaml'\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml_ext.py\n=============================== 1 error in 0.06s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml_ext.py::test_c_parser::spec-09-29.data\n\n",
+   "fuel": 10250172969,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml_ext.py::test_c_scanner::spec-08-14.data",
+   "characters": 952896,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_____________ ERROR collecting tests/legacy_tests/test_yaml_ext.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml_ext.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/legacy_tests/test_yaml_ext.py:1: in <module>\n    import yaml._yaml, yaml\nE   ModuleNotFoundError: No module named 'yaml._yaml'\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml_ext.py\n=============================== 1 error in 0.06s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml_ext.py::test_c_scanner::spec-08-14.data\n\n",
+   "fuel": 10249110108,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml_ext.py::test_loader_error_string_ext::invalid-escape-character.loader-error",
+   "characters": 952774,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_____________ ERROR collecting tests/legacy_tests/test_yaml_ext.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml_ext.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/legacy_tests/test_yaml_ext.py:1: in <module>\n    import yaml._yaml, yaml\nE   ModuleNotFoundError: No module named 'yaml._yaml'\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml_ext.py\n=============================== 1 error in 0.06s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml_ext.py::test_loader_error_string_ext::invalid-escape-character.loader-error\n\n",
+   "fuel": 10250400999,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml_ext.py::test_loader_error_string_ext::invalid-merge-2.loader-error",
+   "characters": 952754,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_____________ ERROR collecting tests/legacy_tests/test_yaml_ext.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml_ext.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/legacy_tests/test_yaml_ext.py:1: in <module>\n    import yaml._yaml, yaml\nE   ModuleNotFoundError: No module named 'yaml._yaml'\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml_ext.py\n=============================== 1 error in 0.06s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml_ext.py::test_loader_error_string_ext::invalid-merge-2.loader-error\n\n",
+   "fuel": 10249563254,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": "tests/legacy_tests/test_yaml_ext.py::test_loader_error_string_ext::no-node-1.loader-error",
+   "characters": 952715,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_____________ ERROR collecting tests/legacy_tests/test_yaml_ext.py _____________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml_ext.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/legacy_tests/test_yaml_ext.py:1: in <module>\n    import yaml._yaml, yaml\nE   ModuleNotFoundError: No module named 'yaml._yaml'\n=========================== short test summary info ============================\nERROR tests/legacy_tests/test_yaml_ext.py\n=============================== 1 error in 0.06s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/legacy_tests/test_yaml_ext.py::test_loader_error_string_ext::no-node-1.loader-error\n\n",
+   "fuel": 10249318608,
+   "seconds": 1.5
+  }
+ ]
+}

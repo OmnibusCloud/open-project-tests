@@ -55,6 +55,6 @@ def quickjs(runtime):
     return lambda text, args: box.run(["qjs", "-e", text, "--", *args])
 
 
-def task(index, runtime, entry, text, asked):
+def task(index, runtime, entry, text, *asked):
     """A task of Verify, one line of a taskset."""
-    return {"index": index, "runtime": runtime, "entry": entry, "sources": {entry: text}, "args": [asked], "suite": [{"expected_stdout": "passed\n"}], "limits": {"fuel": FUEL, "memory": MEMORY}}
+    return {"index": index, "runtime": runtime, "entry": entry, "sources": {entry: text}, "args": list(asked), "suite": [{"expected_stdout": "passed\n"}], "limits": {"fuel": FUEL, "memory": MEMORY}}

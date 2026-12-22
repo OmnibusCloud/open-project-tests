@@ -1,0 +1,141 @@
+{
+ "repository": "pyca/cryptography",
+ "commit": "598f73975ae7f43fa847bac34e0f845c00c8472e",
+ "of": "fits",
+ "may fit": 5,
+ "drawn": 5,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 2.6
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 42.4
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/hazmat/primitives/test_constant_time.py::TestConstantTimeBytesEq::test_compares",
+   "characters": 971808,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import mmap\nE   ModuleNotFoundError: No module named 'mmap'\n",
+   "fuel": 9397009084,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "mmap"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:11: in <module>\n    from cryptography.hazmat.backends.openssl import backend as openssl_backend\nsrc/cryptography/hazmat/backends/openssl/__init__.py:7: in <module>\n    from cryptography.hazmat.backends.openssl.backend import backend\nsrc/cryptography/hazmat/backends/openssl/backend.py:7: in <module>\n    from cryptography.hazmat.bindings._rust import openssl as rust_openssl\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 9497530050,
+    "seconds": 1.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/hazmat/primitives/test_constant_time.py::TestConstantTimeBytesEq::test_reject_unicode",
+   "characters": 971814,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import mmap\nE   ModuleNotFoundError: No module named 'mmap'\n",
+   "fuel": 9396898463,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "mmap"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:11: in <module>\n    from cryptography.hazmat.backends.openssl import backend as openssl_backend\nsrc/cryptography/hazmat/backends/openssl/__init__.py:7: in <module>\n    from cryptography.hazmat.backends.openssl.backend import backend\nsrc/cryptography/hazmat/backends/openssl/backend.py:7: in <module>\n    from cryptography.hazmat.bindings._rust import openssl as rust_openssl\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 9497097684,
+    "seconds": 1.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cryptography_utils.py::test_enum",
+   "characters": 970924,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import mmap\nE   ModuleNotFoundError: No module named 'mmap'\n",
+   "fuel": 9392731799,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "mmap"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:11: in <module>\n    from cryptography.hazmat.backends.openssl import backend as openssl_backend\nsrc/cryptography/hazmat/backends/openssl/__init__.py:7: in <module>\n    from cryptography.hazmat.backends.openssl.backend import backend\nsrc/cryptography/hazmat/backends/openssl/backend.py:7: in <module>\n    from cryptography.hazmat.bindings._rust import openssl as rust_openssl\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 9492982655,
+    "seconds": 1.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_warnings.py::TestDeprecated::test_deleting_deprecated_members",
+   "characters": 971439,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import mmap\nE   ModuleNotFoundError: No module named 'mmap'\n",
+   "fuel": 9393919801,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "mmap"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:11: in <module>\n    from cryptography.hazmat.backends.openssl import backend as openssl_backend\nsrc/cryptography/hazmat/backends/openssl/__init__.py:7: in <module>\n    from cryptography.hazmat.backends.openssl.backend import backend\nsrc/cryptography/hazmat/backends/openssl/backend.py:7: in <module>\n    from cryptography.hazmat.bindings._rust import openssl as rust_openssl\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 9494582846,
+    "seconds": 1.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_warnings.py::TestDeprecated::test_deprecated",
+   "characters": 971422,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import mmap\nE   ModuleNotFoundError: No module named 'mmap'\n",
+   "fuel": 9394252796,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "mmap"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:11: in <module>\n    from cryptography.hazmat.backends.openssl import backend as openssl_backend\nsrc/cryptography/hazmat/backends/openssl/__init__.py:7: in <module>\n    from cryptography.hazmat.backends.openssl.backend import backend\nsrc/cryptography/hazmat/backends/openssl/backend.py:7: in <module>\n    from cryptography.hazmat.bindings._rust import openssl as rust_openssl\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 9494428802,
+    "seconds": 1.6
+   }
+  }
+ ]
+}

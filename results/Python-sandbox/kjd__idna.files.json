@@ -1,0 +1,405 @@
+{
+ "repository": "kjd/idna",
+ "commit": "afd11ea4d4be2164a64a948dfc335f478495f864",
+ "of": "files",
+ "may fit": 17,
+ "drawn": 17,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.2
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.3
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::DifferentialTests::test_codec_decode_matches_core",
+   "characters": 1100303,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.47s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_codec_decode_matches_core\n\n",
+   "fuel": 11446184474,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.74s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_codec_decode_matches_core\n\n",
+    "fuel": 13737785115,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::DifferentialTests::test_codec_encode_matches_core",
+   "characters": 1123349,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.50s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_codec_encode_matches_core\n\n",
+   "fuel": 11517617136,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.77s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_codec_encode_matches_core\n\n",
+    "fuel": 13808278580,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::DifferentialTests::test_incremental_decoder_matches_one_shot",
+   "characters": 1100314,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.49s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_incremental_decoder_matches_one_shot\n\n",
+   "fuel": 11445741244,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.77s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_incremental_decoder_matches_one_shot\n\n",
+    "fuel": 13736797439,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::DifferentialTests::test_incremental_encoder_matches_one_shot",
+   "characters": 1123360,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.49s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_incremental_encoder_matches_one_shot\n\n",
+   "fuel": 11517727753,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.80s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_incremental_encoder_matches_one_shot\n\n",
+    "fuel": 13809029964,
+    "seconds": 2.0
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::DifferentialTests::test_strict_is_irrelevant_for_ascii",
+   "characters": 1123165,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.48s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_strict_is_irrelevant_for_ascii\n\n",
+   "fuel": 11516697884,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.75s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_strict_is_irrelevant_for_ascii\n\n",
+    "fuel": 13808200198,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::DifferentialTests::test_transitional_has_no_effect",
+   "characters": 1246856,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.48s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_transitional_has_no_effect\n\n",
+   "fuel": 11819566769,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.75s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::DifferentialTests::test_transitional_has_no_effect\n\n",
+    "fuel": 14111620175,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::IntrangesTests::test_membership_matches_set",
+   "characters": 1100297,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.47s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::IntrangesTests::test_membership_matches_set\n\n",
+   "fuel": 11445821133,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.74s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::IntrangesTests::test_membership_matches_set\n\n",
+    "fuel": 13737271575,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::OnlyIDNAErrorTests::test_codec",
+   "characters": 1123330,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.46s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OnlyIDNAErrorTests::test_codec\n\n",
+   "fuel": 11517621612,
+   "seconds": 1.5,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.73s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OnlyIDNAErrorTests::test_codec\n\n",
+    "fuel": 13808221164,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::OnlyIDNAErrorTests::test_decode",
+   "characters": 1246837,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.47s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OnlyIDNAErrorTests::test_decode\n\n",
+   "fuel": 11820524661,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.74s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OnlyIDNAErrorTests::test_decode\n\n",
+    "fuel": 14109485810,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::OnlyIDNAErrorTests::test_encode",
+   "characters": 1246837,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.45s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OnlyIDNAErrorTests::test_encode\n\n",
+   "fuel": 11820524218,
+   "seconds": 1.5,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.72s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OnlyIDNAErrorTests::test_encode\n\n",
+    "fuel": 14109485049,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::OnlyIDNAErrorTests::test_label_helpers",
+   "characters": 1123149,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.46s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OnlyIDNAErrorTests::test_label_helpers\n\n",
+   "fuel": 11517671441,
+   "seconds": 1.5,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.71s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OnlyIDNAErrorTests::test_label_helpers\n\n",
+    "fuel": 13809174158,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::OnlyIDNAErrorTests::test_uts46_remap",
+   "characters": 1246842,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.47s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OnlyIDNAErrorTests::test_uts46_remap\n\n",
+   "fuel": 11819814194,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.73s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OnlyIDNAErrorTests::test_uts46_remap\n\n",
+    "fuel": 14110491188,
+    "seconds": 1.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::OutputShapeTests::test_encode_output_is_bounded_ascii",
+   "characters": 1246859,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.48s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OutputShapeTests::test_encode_output_is_bounded_ascii\n\n",
+   "fuel": 11819296447,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.77s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OutputShapeTests::test_encode_output_is_bounded_ascii\n\n",
+    "fuel": 14110762215,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::OutputShapeTests::test_uts46_remap_output_is_nfc_and_idempotent",
+   "characters": 1246869,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.48s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OutputShapeTests::test_uts46_remap_output_is_nfc_and_idempotent\n\n",
+   "fuel": 11820088191,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.75s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::OutputShapeTests::test_uts46_remap_output_is_nfc_and_idempotent\n\n",
+    "fuel": 14110223955,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::RoundTripTests::test_alabel_ulabel",
+   "characters": 1123145,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.46s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::RoundTripTests::test_alabel_ulabel\n\n",
+   "fuel": 11518021979,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.76s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::RoundTripTests::test_alabel_ulabel\n\n",
+    "fuel": 13808919521,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::RoundTripTests::test_decode_encode",
+   "characters": 1123145,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.48s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::RoundTripTests::test_decode_encode\n\n",
+   "fuel": 11518022274,
+   "seconds": 1.6,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.76s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::RoundTripTests::test_decode_encode\n\n",
+    "fuel": 13808919432,
+    "seconds": 1.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_properties.py::RoundTripTests::test_encode_decode_encode",
+   "characters": 1246847,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:27: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.49s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::RoundTripTests::test_encode_decode_encode\n\n",
+   "fuel": 11819915804,
+   "seconds": 1.7,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n________________ ERROR collecting tests/test_idna_properties.py ________________\nImportError while importing test module '/home/runner/work/_temp/project/code/tests/test_idna_properties.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/test_idna_properties.py:23: in <module>\n    from hypothesis import HealthCheck, example, given, settings\n../venv-tests/lib/python3.14/site-packages/hypothesis/__init__.py:29: in <module>\n    from hypothesis.core import example, find, given, reproduce_failure, seed\n../venv-tests/lib/python3.14/site-packages/hypothesis/core.py:46: in <module>\n    from hypothesis import strategies as st\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/__init__.py:13: in <module>\n    from hypothesis.strategies._internal.core import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/strategies/_internal/core.py:67: in <module>\n    from hypothesis.internal.charmap import (\n../venv-tests/lib/python3.14/site-packages/hypothesis/internal/charmap.py:12: in <module>\n    import gzip\n/lib/python314.zip/gzip.py:147: in <module>\n    ???\n/lib/python314.zip/gzip.py:408: in GzipFile\n    ???\nE   ImportError: cannot import name 'Z_SYNC_FLUSH' from 'zlib', which is empty here\n=========================== short test summary info ============================\nERROR tests/test_idna_properties.py\n=============================== 1 error in 0.73s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/tests/test_idna_properties.py::RoundTripTests::test_encode_decode_encode\n\n",
+    "fuel": 14110176830,
+    "seconds": 1.9
+   }
+  }
+ ]
+}

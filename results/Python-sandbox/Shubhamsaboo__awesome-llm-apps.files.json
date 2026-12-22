@@ -1,0 +1,292 @@
+{
+ "repository": "Shubhamsaboo/awesome-llm-apps",
+ "commit": "fa05e91024a5ed31fbb33f7395e242fde6812066",
+ "of": "files",
+ "may fit": 20,
+ "drawn": 20,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 1.6
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 1,
+   "seconds": 2.1
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 4.1
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 1,
+   "seconds": 3.4
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 279.4
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.4
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.1
+  }
+ ],
+ "tried": [
+  {
+   "suite": "ai-breakup-recovery-agent",
+   "id": "test_gemini_model.py::test_gemini_model_default_is_current",
+   "no program": "not installed on 3.14"
+  },
+  {
+   "suite": "ai-breakup-recovery-agent",
+   "id": "test_gemini_model.py::test_no_retired_model_ids_remain",
+   "no program": "not installed on 3.14"
+  },
+  {
+   "suite": "ai-financial-coach-agent",
+   "id": "test_default_model.py::DefaultModelTest::test_readme_documents_model_configuration",
+   "characters": 856873,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/ai_financial_coach_agent\ncollected 1 item\n\ntest_default_model.py .                                                  [100%]\n\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9043692075,
+   "seconds": 1.6
+  },
+  {
+   "suite": "ai-tic-tac-toe-agent",
+   "id": "test_gemini_model.py::test_gemini_model_default_is_current",
+   "no program": "not installed on 3.14"
+  },
+  {
+   "suite": "ai-tic-tac-toe-agent",
+   "id": "test_gemini_model.py::test_no_retired_model_ids_remain",
+   "no program": "not installed on 3.14"
+  },
+  {
+   "suite": "ai-travel-planner-backend",
+   "id": "test_gemini_model.py::test_gemini_model_default_is_current",
+   "characters": 849568,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend\nconfigfile: pyproject.toml\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 8999115965,
+   "seconds": 1.5
+  },
+  {
+   "suite": "ai-travel-planner-backend",
+   "id": "test_gemini_model.py::test_no_retired_model_ids_remain",
+   "characters": 849564,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend\nconfigfile: pyproject.toml\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 8996396919,
+   "seconds": 1.5
+  },
+  {
+   "suite": "gemini-agentic-rag",
+   "id": "test_gemini_model.py::test_gemini_model_default_is_current",
+   "characters": 863994,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/rag_tutorials/gemini_agentic_rag\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9149582437,
+   "seconds": 1.5
+  },
+  {
+   "suite": "gemini-agentic-rag",
+   "id": "test_gemini_model.py::test_no_retired_model_ids_remain",
+   "characters": 863990,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/rag_tutorials/gemini_agentic_rag\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 9068459395,
+   "seconds": 1.6
+  },
+  {
+   "suite": "multimodal-coding-agent-team",
+   "id": "test_gemini_model.py::test_gemini_model_default_is_current",
+   "characters": 859178,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_coding_agent_team\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9075398627,
+   "seconds": 1.5
+  },
+  {
+   "suite": "multimodal-coding-agent-team",
+   "id": "test_gemini_model.py::test_no_retired_model_ids_remain",
+   "characters": 859174,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_coding_agent_team\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9034836518,
+   "seconds": 1.5
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_radar.py::test_dotted_npm_names_match_package_tags_and_keep_registry_lookup",
+   "characters": 862488,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_radar.py .                                               [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 9213861297,
+   "seconds": 1.6
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_radar.py::test_explicit_repository_overrides_ecosystem_defaults",
+   "characters": 862476,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_radar.py .                                               [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 9212913809,
+   "seconds": 1.6
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_radar.py::test_package_ecosystem_selects_the_correct_sdk_repository",
+   "characters": 862480,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_radar.py .                                               [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 9214305570,
+   "seconds": 1.6
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_radar.py::test_parse_package_json_includes_runtime_and_dev_dependencies",
+   "characters": 862484,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_radar.py .                                               [100%]\n\n============================== 1 passed in 0.08s ===============================\n",
+   "fuel": 9213794014,
+   "seconds": 1.6
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_radar.py::test_parse_requirements_manifest",
+   "characters": 862455,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_radar.py .                                               [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 9214576552,
+   "seconds": 1.6
+  },
+  {
+   "suite": "windows-use-autonomous-agent",
+   "id": "test_gemini_model.py::test_gemini_model_default_and_override",
+   "characters": 849543,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent\nconfigfile: pyproject.toml\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 8983243188,
+   "seconds": 1.5
+  },
+  {
+   "suite": "windows-use-autonomous-agent",
+   "id": "test_gemini_model.py::test_gemini_model_default_is_current",
+   "characters": 849541,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent\nconfigfile: pyproject.toml\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 8984466332,
+   "seconds": 1.5
+  },
+  {
+   "suite": "windows-use-autonomous-agent",
+   "id": "test_gemini_model.py::test_llm_built_from_gemini_model_variable",
+   "characters": 849546,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent\nconfigfile: pyproject.toml\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 8984033730,
+   "seconds": 1.5
+  },
+  {
+   "suite": "windows-use-autonomous-agent",
+   "id": "test_gemini_model.py::test_no_retired_model_ids_remain",
+   "characters": 849537,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent\nconfigfile: pyproject.toml\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 8980794204,
+   "seconds": 1.5
+  }
+ ]
+}

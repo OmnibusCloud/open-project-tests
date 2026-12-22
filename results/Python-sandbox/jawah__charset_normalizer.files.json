@@ -1,0 +1,361 @@
+{
+ "repository": "jawah/charset_normalizer",
+ "commit": "0b45fe26ec06006533c4b038fe239a01957e9d71",
+ "of": "files",
+ "may fit": 33,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 1.1
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_force_replace_without_replace",
+   "characters": 896713,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9257067382,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_multiple_file",
+   "characters": 900620,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.24s ===============================\n",
+   "fuel": 9753323689,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_multiple_file_normalize",
+   "characters": 898454,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.31s ===============================\n",
+   "fuel": 10305927302,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_multiple_file_normalize_with_alternatives",
+   "characters": 898472,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.31s ===============================\n",
+   "fuel": 10348825789,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_non_existent_file",
+   "characters": 895721,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9253733178,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_replace_without_normalize",
+   "characters": 896709,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9256248636,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_single_file",
+   "characters": 896695,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.21s ===============================\n",
+   "fuel": 9610749977,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_single_file_normalize_without_extension",
+   "characters": 896723,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.22s ===============================\n",
+   "fuel": 9613672089,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_single_verbose_file",
+   "characters": 896703,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.22s ===============================\n",
+   "fuel": 9643928550,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_with_alternative",
+   "characters": 900623,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.23s ===============================\n",
+   "fuel": 9759850608,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_with_minimal_and_alt",
+   "characters": 900627,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.24s ===============================\n",
+   "fuel": 9759976713,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_cli.py::TestCommandLineInterface::test_with_minimal_output",
+   "characters": 900626,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_cli.py .                                                      [100%]\n\n============================== 1 passed in 0.24s ===============================\n",
+   "fuel": 9753724376,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-arabic-1.txt-cp1256-Arabic]",
+   "characters": 889557,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.20s ===============================\n",
+   "fuel": 9504669614,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-arabic.txt-utf_8-Arabic]",
+   "characters": 890285,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9237823514,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-bulgarian.txt-utf_8-Bulgarian]",
+   "characters": 890855,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9247035579,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-chinese.txt-big5-Chinese]",
+   "characters": 889392,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9243440951,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-english.bom.txt-utf_8-English]",
+   "characters": 889278,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.13s ===============================\n",
+   "fuel": 9221328631,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-french-1.txt-cp1252-French]",
+   "characters": 891562,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.31s ===============================\n",
+   "fuel": 10345351131,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-french.txt-utf_8-French]",
+   "characters": 891681,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9297369864,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-greek-2.txt-cp1253-Greek]",
+   "characters": 889221,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.22s ===============================\n",
+   "fuel": 9654228576,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-greek.txt-cp1253-Greek]",
+   "characters": 889217,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.23s ===============================\n",
+   "fuel": 9654540521,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-hebrew-2.txt-cp1255-Hebrew]",
+   "characters": 888994,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.23s ===============================\n",
+   "fuel": 9661149526,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-hebrew-3.txt-cp1255-Hebrew]",
+   "characters": 888994,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.24s ===============================\n",
+   "fuel": 9661182634,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-korean.txt-cp949-Korean]",
+   "characters": 889036,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.15s ===============================\n",
+   "fuel": 9250873524,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-polish.txt-utf_8-Polish]",
+   "characters": 893851,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9292999342,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-russian-3.txt-utf_8-Russian]",
+   "characters": 891725,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9267957826,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-russian.txt-mac_cyrillic-Russian]",
+   "characters": 889870,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.22s ===============================\n",
+   "fuel": 9637191611,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_full_detection.py::test_elementary_detection[sample-turkish.txt-cp1254-Turkish]",
+   "characters": 890324,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_full_detection.py .                                           [100%]\n\n============================== 1 passed in 0.27s ===============================\n",
+   "fuel": 10069024785,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_isbinary.py::test_isbinary[sample-arabic.txt-False]",
+   "characters": 889719,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_isbinary.py .                                                 [100%]\n\n============================== 1 passed in 0.13s ===============================\n",
+   "fuel": 9229794512,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_isbinary.py::test_isbinary[sample-polish.txt-False]",
+   "characters": 893284,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_isbinary.py .                                                 [100%]\n\n============================== 1 passed in 0.14s ===============================\n",
+   "fuel": 9284389899,
+   "seconds": 1.7
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "repository": "BurntSushi/ripgrep",
+ "commit": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f",
+ "language": "Rust",
+ "rust": "stable",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 5.3
+    },
+    {
+     "step": "outcomes: --workspace --features pcre2",
+     "exit": 0,
+     "seconds": 23.6
+    },
+    {
+     "step": "touch: --workspace --features pcre2",
+     "exit": 0,
+     "seconds": 150.7
+    },
+    {
+     "step": "build for wasm32-wasip1: --workspace --features pcre2",
+     "exit": 101
+    }
+   ]
+  }
+ ],
+ "doctests": 25,
+ "modules": [
+  {
+   "package": "globset",
+   "target": "globset",
+   "bytes": [
+    2025978
+   ]
+  },
+  {
+   "package": "grep-matcher",
+   "target": "grep_matcher",
+   "bytes": [
+    421629
+   ]
+  },
+  {
+   "package": "grep-matcher",
+   "target": "integration",
+   "bytes": [
+    1677008
+   ]
+  },
+  {
+   "package": "grep-printer",
+   "target": "grep_printer",
+   "bytes": [
+    2361715
+   ]
+  },
+  {
+   "package": "grep-regex",
+   "target": "grep_regex",
+   "bytes": [
+    1760315
+   ]
+  },
+  {
+   "package": "grep-searcher",
+   "target": "grep_searcher",
+   "bytes": [
+    2136236
+   ]
+  },
+  {
+   "package": "ignore",
+   "target": "gitignore_matched_path_or_any_parents_tests",
+   "bytes": [
+    1767594
+   ]
+  },
+  {
+   "package": "ignore",
+   "target": "gitignore_skip_bom",
+   "bytes": [
+    1736933
+   ]
+  },
+  {
+   "package": "ignore",
+   "target": "ignore",
+   "bytes": [
+    2134099
+   ]
+  }
+ ]
+}

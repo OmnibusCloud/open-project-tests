@@ -1,0 +1,587 @@
+{
+ "repository": "urllib3/urllib3",
+ "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+ "of": "fits",
+ "may fit": 1473,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.6
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 1.8
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "test/test_collections.py::TestHTTPHeaderDict::test_inplace_union_with_unsupported_type",
+   "characters": 3196105,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16521650374,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16604100933,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_collections.py::TestHTTPHeaderDict::test_repr",
+   "characters": 3196074,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16520491660,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16605467299,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_connection.py::TestConnection::test_match_hostname_ip_address_ipv6[::1%42-0:0:0:0:0:0:0:1]",
+   "characters": 3195561,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16519199301,
+   "seconds": 1.4,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16602701391,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_connection.py::TestConnection::test_skip_header[True-User-Agent0-None-accept-encoding1]",
+   "characters": 3195558,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16519845187,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16602315576,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_connection.py::TestConnection::test_skip_header[True-user-agent0-None-None]",
+   "characters": 3195546,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16518866808,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16602772471,
+    "seconds": 1.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_exceptions.py::TestPickle::test_exceptions[exception1]",
+   "characters": 3190951,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16508494680,
+   "seconds": 1.4,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16591220699,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_http2_connection.py::TestHTTP2Connection::test_send_ConnectionError",
+   "characters": 3199196,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16531901178,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16615345059,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_poolmanager.py::TestPoolManager::test_e2e_connect_to_ipv6_scoped[http://[a::b%25zone]]",
+   "characters": 3197846,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16525406978,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16609197797,
+    "seconds": 1.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestBytesQueueBuffer::test_get_all_many",
+   "characters": 3662199,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19329206279,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test__iter__[\\n\\n\\n-expected_stream2]",
+   "characters": 3662220,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19334880660,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_buffer_memory_usage_no_decoding[False-None-read1]",
+   "characters": 3662320,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19328810991,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_chunk_trailer_line_length[-65537]",
+   "characters": 3662212,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19328643996,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_chunked_response_without_crlf_on_end",
+   "characters": 3662215,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19328456916,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_decode_brotli_error",
+   "characters": 3662198,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19329282807,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_decode_with_max_length_close_to_compressed_data_size[deflate1-read1-0]",
+   "characters": 3662249,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19328248927,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_decode_with_max_length_close_to_compressed_data_size[deflate2-read1--1]",
+   "characters": 3662250,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19328431660,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_get_case_insensitive_headers",
+   "characters": 3662207,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19328752656,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_retry.py::TestRetry::test_disabled[-1]",
+   "characters": 3196912,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16522228911,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16606799197,
+    "seconds": 1.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_retry.py::TestRetry::test_history",
+   "characters": 3196907,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16521214427,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16606319729,
+    "seconds": 1.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_ssl.py::TestSSL::test_assert_fingerprint_raises_sslerror_on_non_hexadecimal[gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg]",
+   "characters": 3193049,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16513207574,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16596687409,
+    "seconds": 1.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_ssl.py::TestSSL::test_create_urllib3_context_ssl_version_and_ssl_min_max_version_errors[kwargs1]",
+   "characters": 3193004,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16513946411,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16596366790,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_authority[http://localhost:80-localhost:80]",
+   "characters": 3215586,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16566079474,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16648893673,
+    "seconds": 1.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_connection_requires_http_tunnel_http_proxy",
+   "characters": 3215585,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16564910976,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16648401505,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_control_characters_are_percent_encoded[\\x01]",
+   "characters": 3215590,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16570805311,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16653625934,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_control_characters_in_host_raise[\\n-http://127.0.0.1{}/path]",
+   "characters": 3215606,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16570755078,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16654067394,
+    "seconds": 1.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_control_characters_in_host_raise[\\x14-http://victim.example{}Injected/path]",
+   "characters": 3215621,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16570477873,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16653903154,
+    "seconds": 1.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_encode_invalid_chars[/a%20b c-/a%20b%20c]",
+   "characters": 3215584,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16564642111,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16649272319,
+    "seconds": 1.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_invalid_url[http://\\ud800.com]",
+   "characters": 3215576,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16572628297,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16653672089,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_rewind_body",
+   "characters": 3215554,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16564816117,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16648099799,
+    "seconds": 1.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_to_bytes[test-params4-test]",
+   "characters": 3215570,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16569236019,
+   "seconds": 1.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16648466520,
+    "seconds": 1.4
+   }
+  }
+ ]
+}

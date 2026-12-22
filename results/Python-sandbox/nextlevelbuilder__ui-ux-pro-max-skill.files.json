@@ -1,0 +1,356 @@
+{
+ "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+ "commit": "08bf7cb659675b8a5a7957904bc36315f0f798fe",
+ "of": "files",
+ "may fit": 271,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.7
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.2
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design-system/scripts/tests/test_slide_search_context.py::test_every_goal_in_the_layout_csv_can_be_named[demo]",
+   "characters": 873990,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design-system/scripts/tests/test_slide_search_context.py . [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9211105304,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design-system/scripts/tests/test_slide_search_context.py::test_every_goal_in_the_layout_csv_can_be_named[features]",
+   "characters": 873994,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design-system/scripts/tests/test_slide_search_context.py . [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9210872391,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design-system/scripts/tests/test_slide_search_context.py::test_every_goal_in_the_layout_csv_can_be_named[traction]",
+   "characters": 873994,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design-system/scripts/tests/test_slide_search_context.py . [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9210969162,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design-system/scripts/tests/test_slide_search_context.py::test_the_other_goals_follow_the_csv_order[agitation-proof]",
+   "characters": 873996,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design-system/scripts/tests/test_slide_search_context.py . [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9211962797,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design/scripts/logo/tests/test_generate.py::UberllmGenerationTests::test_uberllm_requires_api_key",
+   "characters": 870636,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design/scripts/logo/tests/test_generate.py .              [100%]\n\n============================== 1 passed in 0.09s ===============================\n",
+   "fuel": 9466057911,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design/scripts/logo/tests/test_generate.py::WorldRouterGenerationTests::test_worldrouter_downloads_a_returned_url",
+   "characters": 870652,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design/scripts/logo/tests/test_generate.py .              [100%]\n\n============================== 1 passed in 0.09s ===============================\n",
+   "fuel": 9471626702,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design/scripts/tests/test_cip_generate.py::test_main_exits_1_when_every_deliverable_in_a_set_fails",
+   "characters": 874384,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design/scripts/tests/test_cip_generate.py .               [100%]\n\n============================== 1 passed in 0.07s ===============================\n",
+   "fuel": 9387100438,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design/scripts/tests/test_cip_generate.py::test_mockup_extension_follows_returned_image_type[image/jpeg-\\xff\\xd8\\xff\\xe0jpeg-bytes-.jpg]",
+   "characters": 860731,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design/scripts/tests/test_cip_generate.py .               [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9212698051,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design/scripts/tests/test_cip_generate.py::test_mockup_extension_follows_returned_image_type[image/png-\\x89PNG\\r\\n\\x1a\\npng-bytes-.png]",
+   "characters": 860733,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design/scripts/tests/test_cip_generate.py .               [100%]\n\n============================== 1 passed in 0.06s ===============================\n",
+   "fuel": 9213190240,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design/scripts/tests/test_icon_generate.py::test_generate_batch_reports_max_tokens",
+   "characters": 856212,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design/scripts/tests/test_icon_generate.py .              [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9172474043,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-styling/scripts/tests/test_shadcn_add.py::TestShadcnInstaller::test_add_components_rejects_shell_metacharacters[a|b]",
+   "characters": 853369,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-styling/scripts/tests/test_shadcn_add.py .             [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9167259881,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-styling/scripts/tests/test_shadcn_add.py::TestShadcnInstaller::test_add_components_rejects_shell_metacharacters[x&echo.>marker.txt]",
+   "characters": 853384,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-styling/scripts/tests/test_shadcn_add.py .             [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9167646155,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-styling/scripts/tests/test_shadcn_add.py::TestShadcnInstaller::test_list_installed_no_config",
+   "characters": 853345,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-styling/scripts/tests/test_shadcn_add.py .             [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9161982070,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py::TestTailwindConfigGenerator::test_write_config_refuses_to_overwrite_existing_file",
+   "characters": 857331,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py .    [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9182106320,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_chinese_script_locale.py::TestChineseTypographySelection::test_chinese_project_name_selects_fonts",
+   "characters": 1116984,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_chinese_script_locale.py . [100%]\n\n============================== 1 passed in 0.72s ===============================\n",
+   "fuel": 17992756506,
+   "seconds": 2.0
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_chinese_script_locale.py::TestTraditionalChineseAliases::test_script_names_reach_chinese_font_pairings",
+   "characters": 994583,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_chinese_script_locale.py . [100%]\n\n============================== 1 passed in 0.26s ===============================\n",
+   "fuel": 11917000202,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py::TestPersistence::test_persist_writes_only_under_output_dir",
+   "characters": 1123401,
+   "passed": false,
+   "said": "not passed: exit 1, {'.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py::TestPersistence::test_persist_writes_only_under_output_dir': ['passed', 'failed', 'passed']}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py F                [100%]\n\n=================================== FAILURES ===================================\n__________ TestPersistence.test_persist_writes_only_under_output_dir ___________\n\nself = <test_core.TestPersistence testMethod=test_persist_writes_only_under_output_dir>\n\n    def test_persist_writes_only_under_output_dir(self):\n        with tempfile.TemporaryDirectory() as tmp:\n>           generate_design_system(\"saas dashboard\", \"Scoped Project\", persist=True, output_dir=tmp)\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py:345: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n.claude/skills/ui-ux-pro-max/scripts/design_system.py:1524: in generate_design_system\n    persistence_result = persist_design_system(\n.claude/skills/ui-ux-pro-max/scripts/design_system.py:1653: in persist_design_system\n    _write_persisted_file(master_file, master_content, force)\n.claude/skills/ui-ux-pro-max/scripts/design_system.py:1589: in _write_persisted_file\n    with tempfile.NamedTemporaryFile(\n/lib/python314.zip/tempfile.py:603: in NamedTemporaryFile\n    ???\n<string>:9327: in open_\n    ???\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ncode = 31, path = PosixPath('/tmp/tmpdac8vb31/design-system/scoped-project')\n\n>   ???\nE   IsADirectoryError: [Errno 31] Is a directory: PosixPath('/tmp/tmpdac8vb31/design-system/scoped-project')\n\n<string>:9217: IsADirectoryError\n=========================== short test summary info ============================\nFAILED .claude/skills/ui-ux-pro-max/scripts/tests/test_core.py::TestPersistence::test_persist_writes_only_under_output_dir - IsADirectoryError: [Errno 31] Is a directory: PosixPath('/tmp/tmpdac8vb31/design-system/scoped-project')\n============================== 1 failed in 0.88s ===============================\n",
+   "fuel": 19246816036,
+   "seconds": 2.2
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py::TestSearchDomains::test_accessibility_query_hits_ux",
+   "characters": 994591,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py .                [100%]\n\n============================== 1 passed in 0.26s ===============================\n",
+   "fuel": 11820503843,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py::TestEndToEndCoherence::test_explicit_light_theme_overrides_a_dark_product_default",
+   "characters": 1122052,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py .  [100%]\n\n============================== 1 passed in 0.77s ===============================\n",
+   "fuel": 18538260235,
+   "seconds": 2.1
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py::TestEndToEndCoherence::test_generator_exports_every_semantic_foreground_pair",
+   "characters": 1122047,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py .  [100%]\n\n============================== 1 passed in 0.72s ===============================\n",
+   "fuel": 18022217313,
+   "seconds": 2.0
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py::TestEndToEndCoherence::test_light_query_keeps_a_light_background",
+   "characters": 1122035,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py .  [100%]\n\n============================== 1 passed in 0.72s ===============================\n",
+   "fuel": 18067196389,
+   "seconds": 2.0
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py::TestPreviewCli::test_preview_still_writes_when_master_already_exists",
+   "characters": 1129108,
+   "passed": false,
+   "said": "not passed: exit 1, {'.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py::TestPreviewCli::test_preview_still_writes_when_master_already_exists': ['passed', 'failed', 'passed']}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py F [100%]\n\n=================================== FAILURES ===================================\n_____ TestPreviewCli.test_preview_still_writes_when_master_already_exists ______\n\nself = <test_design_system_preview.TestPreviewCli testMethod=test_preview_still_writes_when_master_already_exists>\n\n    def test_preview_still_writes_when_master_already_exists(self):\n        with tempfile.TemporaryDirectory() as tmp:\n>           generate_design_system(\n                \"fintech dashboard\", \"Ledger\", persist=True, output_dir=tmp\n            )\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py:251: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n.claude/skills/ui-ux-pro-max/scripts/design_system.py:1524: in generate_design_system\n    persistence_result = persist_design_system(\n.claude/skills/ui-ux-pro-max/scripts/design_system.py:1653: in persist_design_system\n    _write_persisted_file(master_file, master_content, force)\n.claude/skills/ui-ux-pro-max/scripts/design_system.py:1589: in _write_persisted_file\n    with tempfile.NamedTemporaryFile(\n/lib/python314.zip/tempfile.py:603: in NamedTemporaryFile\n    ???\n<string>:9448: in open_\n    ???\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\ncode = 31, path = PosixPath('/tmp/tmp7w98x_31/design-system/ledger')\n\n>   ???\nE   IsADirectoryError: [Errno 31] Is a directory: PosixPath('/tmp/tmp7w98x_31/design-system/ledger')\n\n<string>:9338: IsADirectoryError\n=========================== short test summary info ============================\nFAILED .claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py::TestPreviewCli::test_preview_still_writes_when_master_already_exists - IsADirectoryError: [Errno 31] Is a directory: PosixPath('/tmp/tmp7w98x_31/design-system/ledger')\n============================== 1 failed in 1.05s ===============================\n",
+   "fuel": 21486220028,
+   "seconds": 2.4
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py::TestPreviewNoScriptInjectionInCss::test_hostile_font_name_cannot_close_style_block",
+   "characters": 1129122,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py . [100%]\n\n============================== 1 passed in 0.90s ===============================\n",
+   "fuel": 20348763326,
+   "seconds": 2.2
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py::TokenExportTest::test_css_uses_generate_tokens_variable_names",
+   "characters": 1120490,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_ ERROR collecting .claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py _\n.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py:49: in <module>\n    REPO = next(\nE   StopIteration\n=========================== short test summary info ============================\nERROR .claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py - StopIteration\n=============================== 1 error in 0.19s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py::TokenExportTest::test_css_uses_generate_tokens_variable_names\n\n",
+   "fuel": 11194050364,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py::TokenExportTest::test_on_color_pairs_reuse_generator_contrast",
+   "characters": 1120490,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 0 items / 1 error\n\n==================================== ERRORS ====================================\n_ ERROR collecting .claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py _\n.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py:49: in <module>\n    REPO = next(\nE   StopIteration\n=========================== short test summary info ============================\nERROR .claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py - StopIteration\n=============================== 1 error in 0.19s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py::TokenExportTest::test_on_color_pairs_reuse_generator_contrast\n\n",
+   "fuel": 11194049907,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py::TestNativeDesktopStackFreshness::test_high_impact_rows_use_official_sources",
+   "characters": 1037959,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py . [100%]\n\n============================== 1 passed in 0.19s ===============================\n",
+   "fuel": 10811775477,
+   "seconds": 1.5
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py::ArabicSynonymsAndRtlPreviewTest::test_generated_preview_uses_query_direction_with_an_english_brand",
+   "characters": 1132646,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py .         [100%]\n\n============================== 1 passed in 0.77s ===============================\n",
+   "fuel": 18692890648,
+   "seconds": 2.1
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py::ArabicSynonymsAndRtlPreviewTest::test_preview_locale_normalizes_underscores_and_whitespace",
+   "characters": 1132638,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py .         [100%]\n\n============================== 1 passed in 0.78s ===============================\n",
+   "fuel": 18647687807,
+   "seconds": 2.1
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py::RtlDataContractTest::test_known_layouts_keep_their_expected_level",
+   "characters": 993748,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py .         [100%]\n\n============================== 1 passed in 0.10s ===============================\n",
+   "fuel": 9971855409,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py::TestStyleTaxonomy::test_every_style_name_and_alias_has_a_deterministic_destination",
+   "characters": 1000120,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py .      [100%]\n\n============================== 1 passed in 0.26s ===============================\n",
+   "fuel": 11529913264,
+   "seconds": 1.5
+  }
+ ]
+}

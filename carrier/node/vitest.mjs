@@ -5,7 +5,7 @@ import { startTests } from '@vitest/runner'
 import { addSerializer, SnapshotClient, stripSnapshotIndentation } from '@vitest/snapshot'
 import * as spies from '@vitest/spy'
 import { withGlobal } from '@sinonjs/fake-timers'
-import { asked, failed, passed, which } from './answer.mjs'
+import { asked, failed, passed, placed, which } from './answer.mjs'
 export { afterAll, afterEach, aroundAll, aroundEach, beforeAll, beforeEach, describe, it, onTestFailed, onTestFinished, suite, test } from '@vitest/runner'
 import * as runner from '@vitest/runner'
 export { chai }
@@ -103,7 +103,7 @@ export async function go (file, load, saved) {
     importFile: async (_, why) => { if (why === 'collect') await load() },
     onCollected: files => {
       const found = all(files[0].tasks).filter(t => [file, ...names(t)].join(' > ') === plain)
-      one = found[Math.min(number, found.length) - 1] ?? null
+      one = found[Math.min(number, found.length) - 1] ?? placed(all(files[0].tasks)) ?? null
       const only = tasks => tasks.map(t => { const mine = t.type === 'suite' ? only(t.tasks) : t === one; t.mode = mine ? 'run' : 'skip'; return mine }).some(Boolean)
       only(files[0].tasks)
       files[0].mode = 'run'

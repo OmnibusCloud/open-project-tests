@@ -1,0 +1,272 @@
+{
+ "repository": "RustCrypto/utils",
+ "commit": "16f23350ed6e6ce3aac8df117887ed1f86b3362f",
+ "language": "Rust",
+ "rust": "stable",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 5.7
+    },
+    {
+     "step": "outcomes: --workspace --all-features",
+     "exit": 0,
+     "seconds": 69.5
+    },
+    {
+     "step": "outcomes: --manifest-path digest-io/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 2.0
+    },
+    {
+     "step": "outcomes: --manifest-path digest-io-async/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 4.9
+    },
+    {
+     "step": "touch: --workspace --all-features",
+     "exit": 0,
+     "seconds": 88.1
+    },
+    {
+     "step": "touch: --manifest-path digest-io/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 2.0
+    },
+    {
+     "step": "touch: --manifest-path digest-io-async/Cargo.toml --all-features",
+     "exit": 0,
+     "seconds": 5.5
+    },
+    {
+     "step": "build for wasm32-wasip1: --workspace --all-features",
+     "exit": 101
+    },
+    {
+     "step": "build for wasm32-wasip1: --manifest-path digest-io/Cargo.toml --all-features",
+     "exit": 0
+    },
+    {
+     "step": "build for wasm32-wasip1: --manifest-path digest-io-async/Cargo.toml --all-features",
+     "exit": 0
+    }
+   ]
+  }
+ ],
+ "doctests": 44,
+ "modules": [
+  {
+   "package": "blobby",
+   "target": "blobby",
+   "bytes": [
+    397717
+   ]
+  },
+  {
+   "package": "blobby",
+   "target": "decode",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "blobby",
+   "target": "encode",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "blobby",
+   "target": "mod",
+   "bytes": [
+    549552
+   ]
+  },
+  {
+   "package": "block-buffer",
+   "target": "block_buffer",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "block-buffer",
+   "target": "mod",
+   "bytes": [
+    422090
+   ]
+  },
+  {
+   "package": "block-padding",
+   "target": "block_padding",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "cmov",
+   "target": "cmov",
+   "bytes": [
+    406957
+   ]
+  },
+  {
+   "package": "cmov",
+   "target": "core_impls",
+   "bytes": [
+    466331
+   ]
+  },
+  {
+   "package": "cmov",
+   "target": "proptests",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "cmov",
+   "target": "regression",
+   "bytes": [
+    397073
+   ]
+  },
+  {
+   "package": "cpubits",
+   "target": "cpubits",
+   "bytes": [
+    394850
+   ]
+  },
+  {
+   "package": "dbl",
+   "target": "dbl",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "digest-io",
+   "target": "digest_io",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "digest-io-async",
+   "target": "digest_io_async",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "digest-io-async",
+   "target": "mod",
+   "bytes": [
+    475164
+   ]
+  },
+  {
+   "package": "dit",
+   "target": "dit",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "hex-literal",
+   "target": "basic",
+   "bytes": [
+    395319
+   ]
+  },
+  {
+   "package": "hex-literal",
+   "target": "hex_literal",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "inout",
+   "target": "inout",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "inout",
+   "target": "reserved",
+   "bytes": [
+    399713
+   ]
+  },
+  {
+   "package": "inout",
+   "target": "split_inout",
+   "bytes": [
+    396937
+   ]
+  },
+  {
+   "package": "sponge-cursor",
+   "target": "mod",
+   "bytes": [
+    402349
+   ]
+  },
+  {
+   "package": "sponge-cursor",
+   "target": "sponge_cursor",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "wycheproof2blb",
+   "target": "wycheproof2blb",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "zeroize",
+   "target": "alloc",
+   "bytes": [
+    397054
+   ]
+  },
+  {
+   "package": "zeroize",
+   "target": "zeroize",
+   "bytes": [
+    420118,
+    394432
+   ]
+  },
+  {
+   "package": "zeroize",
+   "target": "zeroize_derive",
+   "bytes": [
+    403734
+   ]
+  },
+  {
+   "package": "zlint",
+   "target": "zlint",
+   "bytes": [
+    460680
+   ]
+  }
+ ]
+}

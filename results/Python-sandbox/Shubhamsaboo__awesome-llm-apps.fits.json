@@ -1,0 +1,402 @@
+{
+ "repository": "Shubhamsaboo/awesome-llm-apps",
+ "commit": "fa05e91024a5ed31fbb33f7395e242fde6812066",
+ "of": "fits",
+ "may fit": 32,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 1.7
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 1,
+   "seconds": 2.0
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.6
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 1,
+   "seconds": 2.2
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.6
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 206.5
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.9
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 1.0
+  }
+ ],
+ "tried": [
+  {
+   "suite": "ai-breakup-recovery-agent",
+   "id": "test_gemini_model.py::test_model_construction_honors_env_override",
+   "no program": "not installed on 3.14"
+  },
+  {
+   "suite": "ai-breakup-recovery-agent",
+   "id": "test_gemini_model.py::test_model_construction_uses_current_default",
+   "no program": "not installed on 3.14"
+  },
+  {
+   "suite": "ai-data-analysis-agent",
+   "id": "test_code_blocks.py::CodeBlockTests::test_common_fence_aliases_and_line_endings",
+   "characters": 850565,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/starter_ai_agents/ai_data_analysis_agent\ncollected 1 item\n\ntest_code_blocks.py .                                                    [100%]\n\n============================== 1 passed in 0.02s ===============================\n",
+   "fuel": 8981608945,
+   "seconds": 0.9
+  },
+  {
+   "suite": "ai-data-analysis-agent",
+   "id": "test_code_blocks.py::CodeBlockTests::test_dependent_blocks_are_kept_in_response_order",
+   "characters": 850571,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/starter_ai_agents/ai_data_analysis_agent\ncollected 1 item\n\ntest_code_blocks.py .                                                    [100%]\n\n============================== 1 passed in 0.02s ===============================\n",
+   "fuel": 8982496483,
+   "seconds": 0.9
+  },
+  {
+   "suite": "ai-data-analysis-agent",
+   "id": "test_code_blocks.py::CodeBlockTests::test_indented_list_fences_remove_shared_code_indentation",
+   "characters": 850579,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/starter_ai_agents/ai_data_analysis_agent\ncollected 1 item\n\ntest_code_blocks.py .                                                    [100%]\n\n============================== 1 passed in 0.02s ===============================\n",
+   "fuel": 8981326942,
+   "seconds": 0.9
+  },
+  {
+   "suite": "ai-data-analysis-agent",
+   "id": "test_code_blocks.py::CodeBlockTests::test_longer_closing_fences_use_the_opening_character",
+   "characters": 850575,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/starter_ai_agents/ai_data_analysis_agent\ncollected 1 item\n\ntest_code_blocks.py .                                                    [100%]\n\n============================== 1 passed in 0.02s ===============================\n",
+   "fuel": 8983910131,
+   "seconds": 0.9
+  },
+  {
+   "suite": "ai-data-analysis-agent",
+   "id": "test_code_blocks.py::CodeBlockTests::test_other_languages_prose_and_incomplete_blocks_are_ignored",
+   "characters": 850583,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/starter_ai_agents/ai_data_analysis_agent\ncollected 1 item\n\ntest_code_blocks.py .                                                    [100%]\n\n============================== 1 passed in 0.02s ===============================\n",
+   "fuel": 8986913034,
+   "seconds": 1.0
+  },
+  {
+   "suite": "ai-tic-tac-toe-agent",
+   "id": "test_gemini_model.py::test_menu_models_honor_env_overrides",
+   "no program": "not installed on 3.14"
+  },
+  {
+   "suite": "ai-tic-tac-toe-agent",
+   "id": "test_gemini_model.py::test_menu_models_use_current_defaults",
+   "no program": "not installed on 3.14"
+  },
+  {
+   "suite": "ai-travel-planner-backend",
+   "id": "test_gemini_model.py::test_model_construction_honors_env_override",
+   "characters": 849575,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend\nconfigfile: pyproject.toml\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.02s ===============================\n",
+   "fuel": 8999702542,
+   "seconds": 1.0
+  },
+  {
+   "suite": "ai-travel-planner-backend",
+   "id": "test_gemini_model.py::test_model_construction_uses_current_default",
+   "characters": 849576,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend\nconfigfile: pyproject.toml\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 8999332511,
+   "seconds": 1.1
+  },
+  {
+   "suite": "always-on-hn-briefing",
+   "id": "tests/unit/test_scout.py::test_curate_stories_returns_ranked_agent_signals",
+   "characters": 3221143,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "RROR collecting tests/unit/test_scout.py ___________________\nImportError while importing test module '/home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/unit/test_scout.py:4: in <module>\n    from always_on_hn_briefing_agent.scout import (\n__init__.py:1: in <module>\n    from .agent import root_agent\nagent.py:5: in <module>\n    from google.adk.agents import LlmAgent\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/utils/_lazy.py:40: in module_getattr\n    module = importlib.import_module(members[name], package)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/agents/llm_agent.py:33: in <module>\n    from google.genai import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/__init__.py:21: in <module>\n    from . import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/types.py:29: in <module>\n    import pydantic\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/__init__.py:5: in <module>\n    from ._migration import getattr_migration\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/_migration.py:5: in <module>\n    from pydantic.warnings import PydanticDeprecatedSince20\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/warnings.py:5: in <module>\n    from .version import version_short\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/version.py:7: in <module>\n    from pydantic_core import __version__ as __pydantic_core_version__\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic_core/__init__.py:8: in <module>\n    from ._pydantic_core import (\nE   ModuleNotFoundError: No module named 'pydantic_core._pydantic_core'\n=========================== short test summary info ============================\nERROR tests/unit/test_scout.py\n=============================== 1 error in 0.72s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py::test_curate_stories_returns_ranked_agent_signals\n\n",
+   "fuel": 23211666750,
+   "seconds": 2.1
+  },
+  {
+   "suite": "always-on-hn-briefing",
+   "id": "tests/unit/test_scout.py::test_front_page_parser_reads_every_story_from_hn_markup",
+   "characters": 3221150,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "llecting tests/unit/test_scout.py ___________________\nImportError while importing test module '/home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/unit/test_scout.py:4: in <module>\n    from always_on_hn_briefing_agent.scout import (\n__init__.py:1: in <module>\n    from .agent import root_agent\nagent.py:5: in <module>\n    from google.adk.agents import LlmAgent\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/utils/_lazy.py:40: in module_getattr\n    module = importlib.import_module(members[name], package)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/agents/llm_agent.py:33: in <module>\n    from google.genai import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/__init__.py:21: in <module>\n    from . import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/types.py:29: in <module>\n    import pydantic\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/__init__.py:5: in <module>\n    from ._migration import getattr_migration\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/_migration.py:5: in <module>\n    from pydantic.warnings import PydanticDeprecatedSince20\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/warnings.py:5: in <module>\n    from .version import version_short\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/version.py:7: in <module>\n    from pydantic_core import __version__ as __pydantic_core_version__\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic_core/__init__.py:8: in <module>\n    from ._pydantic_core import (\nE   ModuleNotFoundError: No module named 'pydantic_core._pydantic_core'\n=========================== short test summary info ============================\nERROR tests/unit/test_scout.py\n=============================== 1 error in 0.71s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py::test_front_page_parser_reads_every_story_from_hn_markup\n\n",
+   "fuel": 23218250993,
+   "seconds": 2.0
+  },
+  {
+   "suite": "always-on-hn-briefing",
+   "id": "tests/unit/test_scout.py::test_live_brief_can_report_no_matches",
+   "characters": 3221132,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "_________ ERROR collecting tests/unit/test_scout.py ___________________\nImportError while importing test module '/home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/unit/test_scout.py:4: in <module>\n    from always_on_hn_briefing_agent.scout import (\n__init__.py:1: in <module>\n    from .agent import root_agent\nagent.py:5: in <module>\n    from google.adk.agents import LlmAgent\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/utils/_lazy.py:40: in module_getattr\n    module = importlib.import_module(members[name], package)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/agents/llm_agent.py:33: in <module>\n    from google.genai import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/__init__.py:21: in <module>\n    from . import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/types.py:29: in <module>\n    import pydantic\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/__init__.py:5: in <module>\n    from ._migration import getattr_migration\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/_migration.py:5: in <module>\n    from pydantic.warnings import PydanticDeprecatedSince20\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/warnings.py:5: in <module>\n    from .version import version_short\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/version.py:7: in <module>\n    from pydantic_core import __version__ as __pydantic_core_version__\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic_core/__init__.py:8: in <module>\n    from ._pydantic_core import (\nE   ModuleNotFoundError: No module named 'pydantic_core._pydantic_core'\n=========================== short test summary info ============================\nERROR tests/unit/test_scout.py\n=============================== 1 error in 0.77s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py::test_live_brief_can_report_no_matches\n\n",
+   "fuel": 23217860012,
+   "seconds": 2.2
+  },
+  {
+   "suite": "always-on-hn-briefing",
+   "id": "tests/unit/test_scout.py::test_live_brief_filters_before_ranking_even_with_generated_summaries",
+   "characters": 3221163,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "s/unit/test_scout.py ___________________\nImportError while importing test module '/home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/unit/test_scout.py:4: in <module>\n    from always_on_hn_briefing_agent.scout import (\n__init__.py:1: in <module>\n    from .agent import root_agent\nagent.py:5: in <module>\n    from google.adk.agents import LlmAgent\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/utils/_lazy.py:40: in module_getattr\n    module = importlib.import_module(members[name], package)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/agents/llm_agent.py:33: in <module>\n    from google.genai import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/__init__.py:21: in <module>\n    from . import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/types.py:29: in <module>\n    import pydantic\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/__init__.py:5: in <module>\n    from ._migration import getattr_migration\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/_migration.py:5: in <module>\n    from pydantic.warnings import PydanticDeprecatedSince20\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/warnings.py:5: in <module>\n    from .version import version_short\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/version.py:7: in <module>\n    from pydantic_core import __version__ as __pydantic_core_version__\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic_core/__init__.py:8: in <module>\n    from ._pydantic_core import (\nE   ModuleNotFoundError: No module named 'pydantic_core._pydantic_core'\n=========================== short test summary info ============================\nERROR tests/unit/test_scout.py\n=============================== 1 error in 0.71s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py::test_live_brief_filters_before_ranking_even_with_generated_summaries\n\n",
+   "fuel": 23211441313,
+   "seconds": 2.1
+  },
+  {
+   "suite": "always-on-hn-briefing",
+   "id": "tests/unit/test_scout.py::test_render_brief_includes_text_html_and_next_actions",
+   "characters": 3221148,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "collecting tests/unit/test_scout.py ___________________\nImportError while importing test module '/home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/unit/test_scout.py:4: in <module>\n    from always_on_hn_briefing_agent.scout import (\n__init__.py:1: in <module>\n    from .agent import root_agent\nagent.py:5: in <module>\n    from google.adk.agents import LlmAgent\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/utils/_lazy.py:40: in module_getattr\n    module = importlib.import_module(members[name], package)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/agents/llm_agent.py:33: in <module>\n    from google.genai import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/__init__.py:21: in <module>\n    from . import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/types.py:29: in <module>\n    import pydantic\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/__init__.py:5: in <module>\n    from ._migration import getattr_migration\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/_migration.py:5: in <module>\n    from pydantic.warnings import PydanticDeprecatedSince20\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/warnings.py:5: in <module>\n    from .version import version_short\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/version.py:7: in <module>\n    from pydantic_core import __version__ as __pydantic_core_version__\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic_core/__init__.py:8: in <module>\n    from ._pydantic_core import (\nE   ModuleNotFoundError: No module named 'pydantic_core._pydantic_core'\n=========================== short test summary info ============================\nERROR tests/unit/test_scout.py\n=============================== 1 error in 0.73s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py::test_render_brief_includes_text_html_and_next_actions\n\n",
+   "fuel": 23220502176,
+   "seconds": 2.1
+  },
+  {
+   "suite": "always-on-hn-briefing",
+   "id": "tests/unit/test_scout.py::test_run_ambient_scout_returns_delivery_handoff_payload",
+   "characters": 3221150,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "llecting tests/unit/test_scout.py ___________________\nImportError while importing test module '/home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\ntests/unit/test_scout.py:4: in <module>\n    from always_on_hn_briefing_agent.scout import (\n__init__.py:1: in <module>\n    from .agent import root_agent\nagent.py:5: in <module>\n    from google.adk.agents import LlmAgent\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/utils/_lazy.py:40: in module_getattr\n    module = importlib.import_module(members[name], package)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/lib/python314.zip/importlib/__init__.py:88: in import_module\n    ???\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/adk/agents/llm_agent.py:33: in <module>\n    from google.genai import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/__init__.py:21: in <module>\n    from . import types\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/google/genai/types.py:29: in <module>\n    import pydantic\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/__init__.py:5: in <module>\n    from ._migration import getattr_migration\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/_migration.py:5: in <module>\n    from pydantic.warnings import PydanticDeprecatedSince20\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/warnings.py:5: in <module>\n    from .version import version_short\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic/version.py:7: in <module>\n    from pydantic_core import __version__ as __pydantic_core_version__\n../../../venv-always-on-hn-briefing/lib/python3.14/site-packages/pydantic_core/__init__.py:8: in <module>\n    from ._pydantic_core import (\nE   ModuleNotFoundError: No module named 'pydantic_core._pydantic_core'\n=========================== short test summary info ============================\nERROR tests/unit/test_scout.py\n=============================== 1 error in 0.82s ===============================\nERROR: found no collectors for /home/runner/work/_temp/project/code/always_on_agents/always_on_hn_briefing_agent/tests/unit/test_scout.py::test_run_ambient_scout_returns_delivery_handoff_payload\n\n",
+   "fuel": 23218249880,
+   "seconds": 2.2
+  },
+  {
+   "suite": "gemini-agentic-rag",
+   "id": "test_gemini_model.py::test_model_construction_honors_env_override",
+   "characters": 864001,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/rag_tutorials/gemini_agentic_rag\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9117554252,
+   "seconds": 1.0
+  },
+  {
+   "suite": "gemini-agentic-rag",
+   "id": "test_gemini_model.py::test_model_construction_uses_current_default",
+   "characters": 864002,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/rag_tutorials/gemini_agentic_rag\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9118033821,
+   "seconds": 1.0
+  },
+  {
+   "suite": "multimodal-coding-agent-team",
+   "id": "test_gemini_model.py::test_model_construction_honors_env_override",
+   "characters": 859185,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_coding_agent_team\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9060758954,
+   "seconds": 1.0
+  },
+  {
+   "suite": "multimodal-coding-agent-team",
+   "id": "test_gemini_model.py::test_model_construction_uses_current_default",
+   "characters": 859186,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_coding_agent_team\ncollected 1 item\n\ntest_gemini_model.py .                                                   [100%]\n\n============================== 1 passed in 0.03s ===============================\n",
+   "fuel": 9060018605,
+   "seconds": 1.1
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_radar.py::test_monorepo_releases_of_other_packages_are_not_attributed",
+   "characters": 862482,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_radar.py .                                               [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9203193744,
+   "seconds": 1.2
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_radar.py::test_sample_candidates_include_version_context_and_skip_prereleases",
+   "characters": 862490,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_radar.py .                                               [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9203593463,
+   "seconds": 1.1
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_radar.py::test_sample_run_renders_text_and_html_without_patch_noise",
+   "characters": 869183,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_radar.py .                                               [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9314963679,
+   "seconds": 1.1
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_ranker.py::test_breaking_deprecation_and_security_signals_are_classified",
+   "characters": 863163,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_ranker.py .                                              [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9227662044,
+   "seconds": 1.1
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_ranker.py::test_equal_priority_releases_put_the_newest_first",
+   "characters": 863151,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_ranker.py .                                              [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9226470757,
+   "seconds": 1.1
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_ranker.py::test_major_version_is_relevant_without_keywords",
+   "characters": 863149,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_ranker.py .                                              [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9226740952,
+   "seconds": 1.1
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_ranker.py::test_ranker_prioritizes_security_and_breaking_releases",
+   "characters": 863156,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_ranker.py .                                              [100%]\n\n============================== 1 passed in 0.04s ===============================\n",
+   "fuel": 9227024154,
+   "seconds": 1.1
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_ranker.py::test_routine_patch_release_is_filtered",
+   "characters": 863140,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_ranker.py .                                              [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9226349469,
+   "seconds": 1.1
+  },
+  {
+   "suite": "release-radar-agent",
+   "id": "tests/unit/test_ranker.py::test_yanked_release_signal_is_not_lost",
+   "characters": 863140,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent\ncollected 1 item\n\ntests/unit/test_ranker.py .                                              [100%]\n\n============================== 1 passed in 0.05s ===============================\n",
+   "fuel": 9226397108,
+   "seconds": 1.1
+  }
+ ]
+}

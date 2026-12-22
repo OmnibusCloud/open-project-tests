@@ -1,0 +1,61 @@
+{
+ "repository": "rust-random/getrandom",
+ "commit": "c825e843b9fc1dd4b9b678241faeb4114efc0bf3",
+ "language": "Rust",
+ "rust": "stable",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 4.6
+    },
+    {
+     "step": "outcomes: --features=std,sys_rng",
+     "exit": 0,
+     "seconds": 2.2
+    },
+    {
+     "step": "touch: --features=std,sys_rng",
+     "exit": 0,
+     "seconds": 2.0
+    },
+    {
+     "step": "build for wasm32-wasip1: --features=std,sys_rng",
+     "exit": 0
+    }
+   ]
+  }
+ ],
+ "doctests": 10,
+ "modules": [
+  {
+   "package": "getrandom",
+   "target": "getrandom",
+   "bytes": [
+    394432
+   ]
+  },
+  {
+   "package": "getrandom",
+   "target": "mod",
+   "bytes": [
+    430408
+   ]
+  },
+  {
+   "package": "getrandom",
+   "target": "sys_rng",
+   "bytes": [
+    396338
+   ]
+  }
+ ]
+}
