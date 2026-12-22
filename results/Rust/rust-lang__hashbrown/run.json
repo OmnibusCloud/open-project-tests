@@ -10,7 +10,7 @@
     {
      "step": "fetch",
      "exit": 0,
-     "seconds": 0.5
+     "seconds": 0.4
     },
     {
      "step": "rust",
@@ -20,7 +20,7 @@
     {
      "step": "outcomes: ",
      "exit": 0,
-     "seconds": 18.0
+     "seconds": 18.5
     },
     {
      "step": "outcomes: --features rustc-internal-api,serde,rayon",
@@ -30,12 +30,12 @@
     {
      "step": "touch: ",
      "exit": 0,
-     "seconds": 42.0
+     "seconds": 43.3
     },
     {
      "step": "touch: --features rustc-internal-api,serde,rayon",
      "exit": 0,
-     "seconds": 34.7
+     "seconds": 34.4
     },
     {
      "step": "build for wasm32-wasip1: ",
@@ -57,5 +57,8 @@
   }
  ],
  "doctests": 573,
+ "does not compile for the sandbox": [
+  "criterion"
+ ],
  "modules": []
 }

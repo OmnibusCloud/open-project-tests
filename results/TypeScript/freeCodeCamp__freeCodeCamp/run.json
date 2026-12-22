@@ -1,0 +1,253 @@
+{
+ "repository": "freeCodeCamp/freeCodeCamp",
+ "commit": "93a9bcc97af7319fca293491986fef826ebbe4f6",
+ "language": "TypeScript",
+ "node": "26",
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 30.7
+  },
+  {
+   "step": "before: npm install -g pnpm@12.29.0",
+   "exit": 0,
+   "seconds": 2.2
+  },
+  {
+   "step": "before: docker compose -f docker/docker-compose.yml -f docker/docker-compose.ports.yml up -d",
+   "exit": 0,
+   "seconds": 26.0
+  },
+  {
+   "step": "install: pnpm install",
+   "exit": 0,
+   "seconds": 20.0
+  },
+  {
+   "step": "build: pnpm turbo run setup --force --env-mode=loose",
+   "exit": 0,
+   "seconds": 85.2
+  },
+  {
+   "step": "mark functions",
+   "exit": 0,
+   "seconds": 1.4
+  },
+  {
+   "step": "build again: pnpm turbo run setup --force --env-mode=loose",
+   "exit": 0,
+   "seconds": 87.1
+  }
+ ],
+ "suites": [
+  {
+   "name": "api",
+   "runner": "vitest",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 42.8
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 401.1
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 52.2
+    }
+   ]
+  },
+  {
+   "name": "client",
+   "runner": "vitest",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 70.4
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 536.7
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 91.3
+    }
+   ]
+  },
+  {
+   "name": "curriculum",
+   "runner": "vitest",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 5.6
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 14.5
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 6.6
+    }
+   ]
+  },
+  {
+   "name": "challenge-builder",
+   "runner": "vitest",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 2.2
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 8.3
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 2.6
+    }
+   ]
+  },
+  {
+   "name": "challenge-linter",
+   "runner": "vitest",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 0.9
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 1.0
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 1.1
+    }
+   ]
+  },
+  {
+   "name": "shared",
+   "runner": "vitest",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 1.0
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 1.2
+    }
+   ]
+  },
+  {
+   "name": "challenge-helper-scripts",
+   "runner": "vitest",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 1.6
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 3.0
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 2.1
+    }
+   ]
+  },
+  {
+   "name": "challenge-parser",
+   "runner": "vitest",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 3.3
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 13.7
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 4.4
+    }
+   ]
+  }
+ ]
+}

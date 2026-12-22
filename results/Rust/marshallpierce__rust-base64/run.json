@@ -1,0 +1,43 @@
+{
+ "repository": "marshallpierce/rust-base64",
+ "commit": "fe14bcf8e9c5ff6921926297a0783e8a24914632",
+ "language": "Rust",
+ "rust": "stable",
+ "suites": [
+  {
+   "name": "tests",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "rust",
+     "exit": 0,
+     "seconds": 4.4
+    },
+    {
+     "step": "outcomes: ",
+     "exit": 0,
+     "seconds": 52.9
+    },
+    {
+     "step": "touch: ",
+     "exit": 0,
+     "seconds": 795.5
+    },
+    {
+     "step": "build for wasm32-wasip1: ",
+     "exit": 101
+    },
+    {
+     "step": "build for wasm32-wasip1 without criterion: ",
+     "exit": 0
+    }
+   ]
+  }
+ ],
+ "doctests": 26,
+ "modules": []
+}

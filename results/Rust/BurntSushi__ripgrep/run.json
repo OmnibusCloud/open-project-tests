@@ -10,22 +10,22 @@
     {
      "step": "fetch",
      "exit": 0,
-     "seconds": 0.4
+     "seconds": 0.5
     },
     {
      "step": "rust",
      "exit": 0,
-     "seconds": 5.3
+     "seconds": 5.9
     },
     {
      "step": "outcomes: --workspace --features pcre2",
      "exit": 0,
-     "seconds": 23.6
+     "seconds": 24.8
     },
     {
      "step": "touch: --workspace --features pcre2",
      "exit": 0,
-     "seconds": 150.7
+     "seconds": 136.5
     },
     {
      "step": "build for wasm32-wasip1: --workspace --features pcre2",
@@ -35,6 +35,10 @@
   }
  ],
  "doctests": 25,
+ "does not compile for the sandbox": [
+  "grep-cli",
+  "pcre2-sys"
+ ],
  "modules": [
   {
    "package": "globset",
