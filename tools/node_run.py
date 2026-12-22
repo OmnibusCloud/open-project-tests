@@ -56,7 +56,7 @@ def watched(folder, runner):
         for t in (r for r in rows if "test" in r):
             touch, load, functions = {k: list(v) for k, v in t.get("touch", {}).items()}, {}, set(t.get("functions", ()))
             for s in shared:
-                if s["shared"] not in ("*", t["file"]):
+                if s["shared"] not in ("*", t["file"]) or s.get("kind") == "clock":   # between tests it is the runner's libraries that look at the clock
                     continue
                 if "function" in s:
                     if s["shared"] != "*":
