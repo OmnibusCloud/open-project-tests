@@ -10,7 +10,7 @@
     {
      "step": "fetch",
      "exit": 0,
-     "seconds": 0.3
+     "seconds": 0.7
     },
     {
      "step": "rust",
@@ -20,12 +20,12 @@
     {
      "step": "outcomes: --all-features",
      "exit": 0,
-     "seconds": 9.3
+     "seconds": 9.7
     },
     {
      "step": "touch: --all-features",
      "exit": 0,
-     "seconds": 14.8
+     "seconds": 15.3
     },
     {
      "step": "build for wasm32-wasip1: --all-features",
@@ -35,6 +35,7 @@
   }
  ],
  "doctests": 63,
+ "does not compile for the sandbox": [],
  "modules": [
   {
    "package": "rand",

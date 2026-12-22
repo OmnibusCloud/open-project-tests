@@ -10,32 +10,32 @@
     {
      "step": "fetch",
      "exit": 0,
-     "seconds": 0.5
+     "seconds": 0.2
     },
     {
      "step": "rust",
      "exit": 0,
-     "seconds": 4.6
+     "seconds": 4.8
     },
     {
      "step": "outcomes: --workspace --exclude thiserror_no_std_test",
      "exit": 0,
-     "seconds": 12.0
+     "seconds": 12.1
     },
     {
      "step": "outcomes: --manifest-path tests/no-std/Cargo.toml",
      "exit": 0,
-     "seconds": 0.3
+     "seconds": 0.4
     },
     {
      "step": "touch: --workspace --exclude thiserror_no_std_test",
      "exit": 0,
-     "seconds": 7.6
+     "seconds": 10.9
     },
     {
      "step": "touch: --manifest-path tests/no-std/Cargo.toml",
      "exit": 0,
-     "seconds": 0.3
+     "seconds": 0.4
     },
     {
      "step": "build for wasm32-wasip1: --workspace --exclude thiserror_no_std_test",
@@ -49,6 +49,7 @@
   }
  ],
  "doctests": 10,
+ "does not compile for the sandbox": [],
  "modules": [
   {
    "package": "thiserror",
@@ -139,13 +140,6 @@
    "target": "thiserror",
    "bytes": [
     394432
-   ]
-  },
-  {
-   "package": "thiserror-impl",
-   "target": "thiserror_impl",
-   "bytes": [
-    403368
    ]
   },
   {

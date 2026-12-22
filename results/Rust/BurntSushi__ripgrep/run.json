@@ -15,17 +15,17 @@
     {
      "step": "rust",
      "exit": 0,
-     "seconds": 5.9
+     "seconds": 5.2
     },
     {
      "step": "outcomes: --workspace --features pcre2",
      "exit": 0,
-     "seconds": 24.8
+     "seconds": 24.4
     },
     {
      "step": "touch: --workspace --features pcre2",
      "exit": 0,
-     "seconds": 136.5
+     "seconds": 149.2
     },
     {
      "step": "build for wasm32-wasip1: --workspace --features pcre2",

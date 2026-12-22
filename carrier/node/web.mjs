@@ -16,6 +16,17 @@ give('global', globalThis)
 give('Event', Event)
 give('EventTarget', EventTarget)
 
+// QuickJS's own cannot be changed, and a test that brings its own clock changes it.
+const watch = globalThis.performance
+class Performance extends EventTarget {
+  timeOrigin = watch.timeOrigin
+  now () { return watch.now() }
+  toJSON () { return { timeOrigin: this.timeOrigin } }
+}
+for (const name of ['mark', 'measure', 'clearMarks', 'clearMeasures']) Performance.prototype[name] = () => {}
+for (const name of ['getEntries', 'getEntriesByName', 'getEntriesByType']) Performance.prototype[name] = () => []
+Object.defineProperty(globalThis, 'performance', { value: new Performance(), writable: true, configurable: true })
+
 globalThis.__env__ = { NODE_ENV: 'test', CI: 'true', TZ: 'UTC' }   // what unenv takes for the environment; without it, it takes all globals for one
 
 // Enough of a process for what loads before node.mjs puts unenv's in its place.
