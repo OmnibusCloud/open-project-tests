@@ -21,6 +21,7 @@ jobs:
           uv pip install -q --python /tmp/venv/bin/python pytest attrs PyYAML numpy markupsafe
           /tmp/venv/bin/python tests/check_python_probe.py
           /tmp/venv/bin/python tests/check_python_pack.py
+          /tmp/venv/bin/python tests/check_systems.py
 
   node:
     runs-on: ubuntu-latest

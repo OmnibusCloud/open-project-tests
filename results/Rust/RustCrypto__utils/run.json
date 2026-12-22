@@ -10,42 +10,42 @@
     {
      "step": "fetch",
      "exit": 0,
-     "seconds": 0.5
+     "seconds": 0.3
     },
     {
      "step": "rust",
      "exit": 0,
-     "seconds": 5.5
+     "seconds": 4.7
     },
     {
      "step": "outcomes: --workspace --all-features",
      "exit": 0,
-     "seconds": 63.7
+     "seconds": 82.1
     },
     {
      "step": "outcomes: --manifest-path digest-io/Cargo.toml --all-features",
      "exit": 0,
-     "seconds": 2.0
+     "seconds": 2.4
     },
     {
      "step": "outcomes: --manifest-path digest-io-async/Cargo.toml --all-features",
      "exit": 0,
-     "seconds": 5.0
+     "seconds": 5.9
     },
     {
      "step": "touch: --workspace --all-features",
      "exit": 0,
-     "seconds": 100.7
+     "seconds": 102.9
     },
     {
      "step": "touch: --manifest-path digest-io/Cargo.toml --all-features",
      "exit": 0,
-     "seconds": 1.7
+     "seconds": 2.4
     },
     {
      "step": "touch: --manifest-path digest-io-async/Cargo.toml --all-features",
      "exit": 0,
-     "seconds": 4.9
+     "seconds": 6.5
     },
     {
      "step": "build for wasm32-wasip1: --workspace --all-features",

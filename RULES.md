@@ -180,3 +180,11 @@ numbers were known when this was written.
 - **A test runs in the sandbox's own runtime on one system first.** Only what passes there goes on to Windows, Linux and macOS; what does not pass there does not fit.
 - **On that one system it finds what Verify's sandbox would give it:** the same runtime, fuel and memory, a clock that begins at nought and moves only when the program waits, and
   no list of a folder's files. Python's thirty and the Rust modules had been run before with a real clock; the Rust modules are run again with this one, and Python's meet it in Verify itself.
+
+**2026-12-22, before any test was given to Verify itself.** How the three systems are covered (section 4, point 4), which was left open:
+
+- **Verify chooses the machine, not the one who asks.** With integrity sampling of 100% it runs every task on two machines, compares what they say, and names the system of each run and the fuel it took.
+  A test that has not been on all three systems after a run goes into the next one, until it has (`tools/systems.py`).
+- **A test fits** when it passes on all three. One failure is enough for it not to fit. A machine that could not run a task says nothing of the test.
+- **Noted apart, outside the result:** whether the fuel is the same on every system. It should be, to the unit.
+- What passed is taken as it was packed for the trial: the same program text or module, the same arguments, the same expected output.
