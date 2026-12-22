@@ -46,6 +46,12 @@ done = json.load(open(os.path.join(out, "run.json"), encoding="utf-8"))
 if done["doctests"] != 1:
     wrong += 1
     print("WRONG number of tests in the documentation:", done["doctests"])
+with open(os.path.join(out, "tasks.jsonl"), encoding="utf-8") as f:
+    tasks = {t["args"][1]: t for t in map(json.loads, f)}
+there = {c for c, (touch, _, passes) in CASES.items() if passes and "looks" not in touch}
+if set(tasks) != there or any(t["runtime"] != "wasi" or not t["suite"][0]["expected_stdout"].endswith("finished in 0.00s\n\n") or "id" in t for t in tasks.values()):
+    wrong += 1
+    print("WRONG tasks:", sorted(tasks), [dict(t, sources=0) for t in tasks.values()][:1])
 if wrong:
     print(json.dumps(done, indent=1), open(os.path.join(out, "log.txt"), encoding="utf-8", errors="replace").read()[-4000:])
 print("all as expected" if not wrong else f"{wrong} WRONG")

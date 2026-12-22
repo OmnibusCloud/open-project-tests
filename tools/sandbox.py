@@ -1,8 +1,39 @@
 """The sandbox outside Verify: a module under wasmtime with Verify's arguments, fuel and memory, given nothing else but what is named."""
-import json, os, shutil, tempfile, threading, time
+import os, shutil, struct, tempfile, threading, time
 from concurrent.futures import ThreadPoolExecutor
 FUEL, MEMORY, OF_A_TASK = 240_000_000_000, 2 << 30, 8_000_000   # a task's units of fuel, its memory and the characters of its text
-LONGEST_S = int(os.environ.get("LONGEST_S", 600))   # of real time, for a program that only waits burns no fuel
+LONGEST_S = int(os.environ.get("LONGEST_S", 600))   # of real time, should fuel not end a program
+
+
+def own_time(w, linker):
+    """A run's own time, by the rules of Verify's sandbox (Shared/Wasm/WasmHostLinker.cs of OmnibusCloud/Controllers): the clock begins at nought and moves only when the
+    program waits, a wait takes no real time, and a folder is not listed."""
+    i32, i64, end, now = w.ValType.i32(), w.ValType.i64(), 2 ** 63 - 1, [0]
+    linker.allow_shadowing = True
+
+    def clock(caller, which, precision, to):
+        caller["memory"].write(caller, struct.pack("<q", now[0]), to & 0xFFFFFFFF)
+        return 0
+
+    def poll(caller, asked, told, count, stored):
+        memory, asked, told, stored = caller["memory"], asked & 0xFFFFFFFF, told & 0xFFFFFFFF, stored & 0xFFFFFFFF
+        if not 0 < count <= 4096:
+            return 28
+        waits = []
+        for i in range(count):
+            record = bytes(memory.read(caller, asked + 48 * i, asked + 48 * (i + 1)))
+            timeout, absolute = struct.unpack_from("<Q", record, 24)[0], struct.unpack_from("<H", record, 40)[0] & 1
+            waits.append((record[:8], record[8], min(end, timeout if absolute else now[0] + timeout)))
+        ready = [(u, kind) for u, kind, _ in waits if kind]   # a descriptor is always ready
+        if not ready:
+            now[0] = min(end, max(now[0] + 1, min(due for *_, due in waits)))
+            ready = [(u, kind) for u, kind, due in waits if due <= now[0]]
+        memory.write(caller, b"".join(u + struct.pack("<HB21x", 0, kind) for u, kind in ready), told)
+        memory.write(caller, struct.pack("<i", len(ready)), stored)
+        return 0
+
+    for name, takes, call in (("clock_time_get", [i32, i64, i32], clock), ("poll_oneoff", [i32] * 4, poll), ("fd_readdir", [i32, i32, i32, i64, i32], lambda caller, *_: 2)):
+        linker.define_func("wasi_snapshot_preview1", name, w.FuncType(takes, [i32]), call, access_caller=True)
 
 
 class Sandbox:
@@ -37,6 +68,7 @@ class Sandbox:
         store.set_epoch_deadline(LONGEST_S)
         linker = w.Linker(self.engine)
         linker.define_wasi()
+        own_time(w, linker)
         begun, trap = time.time(), None
         try:
             linker.instantiate(store, self.module).exports(store)["_start"](store)
@@ -70,6 +102,6 @@ def quickjs(runtime):
     return lambda text, args: box.run(["qjs", "-e", text, "--", *args])
 
 
-def task(index, runtime, entry, text, *asked):
-    """A task of Verify, one line of a taskset."""
-    return {"index": index, "runtime": runtime, "entry": entry, "sources": {entry: text}, "args": list(asked), "suite": [{"expected_stdout": "passed\n"}], "limits": {"fuel": FUEL, "memory": MEMORY}}
+def task(index, runtime, entry, text, *asked, says="passed\n"):
+    """A task of Verify, one line of a taskset: it passes when the program says this and nothing else."""
+    return {"index": index, "runtime": runtime, "entry": entry, "sources": {entry: text}, "args": list(asked), "suite": [{"expected_stdout": says}], "limits": {"fuel": FUEL, "memory": MEMORY}}

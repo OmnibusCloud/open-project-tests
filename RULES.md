@@ -175,3 +175,5 @@ numbers were known when this was written.
 - **A project without tests, or that does not run,** stays in the count (section 2) and counts as none. One whose tests pass and enter no function with a branch has no share: the
   median is given without it, and with it counted as none.
 - **A test runs in the sandbox's own runtime on one system first.** Only what passes there goes on to Windows, Linux and macOS; what does not pass there does not fit.
+- **On that one system it finds what Verify's sandbox would give it:** the same runtime, fuel and memory, a clock that begins at nought and moves only when the program waits, and
+  no list of a folder's files. Python's thirty and the Rust modules had been run before with a real clock; the Rust modules are run again with this one, and Python's meet it in Verify itself.

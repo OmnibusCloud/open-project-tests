@@ -10,22 +10,22 @@
     {
      "step": "fetch",
      "exit": 0,
-     "seconds": 0.9
+     "seconds": 0.5
     },
     {
      "step": "rust",
      "exit": 0,
-     "seconds": 17.9
+     "seconds": 17.4
     },
     {
      "step": "outcomes: --all-features --release --tests",
      "exit": 0,
-     "seconds": 118.6
+     "seconds": 127.6
     },
     {
      "step": "touch: --all-features --release --tests",
      "exit": 0,
-     "seconds": 389.3
+     "seconds": 801.2
     },
     {
      "step": "build for wasm32-wasip1: --all-features --release --tests",
@@ -35,5 +35,9 @@
   }
  ],
  "doctests": 0,
+ "does not compile for the sandbox": [
+  "aws-lc-sys",
+  "tokio"
+ ],
  "modules": []
 }

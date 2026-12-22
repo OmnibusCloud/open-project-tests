@@ -3,11 +3,13 @@ touch nothing are tried. For GitHub's runners only: it builds and runs a strange
 
     python tools/rust_run.py <owner/name> <folder for the results>
 
-Leaves tests.outcomes.jsonl.gz, tests.touch.jsonl.gz, log.txt and run.json, in the form tools/python_run.py leaves them in."""
-import glob, gzip, json, os, re, shutil, subprocess, sys, tempfile
-import rust_functions
+Leaves tests.outcomes.jsonl.gz, tests.touch.jsonl.gz, log.txt and run.json, in the form tools/python_run.py leaves them in, and tasks.jsonl, a taskset of Verify
+with those of thirty drawn tests that pass."""
+import base64, glob, gzip, json, os, random, re, shutil, subprocess, sys, tempfile
+import rust_functions, sandbox
+from look import why_not
 from python_run import HERE, INSTALL_S, RUN_S, TOUCH_S, WORK, step
-WASM, MOST = "wasm32-wasip1", 8 << 20
+WASM, MOST, SEED, DRAWN = "wasm32-wasip1", 8 << 20, 20261218, 30
 SMALL = {f"CARGO_PROFILE_{p}_{k}": v for p in ("DEV", "TEST", "RELEASE") for k, v in (("DEBUG", "0"), ("STRIP", "symbols"), ("OPT_LEVEL", "s"))}
 
 
@@ -109,7 +111,7 @@ def run_project(repository, commit, source, project, out):
     for sheet in sheets(found, "outcomes"):
         for name, end in (sheet.get("ends") or {}).items():
             plain.append({"id": f"{sheet['package']}::{sheet['target']} {name}", "outcome": end})
-    trial = Trial(modules)
+    trial, stands = Trial(modules), {}
     for sheet in sheets(found, "touch"):
         places = {n: place(*p) for n, p in sheet["places"].items()}
         numbers = [places.get(n) for n in sheet["functions"]]
@@ -120,14 +122,36 @@ def run_project(repository, commit, source, project, out):
                    "functions": sorted({numbers[i] for i in t["functions"]} - {None}), "module": min((os.path.getsize(m) for m in ours), default=None)}
             if not set(t["touch"]) - {"chance", "looks", "clock"} and ours:
                 row["tried"] = trial.of(ours, t["name"])
+                stands[row["id"]] = (ours, t["name"])
             elif not set(t["touch"]) - {"chance", "looks", "clock"} and others:
                 row["apart"] = {"without": sorted(without), "module": min(os.path.getsize(m) for m in others), "tried": trial.of(others, t["name"])}
             rows.append(row)
     unique = lambda rows: list({r["id"]: r for r in rows}.values())   # the same tests under other features: the last ones, which are the fullest
+    drawn(unique(rows), stands, trial, os.path.join(out, "tasks.jsonl"))
     write(os.path.join(out, "tests.outcomes.jsonl.gz"), {"mode": "outcomes", "rust": toolchain}, unique(plain))
     write(os.path.join(out, "tests.touch.jsonl.gz"), {"mode": "touch", "rust": toolchain, "functions": [[f, first, name, True] for f, first, _, name in table], "packages": {}}, unique(rows))
     leave()
     print(f"{len(unique(plain))} tests, {len(unique(rows))} watched, {sum(1 for r in unique(rows) if r['module'])} of them build for the sandbox, {sum(1 for r in unique(rows) if r.get('tried', {}).get('passed'))} pass there, {sum(1 for r in unique(rows) if r.get('apart', {}).get('tried', {}).get('passed'))} more without {', '.join(sorted(without)) or 'nothing'}; {len(table)} functions with a branch", flush=True)
+
+
+def drawn(rows, stands, trial, path):
+    """The taskset of the drawn tests that pass, and beside it which tests were drawn, by their index. The sandbox's clock moves only when a program sleeps, so the time
+    Rust's harness names is always none."""
+    fit, told = {r["id"]: r for r in rows if r["outcome"] == "passed" and not why_not(r)}, []
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        for i, id_ in enumerate(sorted(random.Random(SEED).sample(sorted(fit), min(DRAWN, len(fit))))):
+            files, name = stands.get(id_, ((), ""))
+            told.append({"id": id_, "passed": False})
+            for file in files:
+                end = trial.run(file, name, True)
+                if end["passed"]:
+                    told[-1]["passed"] = True
+                    with open(file, "rb") as m:
+                        text = base64.b64encode(m.read()).decode()
+                    f.write(json.dumps(sandbox.task(i, "wasi", "test.wasm", text, *Trial.asked(name), says=re.sub(r"finished in [\d.]+s", "finished in 0.00s", end["said"]))) + "\n")
+                    break
+    with open(os.path.join(os.path.dirname(path), "tried.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(told, f, indent=1)
 
 
 def for_tests_only(crates, root, env, manifest):
@@ -160,7 +184,7 @@ class Trial:
         import wasmtime
         self.w, config = wasmtime, wasmtime.Config()
         config.consume_fuel = True
-        self.engine, self.ready = wasmtime.Engine(config), {}
+        self.engine, self.ready = wasmtime.Engine(config), {}   # no wait takes real time, and what works burns fuel: nothing runs for ever
 
     def of(self, files, name):
         result = {}
@@ -170,7 +194,11 @@ class Trial:
                 break
         return result
 
-    def run(self, file, name):
+    @staticmethod
+    def asked(name):
+        return ["--exact", name, "--test-threads=1"]
+
+    def run(self, file, name, whole=False):
         w, folder = self.w, tempfile.mkdtemp()
         if file not in self.ready:
             try:
@@ -180,7 +208,7 @@ class Trial:
         if isinstance(self.ready[file], str):
             return {"passed": False, "trap": self.ready[file]}
         wasi = w.WasiConfig()
-        wasi.argv = ["test.wasm", "--exact", name, "--test-threads=1"]
+        wasi.argv = ["test.wasm", *self.asked(name)]
         wasi.stdout_file, wasi.stderr_file = os.path.join(folder, "out"), os.path.join(folder, "err")
         store = w.Store(self.engine)
         store.set_limits(memory_size=2 << 30)
@@ -188,6 +216,7 @@ class Trial:
         store.set_fuel(240_000_000_000)
         linker, trap = w.Linker(self.engine), None
         linker.define_wasi()
+        sandbox.own_time(w, linker)
         try:
             linker.instantiate(store, self.ready[file]).exports(store)["_start"](store)
         except w.ExitTrap as e:
@@ -198,7 +227,7 @@ class Trial:
         why = open(os.path.join(folder, "err"), "rb").read().decode("utf-8", "replace")
         shutil.rmtree(folder, ignore_errors=True)
         passed = trap is None and "1 passed" in said
-        return {"passed": passed, "fuel": 240_000_000_000 - store.get_fuel(), **({} if passed else {"trap": trap, "said": said[-300:], "err": why[-500:]})}
+        return {"passed": passed, "fuel": 240_000_000_000 - store.get_fuel(), **({"said": said} if whole else {} if passed else {"trap": trap, "said": said[-300:], "err": why[-500:]})}
 
 
 if __name__ == "__main__":
