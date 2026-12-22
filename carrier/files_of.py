@@ -28,6 +28,15 @@ finally:
         name = getattr(module, "__file__", None)
         if isinstance(name, str) and name.endswith((".so", ".pyd")):
             opened[os.path.abspath(name)] = 1
+    homes = {}   # a package installed in place is found by a hook and not by the path: its folder is named here
+    for name, module in list(sys.modules.items()):
+        file = getattr(module, "__file__", None)
+        if "." not in name and isinstance(file, str):
+            home, last = os.path.split(os.path.abspath(file))
+            if last == "__init__.py" and os.path.basename(home) == name:
+                homes[os.path.dirname(home)] = 1
+            elif last == name + ".py":
+                homes[home] = 1
     with open(out, "w", encoding="utf-8") as f:
         for name in opened:
             if os.path.isfile(name):
@@ -35,7 +44,7 @@ finally:
         for name in listed:
             if os.path.isdir(name):
                 print("folder\t" + name, file=f)
-        for name in sys.path:
+        for name in dict.fromkeys([*sys.path, *homes]):
             if os.path.isdir(name):
                 print("path\t" + os.path.abspath(name), file=f)
 sys.exit(code)

@@ -279,7 +279,12 @@ def put_in():
 
 
 class Empty(types.ModuleType):
-    """Importing it succeeds, asking it for anything fails as the import would have: code that expects a missing module goes its own other way."""
+    """Importing it succeeds, asking it for anything fails as the import would have: code that expects a missing module goes its own other way.
+    It has the one thing that code names while it is only being loaded: the class of its errors."""
+
+    def __init__(self, name):
+        super().__init__(name)
+        self.error = type("error", (Exception,), {"__module__": name})
 
     def __getattr__(self, name):
         if name.startswith("__"):
