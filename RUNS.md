@@ -13,5 +13,5 @@
 | 2026-12-22 06:49 | hashbrown, getrandom, bitflags and rust-base64, run 50994042009 | **No.** Run again with the others |
 | 2026-12-22 06:54 | the twelve Rust projects, run 50994755466 | getrandom, bitflags, thiserror, rust-base64 and tauri yes: `results/Rust`. **The others no:** programs without a library showed no tests (clash-verge-rev, vaultwarden), packages left out for one try stayed left out in the next, and the build for rand and RustCrypto/utils did not end as it should |
 | 2026-12-22 07:05 | rand, vaultwarden, RustCrypto/utils and hashbrown, run 50996507797 | rand and vaultwarden yes. **The other two no:** what cargo builds for the machine itself was taken for a module |
-| 2026-12-22 07:09 | syn, ripgrep, clash-verge-rev, RustCrypto/utils and hashbrown, run 50997295008 | yes; syn and clash-verge-rev still run |
+| 2026-12-22 07:09 | syn, ripgrep, clash-verge-rev, RustCrypto/utils and hashbrown, run 50997295008 | yes; syn still runs. **clash-verge-rev no:** it was not built as its workflow builds it, the app with all its features and every other crate by itself |
 | 2026-12-22 07:09 to 07:18 | four tests of each TypeScript project in the sandbox's QuickJS, runs 50997207815, 50997604417, 50997918295, 50998295754, 50998398926 and 50998663868 | **No.** Trials while the packing was made; RULES.md, section 7, says what was seen |
