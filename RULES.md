@@ -140,3 +140,7 @@ no code and no test. Section 4 leaves these open:
 - **The module** is what cargo builds for `wasm32-wasip1` from the same features, small (`opt-level = "s"`, no debug information, no symbols). A test may fit when it touches
   nothing and stands in a module of 8 MiB at most. A project whose tests do not build for that target has none that may fit, and is counted so.
 - **It fits** when it passes alone in the sandbox. A test that must panic does not, for a panic ends the program there.
+
+**2026-12-22, after four Rust projects were tried and before the other eight.** Seen before this note: getrandom and bitflags build for the sandbox and all but one test
+of each may fit; hashbrown does not build, for its `criterion`, a tool for benchmarks no test needs, refuses the target. By the note above it has none that may fit, and that
+stands. **Noted apart, outside the result:** whether the tests build and pass there without the packages for tests alone that do not compile for the target.

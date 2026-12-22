@@ -68,15 +68,16 @@ def run_project(repository, commit, source, project, out):
         leave()
     shutil.rmtree(os.path.join(WORK, "watched"), ignore_errors=True)
 
-    modules = {}   # (package, target) -> the module for the sandbox
-    for args in project["tests"]:
+    def built(args, folder, modules):
+        """Builds the tests for the sandbox, adds them to the modules by package and target; the crates that would not compile."""
         kinds = args if re.search(r"--(lib|tests|bins?|examples|test)\b", args) else args + " --tests"
-        command = ["cargo", "build", "--keep-going", "--message-format=json", "--target", WASM, *re.sub(r"--profile \S+", "", project.get("wasm", {}).get(args, kinds)).split()]
+        command = ["cargo", "build", "--keep-going", "--message-format=json", "--target", WASM, *re.sub(r"--profile \S+", "", kinds).split()]
         with open(log, "ab") as f:
             f.write(("\n$ " + " ".join(command) + "\n").encode())
             f.flush()
-            said = subprocess.run(command, cwd=root, env=dict(clean, **SMALL, CARGO_TARGET_DIR=os.path.join(WORK, "wasm")), stdout=subprocess.PIPE, stderr=f, text=True, errors="replace")
-        steps.append({"step": f"build for {WASM}: {args}", "exit": said.returncode})
+            begin = f.tell()
+            said = subprocess.run(command, cwd=root, env=dict(clean, **SMALL, CARGO_TARGET_DIR=os.path.join(WORK, folder)), stdout=subprocess.PIPE, stderr=f, text=True, errors="replace")
+        steps.append({"step": f"build for {folder}: {args}", "exit": said.returncode})
         for line in said.stdout.splitlines():
             row = json.loads(line) if line.startswith("{") else {}
             if row.get("reason") == "compiler-artifact" and row.get("executable") and row["profile"]["test"]:
@@ -84,6 +85,19 @@ def run_project(repository, commit, source, project, out):
                 name = package[1] if len(package) > 2 else re.split(r"[#@ ]", row["package_id"].rpartition("/")[2])[0]
                 modules.setdefault((name, row["target"]["name"].replace("-", "_")), []).append(row["executable"])
         leave()
+        with open(log, "rb") as f:
+            f.seek(begin)
+            return sorted(set(re.findall(r"could not compile `([^`]+)`", f.read().decode("utf-8", "replace"))))
+
+    modules, apart, without = {}, {}, set()
+    for args in project["tests"]:
+        lost = built(args, WASM, modules)
+        # Noted apart: whether they build without the packages for tests alone that do not (a tool for benchmarks, mostly).
+        manifest = re.search(r"--manifest-path (\S+)", args)
+        of_tests = [x for x in lost if subprocess.run(["cargo", "remove", "--dev", x, *(["--manifest-path", manifest[1]] if manifest else [])], cwd=root, env=clean, capture_output=True).returncode == 0]
+        if of_tests:
+            without.update(of_tests)
+            built(args, WASM + " without " + " ".join(of_tests), apart)
     done["modules"] = [{"package": p, "target": t, "bytes": [os.path.getsize(m) for m in ms]} for (p, t), ms in sorted(modules.items())]
 
     table = rust_functions.functions(root)
@@ -96,17 +110,20 @@ def run_project(repository, commit, source, project, out):
         places = {n: place(*p) for n, p in sheet["places"].items()}
         numbers = [places.get(n) for n in sheet["functions"]]
         ours = modules.get((sheet["package"], sheet["target"].replace("-", "_")), [])
+        others = [] if ours else apart.get((sheet["package"], sheet["target"].replace("-", "_")), [])
         for t in sheet["tests"]:
             row = {"id": f"{sheet['package']}::{sheet['target']} {t['name']}", "outcome": t["outcome"], "seconds": t["seconds"], "touch": t["touch"], "entered": [], "needs": [], "may need": [], "needs compiled": [], "may need compiled": [],
                    "functions": sorted({numbers[i] for i in t["functions"]} - {None}), "module": min((os.path.getsize(m) for m in ours), default=None)}
             if not set(t["touch"]) - {"chance", "looks", "clock"} and ours:
                 row["tried"] = trial.of(ours, t["name"])
+            elif not set(t["touch"]) - {"chance", "looks", "clock"} and others:
+                row["apart"] = {"without": sorted(without), "module": min(os.path.getsize(m) for m in others), "tried": trial.of(others, t["name"])}
             rows.append(row)
     unique = lambda rows: list({r["id"]: r for r in rows}.values())   # the same tests under other features: the last ones, which are the fullest
     write(os.path.join(out, "tests.outcomes.jsonl.gz"), {"mode": "outcomes", "rust": toolchain}, unique(plain))
     write(os.path.join(out, "tests.touch.jsonl.gz"), {"mode": "touch", "rust": toolchain, "functions": [[f, first, name, True] for f, first, _, name in table], "packages": {}}, unique(rows))
     leave()
-    print(f"{len(unique(plain))} tests, {len(unique(rows))} watched, {sum(1 for r in unique(rows) if r['module'])} of them build for the sandbox, {sum(1 for r in unique(rows) if r.get('tried', {}).get('passed'))} pass there; {len(table)} functions with a branch", flush=True)
+    print(f"{len(unique(plain))} tests, {len(unique(rows))} watched, {sum(1 for r in unique(rows) if r['module'])} of them build for the sandbox, {sum(1 for r in unique(rows) if r.get('tried', {}).get('passed'))} pass there, {sum(1 for r in unique(rows) if r.get('apart', {}).get('tried', {}).get('passed'))} more without {', '.join(sorted(without)) or 'nothing'}; {len(table)} functions with a branch", flush=True)
 
 
 class Trial:
