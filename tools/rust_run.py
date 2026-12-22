@@ -55,7 +55,7 @@ def run_project(repository, commit, source, project, out):
     found = os.path.join(WORK, "found")
     os.makedirs(found)
     each = dict(clean, **{f"CARGO_TARGET_{host.upper().replace('-', '_')}_RUNNER": f"{sys.executable} {os.path.join(HERE, 'tools', 'rust_each.py')}"}, RUST_EACH_OUT=found, RUST_EACH_ROOT=root, RUST_EACH_LLVM=llvm)
-    whole = lambda args: "" if re.search(r"--(lib|tests|bins?|examples|test)\b", args) else " --lib --bins --tests"
+    whole = lambda args: "" if re.search(r"--(lib|tests|bins?|examples|test)\b", args) else " --tests"   # of the library, the programs and the test folders
     for args in project["tests"]:
         step(steps, f"outcomes: {args}", f"cargo test {args}{whole(args)} --no-fail-fast", RUN_S * 2, log, cwd=root, env=dict(each, RUST_EACH_MODE="outcomes", CARGO_TARGET_DIR=os.path.join(WORK, "plain")))
         said = subprocess.run(f"cargo test {args} --doc -- --list --format terse", shell=True, cwd=root, env=dict(clean, CARGO_TARGET_DIR=os.path.join(WORK, "plain")), capture_output=True, text=True, errors="replace").stdout if whole(args) else ""
@@ -146,7 +146,12 @@ class Trial:
     def run(self, file, name):
         w, folder = self.w, tempfile.mkdtemp()
         if file not in self.ready:
-            self.ready[file] = w.Module.from_file(self.engine, file)
+            try:
+                self.ready[file] = w.Module.from_file(self.engine, file)
+            except w.WasmtimeError as e:
+                self.ready[file] = "cannot be loaded: " + str(e)[:300]
+        if isinstance(self.ready[file], str):
+            return {"passed": False, "trap": self.ready[file]}
         wasi = w.WasiConfig()
         wasi.argv = ["test.wasm", "--exact", name, "--test-threads=1"]
         wasi.stdout_file, wasi.stderr_file = os.path.join(folder, "out"), os.path.join(folder, "err")
