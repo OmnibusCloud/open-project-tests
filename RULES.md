@@ -165,6 +165,9 @@ such a package in their turn.
 - *Seen before this note:* four tests of each project, by the same draw, several times over while the packing was made. At the last look before it all four passed for zod,
   entities, js-yaml, iptv and iconv-lite, three for postcss (the fourth's file reads a folder while it is loaded), two for tech-interview-handbook (`vi.resetModules`); ajv,
   minimatch, lru-cache and freeCodeCamp had not got through yet. TradingAgents has no tests.
+- *Added the same day at 07:50 UTC, still before the thirty were drawn:* **what ubq keeps in files is not carried.** ubq in a place without files has no `assert.snapshot` and no
+  `mockImport`; a test with either does not fit, though a sandbox could run it with more work on the runner. vitest's snapshots are carried. Three of the four tests passed for minimatch
+  and three for lru-cache by then, one for ajv (two ask Node's `module` to make a module at run time, one overflows QuickJS's stack).
 
 **2026-12-22, before the thirty tests of each TypeScript project were tried.** How the share that fits is applied to the functions (section 4, points 4 and 5), which was left open. Python's
 numbers were known when this was written.
