@@ -1,8 +1,9 @@
 """What fits the sandbox, by project and by language: the measure of the check (RULES.md, sections 4 and 7).
 
-    python tools/fits.py <language> [--json <file>]
+    python tools/fits.py <language> [--stand-ins] [--json <file>]
 
-Reads results/<language> and, for Python and TypeScript, the drawn tests in results/<language>-sandbox; of a Rust project every test that may fit was run."""
+Reads results/<language> and, for Python and TypeScript, the drawn tests in results/<language>-sandbox; of a Rust project every test that may fit was run.
+--stand-ins reads results/<language>-stand-ins and counts a test that passes with them as well: noted apart from the result."""
 import glob, json, math, os, statistics, sys
 from look import read, why_not
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -17,12 +18,12 @@ def interval(good, of, z=1.96):
     return max(0.0, middle - half), min(1.0, middle + half)
 
 
-def project(folder, drawn):
+def project(folder, drawn, with_stand_ins=False):
     """The project's functions with a branch, those of the tests that may fit, and what is left of them by the tests that do."""
     run = json.load(open(os.path.join(folder, "run.json"), encoding="utf-8"))
     counted, may, reached, fitting, sure = 0, 0, set(), set(), set()
     tried = json.load(open(drawn, encoding="utf-8"))["tried"] if os.path.exists(drawn) else None
-    ends_there = {(t.get("suite", "tests"), t["id"]): bool(t.get("passed")) for t in tried or ()}
+    ends_there = {(t.get("suite", "tests"), t["id"]): bool(t.get("passed") or with_stand_ins and t.get("with stand-ins", {}).get("passed")) for t in tried or ()}
     for suite in run["suites"]:
         ends = {t["id"]: t["outcome"] for t in read(os.path.join(folder, suite["name"] + ".outcomes.jsonl.gz"))[1]}
         head, watched = read(os.path.join(folder, suite["name"] + ".touch.jsonl.gz"))
@@ -54,10 +55,11 @@ def project(folder, drawn):
 
 def main(language, *options):
     taken = [p["repository"] for p in json.load(open(os.path.join(HERE, "picks", language + ".json"), encoding="utf-8"))["taken"]]
-    rows = {}
+    rows, apart = {}, "--stand-ins" in options
+    options = [x for x in options if x != "--stand-ins"]
     for path in glob.glob(os.path.join(HERE, "results", language, "*", "run.json")):
         folder = os.path.dirname(path)
-        row = project(folder, os.path.join(HERE, "results", language + "-sandbox", os.path.basename(folder) + ".fits.json"))
+        row = project(folder, os.path.join(HERE, "results", language + ("-stand-ins" if apart else "-sandbox"), os.path.basename(folder) + ".fits.json"), apart)
         rows[row["repository"]] = row
     percent = lambda x: "-" if x is None else f"{x:.0%}"
     for name in taken:
@@ -69,7 +71,7 @@ def main(language, *options):
         some, every = middle(names, None), middle(names, 0.0)
         if some:
             print(f"{what}: median {statistics.median(some):.0%} of {len(some)} projects with a share, {statistics.median(every):.0%} when the {len(every) - len(some)} without one count as none")
-    if options[:1] == ("--json",):
+    if options[:1] == ["--json"]:
         with open(options[1], "w", encoding="utf-8", newline="\n") as f:
             json.dump([rows[n] for n in taken if n in rows], f, indent=1)
             f.write("\n")

@@ -196,3 +196,16 @@ changed for what it showed, so it counts with the runs that follow.
 - The thirteenth, rand's, was refused: Verify takes no module with a function larger than 128 KiB, and the largest of rand's test program has 218 KB. The trial outside Verify knows
   no such bound, and it is not taught it: this is what the step is for. All 29 of rand's drawn tests stand in that one program. No other drawn Rust program passes a bound of Verify's on
   the size of its functions or on how many functions, types, imports and exports it has.
+
+**2026-12-22, 08:16 UTC, after Python's result was known and before what follows was run.** A second number for Python, noted apart. The result stays the one that was measured by the rules
+signed before it: 25%.
+
+- **Why.** The tests that touch nothing the sandbox lacks reach a median of 70% of Python's functions, and the result is 25%, because requests, urllib3 and boto3 do not load at all: the sandbox's
+  Python has no `zlib` and no `_ssl`, and its sockets lack names. An empty module in their place did not help, for urllib3 asks `ssl` its version while it is being loaded. TypeScript's programs
+  carry stand-ins for Node's modules from the first note on, Python's carry none, so the two results are not measured alike.
+- **The stand-ins** (`carrier/python`) travel in the test's own program, and nothing of the sandbox is changed: `zlib` in plain Python, which reads what the real one writes and writes what the real
+  one reads; `_ssl` with the numbers of the Python that packs the test and contexts that can be made, set and asked, but never connect; of `_socket` only the names that are missing, which know
+  addresses in numbers and no host by name. `tests/check_python_stand_ins.py` holds them against the real ones.
+- **What is run:** the same thirty tests of each project, by the same draw. A test that does not pass as before is tried once more with the stand-ins, and with an empty module in the place of any
+  other that is missing.
+- **What it says and does not say:** how far Python would come if a task brought these three with it. It takes no part in the medians of the result.

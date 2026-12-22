@@ -1,10 +1,10 @@
 """Draws tests of a Python project that may fit, writes each as one program for the sandbox, and tries it with the sandbox's own Python.
 For GitHub's runners only: it runs a stranger's code.
 
-    python tools/python_pack.py <owner/name> <results of the runs> <runtime folder> <folder for the programs> [--draw 30] [--of fits|files]
+    python tools/python_pack.py <owner/name> <results of the runs> <runtime folder> <folder for the programs> [--draw 30] [--of fits|files] [--stand-ins]
 
 --of fits draws among the tests that touch nothing the sandbox lacks; --of files among those whose only touch is files, read or written, which the
-program carries along. Needs the package wasmtime. Leaves tasks.jsonl (a taskset of Verify) and tried.json."""
+program carries along. --stand-ins tries what does not pass once more, with carrier/python in the place of what the sandbox's Python lacks; that is noted apart. Needs the package wasmtime. Leaves tasks.jsonl (a taskset of Verify) and tried.json."""
 import argparse, collections, glob, json, os, random, re, shutil, subprocess, sys, tempfile
 from look import read, why_not
 import sandbox
@@ -12,6 +12,12 @@ from python_run import HERE, INSTALL_S, WORK, step
 SEED, VERSION = 20261218, "3.14"
 BROUGHT = {"numpy": "python-3.14.6-numpy-2.5.4", "sympy": "python-3.14.6-sympy-1.14.0"}   # what a runtime of the sandbox has inside: a task takes one of them
 OPTIONS = ("-p", "no:cacheprovider", "-p", "no:faulthandler", "--capture=sys", "--assert=plain")
+STAND_INS = ("zlib", "_ssl", "_socket")
+NUMBERS = """import _socket, _ssl, json
+plain = lambda module: {k: v for k, v in vars(module).items() if isinstance(v, (int, str, tuple)) and not k.startswith("__")}
+made = _ssl._SSLContext(_ssl.PROTOCOL_TLS_CLIENT)
+names = "options verify_flags minimum_version maximum_version post_handshake_auth num_tickets keylog_filename sni_callback _host_flags _msg_callback security_level".split()
+print(json.dumps({"zlib": {}, "_ssl": {"NUMBERS": plain(_ssl), "DEFAULTS": {n: getattr(made, n, None) for n in names}}, "_socket": {"NUMBERS": plain(_socket)}}))"""
 PLUGINS = "import importlib.metadata as m; print(*(e.name + '\\t' + e.module.split('.')[0] for e in m.entry_points(group='pytest11')), sep='\\n')"
 
 
@@ -55,6 +61,12 @@ def files_of(asked, options, env, python, cwd, args, log):
     return names if step([], "files of", [python, os.path.join(HERE, "carrier", "files_of.py"), *options, *args, asked], 600, log, cwd=cwd, env=env) else None
 
 
+def stand_ins(python):
+    """name -> (the module that answers in its place, what is put into it first): the numbers are those of the Python the test was tried with."""
+    given = json.loads(subprocess.run([python, "-c", NUMBERS], capture_output=True, text=True, check=True).stdout)
+    return {name: (open(os.path.join(HERE, "carrier", "python", name + ".py"), encoding="utf-8").read(), given[name]) for name in STAND_INS}
+
+
 def unneeded(asked, env, python, cwd, args, log):
     """The plugins from outside that pytest loads by itself and that this suite runs without: (name, package) each."""
     said = subprocess.run([python, "-c", PLUGINS], env=env, cwd=cwd, capture_output=True, text=True).stdout
@@ -66,7 +78,7 @@ def unneeded(asked, env, python, cwd, args, log):
 
 
 def program(asked, needs, plugins, env, python, cwd, root, args, log):
-    """(what makes the program for a list of modules to leave empty, why there is none)"""
+    """(what makes the program for a list of modules to leave empty and for the stand-ins, why there is none)"""
     without = [x for name, package in plugins if package not in needs for x in ("-p", "no:" + name)]
     options = [*OPTIONS, *without]
     names = files_of(asked, options, env, python, cwd, args, log)
@@ -98,8 +110,8 @@ def program(asked, needs, plugins, env, python, cwd, root, args, log):
     guest = open(os.path.join(HERE, "carrier", "guest.py"), encoding="utf-8").read()
     words, data = map(literal, shorter(bytes(blob)))
 
-    def with_empty(names):
-        return guest.replace('"@PLAN@"', literal(json.dumps(dict(plan, empty=names)))).replace('"@WORDS@"', words).replace('"@DATA@"', data)
+    def with_empty(names, answering=None):
+        return guest.replace('"@PLAN@"', literal(json.dumps(dict(plan, empty=names, **{"stand-ins": answering or {}})))).replace('"@WORDS@"', words).replace('"@DATA@"', data)
     size = len(with_empty([]))
     return ((with_empty, runtime), None) if size <= sandbox.OF_A_TASK else (None, f"larger than a task may be: {size:,} characters")
 
@@ -118,6 +130,7 @@ def main():
         parser.add_argument(name)
     parser.add_argument("--draw", type=int, default=30)
     parser.add_argument("--of", choices=("fits", "files"), default="fits")
+    parser.add_argument("--stand-ins", action="store_true")
     o = parser.parse_args()
     out = os.path.abspath(o.out)
     os.makedirs(out, exist_ok=True)
@@ -143,7 +156,7 @@ def main():
             good = good and step(steps, "python", f"uv venv -q --python {VERSION} {venv}", 600, log, cwd=root, env=env)
             for command in suite["install"]:
                 good = good and step(steps, "install", command, INSTALL_S, log, cwd=os.path.join(root, suite.get("install in", ".")), env=env)
-            plugins = None
+            plugins = answering = None
             for asked, needs in [x[1:] for x in drawn if x[0] == name]:
                 row = {"suite": name, "id": asked}
                 tried.append(row)
@@ -174,7 +187,20 @@ def main():
                     result = python_of_the_sandbox(text(empty), [asked])
                 if empty:
                     row["with empty modules"] = {"modules": empty, **result}
-                tasks.write(json.dumps(sandbox.task(len(tried) - 1, runtime, "test.py", text(empty), asked)) + "\n")
+                last = text(empty)
+                if o.stand_ins and not row["passed"]:
+                    answering, empty_too = answering or stand_ins(python), []
+                    last = text(empty_too, answering)
+                    other = python_of_the_sandbox(last, [asked])
+                    while not other["passed"] and len(empty_too) < 8 and lacking(other) not in (None, "zlib", "ssl", *empty_too):
+                        empty_too.append(lacking(other))
+                        last = text(empty_too, answering)
+                        other = python_of_the_sandbox(last, [asked])
+                    if len(last) > sandbox.OF_A_TASK:
+                        other = dict(other, passed=False, said=f"larger than a task may be: {len(last):,} characters")
+                    row["with stand-ins"] = {"empty": empty_too, "characters": len(last), **other}
+                    print(f"  {asked}: {'passed' if other['passed'] else 'NOT, ' + (other['said'] + other['err'])[-700:]} with stand-ins", flush=True)
+                tasks.write(json.dumps(sandbox.task(len(tried) - 1, runtime, "test.py", last, asked)) + "\n")
                 ends = "passed" if row["passed"] else f"NOT, and {'passed' if result['passed'] else 'NOT'} with empty {', '.join(empty)}" if empty else "NOT"
                 print(f"  {asked}: {ends} {row['characters']:,} characters {result['fuel'] / 1e9:.1f}e9 {result['seconds']} s {result['trap'] or ''} {'' if result['passed'] else result['said'][-300:] + result['err'][-700:]}", flush=True)
             shutil.rmtree(venv, ignore_errors=True)
@@ -182,6 +208,8 @@ def main():
         json.dump({"repository": o.repository, "commit": about["commit"], "of": o.of, "may fit": len(all_), "drawn": len(drawn), "steps": steps, "tried": tried}, f, indent=1)
     theirs = sum("runtime" in t for t in tried)
     strict = sum(bool(t.get("passed")) for t in tried)
+    if o.stand_ins:
+        print(f"{strict + sum(bool(t.get('with stand-ins', {}).get('passed')) for t in tried)} of {len(tried)} with stand-ins for {', '.join(STAND_INS)}")
     print(f"{strict} of {len(tried)} pass in the sandbox's Python, {strict + sum(bool(t.get('with empty modules', {}).get('passed')) for t in tried)} with empty modules in the place of those it lacks; {theirs} wait for a runtime of the sandbox's own")
 
 

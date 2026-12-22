@@ -2,6 +2,7 @@
 # Built by tools/python_pack.py, which fills in PLAN. The arguments are the test's id. It prints "passed" and nothing else when the test passes.
 import builtins
 import errno
+import importlib
 import importlib.machinery
 import io
 import json
@@ -11,7 +12,7 @@ import stat as modes
 import sys
 import types
 
-PLAN = "@PLAN@"  # asked (the test as pytest is given it), argv, cwd, path, environ, folders, size, empty, and files: name -> [offset, length]
+PLAN = "@PLAN@"  # asked (the test as pytest is given it), argv, cwd, path, environ, folders, size, empty, stand-ins, and files: name -> [offset, length]
 WORDS = "@WORDS@"  # frequent words, each of which is one character of DATA from FIRST on: the sandbox's Python has no zlib, and a task is counted in characters
 DATA = "@DATA@"  # all files one after another, a character a byte
 FIRST = 0x4E00
@@ -302,6 +303,13 @@ def put_in():
     io.open_code = lambda path: open_(path, "rb")
     sys.path[:] = [p for p in sys.path if p] + plan["path"]
     sys.meta_path.append(Finder)
+    for name, (text, given) in plan["stand-ins"].items():   # what answers in the place of a compiled module that the sandbox's Python lacks (carrier/python)
+        module = importlib.import_module(name) if name == "_socket" else types.ModuleType(name)
+        if name != "_socket":
+            module.__spec__ = importlib.machinery.ModuleSpec(name, None)
+            sys.modules[name] = module
+        module.__dict__.update(given)
+        exec(compile(text, name + ".py", "exec"), module.__dict__)
     for name in plan["empty"]:   # modules of Python's own library that the sandbox's Python lacks
         sys.modules[name] = Empty(name)
     os.environ.clear()

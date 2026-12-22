@@ -12,6 +12,9 @@ on:
       of:
         description: 'fits, or files'
         default: fits
+      stand_ins:
+        description: 'yes: what does not pass is tried once more with carrier/python in the place of what the sandbox lacks'
+        default: 'no'
 
 permissions: {}   # a stranger's code runs here
 
@@ -58,7 +61,8 @@ jobs:
           PROJECT: ${{ matrix.project.name }}
           DRAW: ${{ inputs.draw }}
           OF: ${{ inputs.of }}
-        run: /tmp/tools/bin/python tools/python_pack.py "$PROJECT" results/Python /tmp/runtime packed --draw "$DRAW" --of "$OF"
+          STAND_INS: ${{ inputs.stand_ins == 'yes' && '--stand-ins' || '' }}
+        run: /tmp/tools/bin/python tools/python_pack.py "$PROJECT" results/Python /tmp/runtime packed --draw "$DRAW" --of "$OF" $STAND_INS
       - if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
