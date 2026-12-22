@@ -206,9 +206,11 @@ def kind_of_call(what):
         return "processes", name
     if holder is random._inst:
         return "chance", f"random.{name}"
+    says_itself = module is not None
     if module is None and holder is not None and not isinstance(holder, types.ModuleType):
+        # The holder may be an object of a class written in Python, whose built-in methods are Python's own.
         module = (holder if isinstance(holder, type) else type(holder)).__dict__.get("__module__")
-    package = native_of(module, True)
+    package = native_of(module, says_itself)
     return package and ("native", package)
 
 
