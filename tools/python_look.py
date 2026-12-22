@@ -14,23 +14,20 @@ def read(path):
     return head, rows
 
 
-def why_not(test, packages):
-    """What the sandbox lacks for this test, all of it; empty when it may fit. Packages with compiled parts count as native."""
-    reasons = [k for k in KINDS if k in test["touch"]]
-    if "native" in reasons and all(x in SANDBOX_HAS for x in test["touch"]["native"]):
-        reasons.remove("native")
-    compiled = [p for p in set(test["needs"]) | set(test["entered"]) if packages.get(p, {}).get("compiled") and p not in SANDBOX_HAS]
-    # A package that is only partly compiled may still do without that part: it is kept out only when the test needs or enters the package and its
-    # compiled part was called, or the package cannot be loaded without it. What cannot be told here is settled by the run in the sandbox.
-    if compiled and "native" not in reasons:
-        reasons.append("needs a compiled package: " + ", ".join(sorted(compiled)[:3]))
-    return reasons
+def why_not(test):
+    """What the sandbox lacks for this test, all of it; empty when it may fit. Compiled code that the program can do without keeps no test out:
+    what cannot be told here is settled by the run in the sandbox."""
+    has = lambda module: module.split(".")[0] in SANDBOX_HAS
+    reasons = [k for k in KINDS if k in test["touch"] and k != "native"]
+    needed = [m for m in test["needs compiled"] if not has(m)]
+    called = [m for m in test["touch"].get("native", ()) if not has(m) and m not in test["may need compiled"] and m not in needed]
+    return reasons + (["compiled code to load it: " + ", ".join(sorted({m.split(".")[0] for m in needed})[:3])] if needed else []) + (["compiled code called: " + called[0]] if called else [])
 
 
 def project(folder):
     run = json.load(open(os.path.join(folder, "run.json"), encoding="utf-8"))
     total = collections.Counter()
-    first, every, outside = collections.Counter(), collections.Counter(), collections.Counter()
+    first, every, outside, compiled = (collections.Counter() for _ in range(4))
     reached, fitting, seconds = set(), set(), 0
     for suite in run["suites"]:
         _, plain = read(os.path.join(folder, suite["name"] + ".outcomes.jsonl.gz"))
@@ -46,16 +43,17 @@ def project(folder):
             seconds += t["seconds"]
             functions = {(suite["name"], *head["functions"][i][:3]) for i in t["functions"] if head["functions"][i][3]}
             reached |= functions
-            reasons = why_not(t, head["packages"])
+            reasons = why_not(t)
             if reasons:
-                first[reasons[0]] += 1
+                first[reasons[0].split(":")[0]] += 1
+                compiled.update(r for r in reasons if ":" in r)
                 every.update(r.split(":")[0] for r in reasons)
             else:
                 total["may fit"] += 1
                 fitting |= functions
                 outside.update(t["needs"])
     return {"repository": run["repository"], "commit": run["commit"], **total, "functions": len(reached), "functions of those that may fit": len(fitting), "seconds": round(seconds, 1),
-            "first reason": dict(first.most_common()), "every reason": dict(every.most_common()), "packages of those that may fit": dict(outside.most_common(12)),
+            "first reason": dict(first.most_common()), "every reason": dict(every.most_common()), "compiled": dict(compiled.most_common(6)), "packages of those that may fit": dict(outside.most_common(12)),
             "steps that failed": [f"{s['name']}: {x['step']} ended with {x['exit']}" for s in run["suites"] for x in s["steps"] if x["exit"] not in (0,)]}
 
 
@@ -65,7 +63,7 @@ def main(folder, *options):
         share = lambda a, b: f"{100 * r.get(a, 0) / r[b]:.0f}%" if r.get(b) else "-"
         print(f"{r['repository']}: {r.get('listed', 0)} listed, {r.get('passed', 0)} pass, {r.get('counted', 0)} counted; may fit {r.get('may fit', 0)} ({share('may fit', 'counted')}); "
               f"functions with a branch {r['functions']}, of those that may fit {r['functions of those that may fit']} ({share('functions of those that may fit', 'functions')})")
-        for k in ("first reason", "packages of those that may fit", "steps that failed"):
+        for k in ("first reason", "compiled", "packages of those that may fit", "steps that failed"):
             if r[k]:
                 print(f"    {k}: {r[k]}")
     if options[:1] == ("--json",):

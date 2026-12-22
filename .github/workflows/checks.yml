@@ -18,5 +18,5 @@ jobs:
       - run: |
           pipx install -q uv
           uv venv -q --python 3.14 /tmp/venv
-          uv pip install -q --python /tmp/venv/bin/python pytest attrs PyYAML numpy
+          uv pip install -q --python /tmp/venv/bin/python pytest attrs PyYAML numpy markupsafe
           /tmp/venv/bin/python tests/check_python_probe.py

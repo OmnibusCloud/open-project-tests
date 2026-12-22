@@ -166,13 +166,16 @@ natives = {}
 
 
 def native_of(module):
-    """The package of a compiled module that is not Python's own, or None."""
+    """The compiled module that is not Python's own and holds this one, or None. A compiled module may name parts of itself that have no file."""
     if not isinstance(module, str):
         return None
     if module not in natives:
-        file = getattr(sys.modules.get(module), "__file__", None) or ""
-        kind, name = origin(file) if file.endswith((".so", ".pyd")) else (STD, "")
-        natives[module] = name if kind in ("outside", PROJECT, TEST) else None
+        holder = module
+        while holder and not getattr(sys.modules.get(holder), "__file__", None):
+            holder = holder.rpartition(".")[0]
+        file = getattr(sys.modules.get(holder), "__file__", None) or ""
+        kind = origin(file)[0] if file.endswith((".so", ".pyd")) else STD
+        natives[module] = holder if kind in ("outside", PROJECT, TEST) else None
     return natives[module]
 
 
@@ -299,13 +302,14 @@ def pytest_sessionfinish(session, exitstatus):
             if branch is not None and branch[0] == name:
                 numbers[file, line, name] = len(table)
                 table.append([file, line, name, branch[1]])
-        needs = Needs(session.config)
+        needs = Needs()
         rows = []
         for t in tests:
-            needed, optional = needs.of(t["file"])
+            (needed, compiled), (optional, may_compiled) = needs.of(t["file"])
             seen = t["seen"]
             rows.append({"id": t["id"], "outcome": outcome(t["id"]), "seconds": t["seconds"], "fixtures": t["fixtures"], "touch": seen.touch, "entered": sorted(seen.outside),
-                         "needs": sorted(needed), "may need": sorted(optional - needed), "functions": sorted(numbers[k] for k in seen.functions if k in numbers)})
+                         "needs": sorted(needed), "may need": sorted(optional - needed),
+                         "needs compiled": sorted(compiled), "may need compiled": sorted(may_compiled - compiled), "functions": sorted(numbers[k] for k in seen.functions if k in numbers)})
         head.update(functions=table, packages=needs.packages())
         print(json.dumps(head), file=out)
         for row in rows:
@@ -347,21 +351,22 @@ def branches(node):
 class Needs:
     """Which packages from outside a test's file needs to be loaded, by the imports at the top level of the modules that are loaded."""
 
-    def __init__(self, config):
-        self.edges, self.files = {}, {}
+    def __init__(self):
+        self.edges, self.files, self.known = {}, {}, {}
         for name, module in list(sys.modules.items()):
             file = getattr(module, "__file__", None)
             if isinstance(file, str):
                 self.files.setdefault(os.path.realpath(file), name)
-        self.conftests = [os.path.realpath(p.__file__) for p in config.pluginmanager.get_plugins() if str(getattr(p, "__file__", "") or "").endswith("conftest.py")]
 
     def of(self, file):
-        roots = [file] + [c for c in self.conftests if file.startswith(os.path.dirname(c) + os.sep)]
-        names = [self.files[f] for f in roots if f in self.files]
-        return self.reach(names, False), self.reach(names, True)
+        """((packages, compiled modules) it needs, the same with what it can do without)"""
+        if file not in self.known:
+            names = [self.files[file]] if file in self.files else []
+            self.known[file] = self.reach(names, False), self.reach(names, True)
+        return self.known[file]
 
     def reach(self, names, with_optional):
-        met, stack, packages = set(), list(names), set()
+        met, stack, packages, compiled = set(), list(names), set(), set()
         while stack:
             name = stack.pop()
             if name in met:
@@ -371,10 +376,12 @@ class Needs:
             kind, package = origin(file) if isinstance(file, str) else (STD, "")
             if kind == "outside":
                 packages.add(package)
+            if kind in ("outside", PROJECT, TEST) and file.endswith((".so", ".pyd")):
+                compiled.add(name)
             if kind in ("outside", PROJECT, TEST, OTHER):
                 needed, optional = self.imports(name, file)
                 stack.extend(needed | optional if with_optional else needed)
-        return packages
+        return packages, compiled
 
     def imports(self, name, file):
         if name not in self.edges:
@@ -403,7 +410,8 @@ class Needs:
                     self.read(node.body, package, needed, optional, may_fail)
                 self.read(node.orelse, package, needed, optional, may_fail)
             elif isinstance(node, ast.Try):
-                caught = " ".join(ast.unparse(h.type) if h.type else "ImportError" for h in node.handlers)
+                # A handler that raises again does not forgive: numpy only words its own failure better.
+                caught = " ".join(ast.unparse(h.type) if h.type else "ImportError" for h in node.handlers if not any(isinstance(x, ast.Raise) for x in h.body))
                 forgiven = may_fail or any(w in caught for w in ("ImportError", "ModuleNotFoundError", "Exception"))
                 self.read(node.body, package, needed, optional, forgiven)
                 for part in [h.body for h in node.handlers] + [node.orelse, node.finalbody]:
