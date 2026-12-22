@@ -80,3 +80,21 @@ replaced by something small. Rust we expect under 20%, for the threads of its te
 
 Known before the lists were opened, and left as it is: near the top by stars stand collections of links and of lessons. If one meets the
 four conditions it is taken, and counts as "does not run" when it has no tests.
+
+**2026-12-22, after the projects were taken and before any of them was run.** What was read for it: the projects' settings and their workflows,
+no code and no test. Section 4 leaves these open:
+
+- **The project's tests** are those its own workflow runs on Linux with the language's runner; where the workflow has several suites or apps, all
+  of them. Tests in another language, tests that need a browser, linters, type checks, benchmarks and the tests of other projects downstream do not
+  count. The newest released version of the language the workflow names is used. Coverage, repeats and parallel workers are left out: they change
+  how a suite runs, not what it says.
+- **It is run twice,** once as it is and once with the probe that watches it, and a test counts when it passes both times.
+- **A touch in what a test shares with others** (a fixture of the module or the session) belongs to every test that uses it. What only the runner
+  itself does belongs to none.
+- **The clock and chance** are noted and keep no test out by themselves, for the sandbox has a clock and a random source of its own. Whether a test
+  can live with those is seen when it is run there.
+- **A function with a branch** has at least one condition, loop, `and`/`or`, handler of an exception or case of a match in its own body; what stands
+  in a function inside it belongs to that one. Functions of the tests themselves do not count.
+- **The packages from outside** of a test are those its file needs when it is loaded, with all that they need in turn, and those it enters. One whose
+  import may fail without harm, because the code expects that, is noted apart and keeps no test out. The runner is not counted: section 6 says it has to
+  be replaced.

@@ -1,0 +1,22 @@
+name: The check's own tests
+
+on:
+  push:
+    branches: [main]
+    paths: ['probes/**', 'tests/**', 'tools/**', '.github/workflows/checks.yml']
+
+permissions: {}
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - run: |
+          pipx install -q uv
+          uv venv -q --python 3.14 /tmp/venv
+          uv pip install -q --python /tmp/venv/bin/python pytest attrs PyYAML numpy
+          /tmp/venv/bin/python tests/check_python_probe.py
