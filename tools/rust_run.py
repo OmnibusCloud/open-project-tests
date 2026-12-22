@@ -185,6 +185,9 @@ class Trial:
         self.w, config = wasmtime, wasmtime.Config()
         config.consume_fuel = True
         self.engine, self.ready = wasmtime.Engine(config), {}   # no wait takes real time, and what works burns fuel: nothing runs for ever
+        self.linker = wasmtime.Linker(self.engine)
+        self.linker.define_wasi()
+        self.anew = sandbox.own_time(wasmtime, self.linker)
 
     def of(self, files, name):
         result = {}
@@ -214,11 +217,10 @@ class Trial:
         store.set_limits(memory_size=2 << 30)
         store.set_wasi(wasi)
         store.set_fuel(240_000_000_000)
-        linker, trap = w.Linker(self.engine), None
-        linker.define_wasi()
-        sandbox.own_time(w, linker)
+        self.anew()
+        trap = None
         try:
-            linker.instantiate(store, self.ready[file]).exports(store)["_start"](store)
+            self.linker.instantiate(store, self.ready[file]).exports(store)["_start"](store)
         except w.ExitTrap as e:
             trap = None if e.code == 0 else f"exit {e.code}"
         except (w.Trap, w.WasmtimeError) as e:
