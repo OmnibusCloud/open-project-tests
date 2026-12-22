@@ -1,0 +1,258 @@
+
+$ uv venv -q --python 3.11 /home/runner/work/_temp/project/venv-ai-data-analysis-agent-3.11
+
+$ uv pip install -r requirements.txt pytest
+Using Python 3.11.18 environment at: /home/runner/work/_temp/project/venv-ai-data-analysis-agent-3.11
+Resolved 74 packages in 90ms
+Downloading duckdb (23.8MiB)
+ Downloaded duckdb
+Prepared 5 packages in 156ms
+Installed 74 packages in 59ms
+ + agno==3.3.5
+ + agnoctl==0.2.1
+ + altair==5.5.0
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + blinker==1.9.0
+ + cachetools==5.5.2
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + distro==1.9.0
+ + docstring-parser==0.18.0
+ + duckdb==2.0.1
+ + et-xmlfile==2.0.0
+ + gitdb==4.0.12
+ + gitpython==3.2.1
+ + h11==0.16.0
+ + h2==4.4.1
+ + hpack==4.2.0
+ + httpcore==1.0.9
+ + httpx==0.29.0
+ + hyperframe==6.2.1
+ + idna==3.22
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + jiter==0.21.0
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + markdown-it-py==4.4.0
+ + markupsafe==3.0.4
+ + mdurl==0.1.2
+ + narwhals==2.31.0
+ + numpy==2.4.6
+ + openai==1.80.0
+ + openpyxl==3.1.5
+ + packaging==24.2
+ + pandas==2.3.3
+ + pillow==11.3.0
+ + pluggy==1.7.0
+ + prompt-toolkit==3.0.53
+ + protobuf==5.29.6
+ + pyarrow==27.0.0
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pydantic-settings==2.16.4
+ + pydeck==0.9.4
+ + pygments==2.21.0
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + python-dotenv==1.2.4
+ + pytz==2026.6
+ + pyyaml==6.0.5
+ + questionary==2.1.1
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rich==13.9.4
+ + rpds-py==2026.9.1
+ + shellingham==1.5.4
+ + smmap==5.0.3
+ + sniffio==1.3.1
+ + streamlit==1.41.1
+ + tenacity==9.2.1
+ + toml==0.10.2
+ + tornado==6.6.2
+ + tqdm==4.70.2
+ + typer==0.29.5
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.1
+ + watchdog==6.0.0
+ + wcwidth==0.9.6
+
+$ uv venv -q --python 3.12 /home/runner/work/_temp/project/venv-ai-data-analysis-agent-3.12
+
+$ uv pip install -r requirements.txt pytest
+Using Python 3.12.16 environment at: /home/runner/work/_temp/project/venv-ai-data-analysis-agent-3.12
+Resolved 74 packages in 64ms
+Downloading duckdb (23.8MiB)
+ Downloaded duckdb
+Prepared 1 package in 448ms
+Installed 74 packages in 133ms
+ + agno==3.3.5
+ + agnoctl==0.2.1
+ + altair==5.5.0
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + blinker==1.9.0
+ + cachetools==5.5.2
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + distro==1.9.0
+ + docstring-parser==0.18.0
+ + duckdb==2.0.1
+ + et-xmlfile==2.0.0
+ + gitdb==4.0.12
+ + gitpython==3.2.1
+ + h11==0.16.0
+ + h2==4.4.1
+ + hpack==4.2.0
+ + httpcore==1.0.9
+ + httpx==0.29.0
+ + hyperframe==6.2.1
+ + idna==3.22
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + jiter==0.21.0
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + markdown-it-py==4.4.0
+ + markupsafe==3.0.4
+ + mdurl==0.1.2
+ + narwhals==2.31.0
+ + numpy==2.5.5
+ + openai==1.80.0
+ + openpyxl==3.1.5
+ + packaging==24.2
+ + pandas==2.3.3
+ + pillow==11.3.0
+ + pluggy==1.7.0
+ + prompt-toolkit==3.0.53
+ + protobuf==5.29.6
+ + pyarrow==27.0.0
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pydantic-settings==2.16.4
+ + pydeck==0.9.4
+ + pygments==2.21.0
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + python-dotenv==1.2.4
+ + pytz==2026.6
+ + pyyaml==6.0.5
+ + questionary==2.1.1
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rich==13.9.4
+ + rpds-py==2026.9.1
+ + shellingham==1.5.4
+ + smmap==5.0.3
+ + sniffio==1.3.1
+ + streamlit==1.41.1
+ + tenacity==9.2.1
+ + toml==0.10.2
+ + tornado==6.6.2
+ + tqdm==4.70.2
+ + typer==0.29.5
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.1
+ + watchdog==6.0.0
+ + wcwidth==0.9.6
+
+$ ['/home/runner/work/_temp/project/venv-ai-data-analysis-agent-3.11/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider']
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code/starter_ai_agents/ai_data_analysis_agent
+plugins: anyio-4.16.0
+collected 7 items
+
+test_code_blocks.py ......                                               [ 85%]
+test_upload_chart.py .                                                   [100%]
+
+=============================== warnings summary ===============================
+test_upload_chart.py::test_switch_from_line_to_bar_after_upload
+  /home/runner/work/_temp/project/venv-ai-data-analysis-agent-3.11/lib/python3.11/site-packages/streamlit/elements/vega_charts.py:360: AltairDeprecationWarning: 
+  Deprecated since `altair=5.5.0`. Use altair.theme instead.
+  Most cases require only the following change:
+  
+      # Deprecated
+      alt.themes.enable('quartz')
+  
+      # Updated
+      alt.theme.enable('quartz')
+  
+  If your code registers a theme, make the following change:
+  
+      # Deprecated
+      def custom_theme():
+          return {'height': 400, 'width': 700}
+      alt.themes.register('theme_name', custom_theme)
+      alt.themes.enable('theme_name')
+  
+      # Updated
+      @alt.theme.register('theme_name', enable=True)
+      def custom_theme():
+          return alt.theme.ThemeConfig(
+              {'height': 400, 'width': 700}
+          )
+  
+  See the updated User Guide for further details:
+      https://altair-viz.github.io/user_guide/api.html#theme
+      https://altair-viz.github.io/user_guide/customization.html#chart-themes
+    with alt.themes.enable("none") if alt.themes.active == "default" else nullcontext():  # type: ignore[attr-defined,unused-ignore]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 7 passed, 1 warning in 3.07s =========================
+
+$ ['/home/runner/work/_temp/project/venv-ai-data-analysis-agent-3.12/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider']
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code/starter_ai_agents/ai_data_analysis_agent
+plugins: anyio-4.16.0
+collected 7 items
+
+test_code_blocks.py ......                                               [ 85%]
+test_upload_chart.py .                                                   [100%]
+
+=============================== warnings summary ===============================
+test_upload_chart.py::test_switch_from_line_to_bar_after_upload
+  /home/runner/work/_temp/project/venv-ai-data-analysis-agent-3.12/lib/python3.12/site-packages/streamlit/elements/vega_charts.py:360: AltairDeprecationWarning: 
+  Deprecated since `altair=5.5.0`. Use altair.theme instead.
+  Most cases require only the following change:
+  
+      # Deprecated
+      alt.themes.enable('quartz')
+  
+      # Updated
+      alt.theme.enable('quartz')
+  
+  If your code registers a theme, make the following change:
+  
+      # Deprecated
+      def custom_theme():
+          return {'height': 400, 'width': 700}
+      alt.themes.register('theme_name', custom_theme)
+      alt.themes.enable('theme_name')
+  
+      # Updated
+      @alt.theme.register('theme_name', enable=True)
+      def custom_theme():
+          return alt.theme.ThemeConfig(
+              {'height': 400, 'width': 700}
+          )
+  
+  See the updated User Guide for further details:
+      https://altair-viz.github.io/user_guide/api.html#theme
+      https://altair-viz.github.io/user_guide/customization.html#chart-themes
+    with alt.themes.enable("none") if alt.themes.active == "default" else nullcontext():  # type: ignore[attr-defined,unused-ignore]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 7 passed, 1 warning in 3.78s =========================

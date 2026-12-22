@@ -58,7 +58,7 @@ def unneeded(asked, env, python, cwd, args, log):
 
 
 def program(asked, needs, plugins, env, python, cwd, root, args, log):
-    """(the program, why there is none)"""
+    """(what makes the program for a list of modules to leave empty, why there is none)"""
     without = [x for name, package in plugins if package not in needs for x in ("-p", "no:" + name)]
     options = [*OPTIONS, *without]
     names = files_of(asked, options, env, python, cwd, args, log)
@@ -85,9 +85,20 @@ def program(asked, needs, plugins, env, python, cwd, root, args, log):
     plan = {"argv": [*options, *args], "cwd": cwd, "path": [n for k, n in lines if k == "path" and inside(n)], "environ": {"HOME": "/home", "PATH": "/bin", **keep},
             "size": len(blob), "files": index, "folders": [n for k, n in lines if k == "folder" and inside(n)] + [cwd, "/tmp", "/home"]}
     guest = open(os.path.join(HERE, "carrier", "guest.py"), encoding="utf-8").read()
-    words, data = shorter(bytes(blob))
-    text = guest.replace('"@PLAN@"', literal(json.dumps(plan))).replace('"@WORDS@"', literal(words)).replace('"@DATA@"', literal(data))
-    return (text, None) if len(text) <= OF_A_TASK else (None, f"larger than a task may be: {len(text):,} characters")
+    words, data = map(literal, shorter(bytes(blob)))
+
+    def with_empty(names):
+        return guest.replace('"@PLAN@"', literal(json.dumps(dict(plan, empty=names)))).replace('"@WORDS@"', words).replace('"@DATA@"', data)
+    size = len(with_empty([]))
+    return (with_empty, None) if size <= OF_A_TASK else (None, f"larger than a task may be: {size:,} characters")
+
+
+def lacking(result):
+    """The module of Python's own library whose absence ended the run, if that is what ended it."""
+    found = re.findall(r"No module named '([\w.]+)'", result["said"] + result["err"])
+    name = found[-1].split(".")[0] if found else ""
+    name = {"_ssl": "ssl", "_ctypes": "ctypes", "_sqlite3": "sqlite3"}.get(name, name)
+    return name if name in sys.stdlib_module_names else None
 
 
 class Sandbox:
@@ -178,15 +189,24 @@ def main():
                     row["no program"] = why
                     print(f"  {asked}: {why}", flush=True)
                     continue
-                task = {"index": len(tried) - 1, "runtime": "python-3.14.6", "entry": "test.py", "sources": {"test.py": text}, "args": [asked],
+                # Strictly first. Then, noted apart, with an empty module in the place of each one that the sandbox's Python lacks.
+                empty, result = [], sandbox.run(text([]), [asked])
+                row.update(characters=len(text([])), **result)
+                while not result["passed"] and len(empty) < 8 and lacking(result) not in (None, *empty):
+                    empty.append(lacking(result))
+                    result = sandbox.run(text(empty), [asked])
+                if empty:
+                    row["with empty modules"] = {"modules": empty, **result}
+                task = {"index": len(tried) - 1, "runtime": "python-3.14.6", "entry": "test.py", "sources": {"test.py": text(empty)}, "args": [asked],
                         "suite": [{"expected_stdout": "passed\n"}], "limits": {"fuel": FUEL, "memory": MEMORY}}
                 tasks.write(json.dumps(task) + "\n")
-                row.update(characters=len(text), **sandbox.run(text, [asked]))
-                print(f"  {asked}: {'passed' if row['passed'] else 'NOT'} {row['characters']:,} characters {row['fuel'] / 1e9:.1f}e9 {row['seconds']} s {row['trap'] or ''} {'' if row['passed'] else row['said'][-300:] + row['err'][-700:]}", flush=True)
+                ends = "passed" if row["passed"] else f"NOT, and {'passed' if result['passed'] else 'NOT'} with empty {', '.join(empty)}" if empty else "NOT"
+                print(f"  {asked}: {ends} {row['characters']:,} characters {result['fuel'] / 1e9:.1f}e9 {result['seconds']} s {result['trap'] or ''} {'' if result['passed'] else result['said'][-300:] + result['err'][-700:]}", flush=True)
             shutil.rmtree(venv, ignore_errors=True)
     with open(os.path.join(out, "tried.json"), "w", encoding="utf-8") as f:
         json.dump({"repository": o.repository, "commit": about["commit"], "of": o.of, "may fit": len(all_), "drawn": len(drawn), "steps": steps, "tried": tried}, f, indent=1)
-    print(f"{sum(bool(t.get('passed')) for t in tried)} of {len(tried)} pass in the sandbox's Python")
+    strict = sum(bool(t.get("passed")) for t in tried)
+    print(f"{strict} of {len(tried)} pass in the sandbox's Python, {strict + sum(bool(t.get('with empty modules', {}).get('passed')) for t in tried)} with empty modules in the place of those it lacks")
 
 
 if __name__ == "__main__":

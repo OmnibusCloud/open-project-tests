@@ -1,0 +1,34 @@
+
+$ uv venv -q --python 3.12 /home/runner/work/_temp/project/venv-ai-travel-planner-backend-3.12
+
+$ uv pip install pytest
+Using Python 3.12.16 environment at: /home/runner/work/_temp/project/venv-ai-travel-planner-backend-3.12
+Resolved 5 packages in 1ms
+Installed 5 packages in 7ms
+ + iniconfig==2.3.1
+ + packaging==26.4
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==9.2.0
+
+$ ['/home/runner/work/_temp/project/venv-ai-travel-planner-backend-3.12/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'test_gemini_model.py']
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend
+configfile: pyproject.toml
+collected 4 items
+
+test_gemini_model.py ....                                                [100%]
+
+============================== 4 passed in 0.01s ===============================
+
+$ ['/home/runner/work/_temp/project/venv-ai-travel-planner-backend-3.12/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'test_gemini_model.py']
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend
+configfile: pyproject.toml
+collected 4 items
+
+test_gemini_model.py ....                                                [100%]
+
+============================== 4 passed in 0.04s ===============================

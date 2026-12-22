@@ -1,0 +1,458 @@
+
+$ git init -q . && git fetch -q --depth 1 https://github.com/pyca/cryptography 598f73975ae7f43fa847bac34e0f845c00c8472e && git checkout -q FETCH_HEAD && git submodule -q update --init --depth 1
+
+$ uv venv -q --python 3.15 /home/runner/work/_temp/project/venv-tests-3.15
+
+$ uv pip install -c ci-constraints-requirements.txt -e ./vectors
+Using Python 3.15.3 environment at: /home/runner/work/_temp/project/venv-tests-3.15
+Resolved 1 package in 1ms
+   Building cryptography-vectors @ file:///home/runner/work/_temp/project/code/vectors
+      Built cryptography-vectors @ file:///home/runner/work/_temp/project/code/vectors
+Prepared 1 package in 335ms
+Installed 1 package in 0.83ms
+ + cryptography-vectors==52.0.0.dev1 (from file:///home/runner/work/_temp/project/code/vectors)
+
+$ uv pip install -c ci-constraints-requirements.txt --group test -e .[ssh]
+Using Python 3.15.3 environment at: /home/runner/work/_temp/project/venv-tests-3.15
+Resolved 18 packages in 220ms
+   Building cryptography @ file:///home/runner/work/_temp/project/code
+Downloading pygments (1.2MiB)
+ Downloaded pygments
+      Built cryptography @ file:///home/runner/work/_temp/project/code
+Prepared 17 packages in 42.60s
+Installed 17 packages in 12ms
+ + bcrypt==5.1.0
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + coverage==7.18.0
+ + cryptography==52.0.0.dev1 (from file:///home/runner/work/_temp/project/code)
+ + execnet==2.1.2
+ + iniconfig==2.3.1
+ + packaging==26.4
+ + pluggy==1.7.0
+ + pretend==1.0.9
+ + py-cpuinfo2==10.1.1
+ + pycparser==3.12
+ + pygments==2.21.0
+ + pytest==9.2.0
+ + pytest-benchmark==5.3.1
+ + pytest-cov==7.1.0
+ + pytest-xdist==3.9.0
+
+$ ['/home/runner/work/_temp/project/venv-tests-3.15/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'tests/', '-n0', '--no-cov']
+============================= test session starts ==============================
+platform linux -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+benchmark: 5.3.1 (defaults: timer=time.perf_counter disable_gc=False min_rounds=5 min_time=0.000005 max_time=1.0 calibration_precision=10 warmup=False warmup_iterations=100000)
+OpenSSL: OpenSSL 3.5.5 27 Jan 2026
+FIPS Enabled: False
+rootdir: /home/runner/work/_temp/project/code
+configfile: pyproject.toml
+plugins: benchmark-5.3.1, cov-7.1.0, xdist-3.9.0
+collected 4856 items
+
+tests/bench/test_aead.py ..........                                      [  0%]
+tests/bench/test_ec_load.py ..                                           [  0%]
+tests/bench/test_fernet.py .                                             [  0%]
+tests/bench/test_hashes.py .                                             [  0%]
+tests/bench/test_hkdf.py .                                               [  0%]
+tests/bench/test_hmac.py .                                               [  0%]
+tests/bench/test_x509.py ..............s                                 [  0%]
+tests/hazmat/asn1/test_api.py .......................................... [  1%]
+..................                                                       [  1%]
+tests/hazmat/asn1/test_serialization.py ................................ [  2%]
+........................................................................ [  4%]
+..........................................                               [  4%]
+tests/hazmat/backends/test_openssl.py ..................                 [  5%]
+tests/hazmat/bindings/test_openssl.py .......                            [  5%]
+tests/hazmat/primitives/decrepit/test_3des.py ..........                 [  5%]
+tests/hazmat/primitives/decrepit/test_algorithms.py .................... [  6%]
+........................................................................ [  7%]
+...ssss.......                                                           [  7%]
+tests/hazmat/primitives/decrepit/test_arc4.py .                          [  7%]
+tests/hazmat/primitives/decrepit/test_rc2.py .                           [  7%]
+tests/hazmat/primitives/test_aead.py s.................................. [  8%]
+...............................................s........................ [ 10%]
+...................................................                      [ 11%]
+tests/hazmat/primitives/test_aes.py ................s..............      [ 11%]
+tests/hazmat/primitives/test_aes_gcm.py ................                 [ 12%]
+tests/hazmat/primitives/test_argon2.py s................................ [ 12%]
+...................................................                      [ 13%]
+tests/hazmat/primitives/test_asym_utils.py .......                       [ 13%]
+tests/hazmat/primitives/test_block.py ........................           [ 14%]
+tests/hazmat/primitives/test_camellia.py ....                            [ 14%]
+tests/hazmat/primitives/test_chacha20.py ................                [ 14%]
+tests/hazmat/primitives/test_ciphers.py ................................ [ 15%]
+................................                                         [ 16%]
+tests/hazmat/primitives/test_cmac.py ................................... [ 16%]
+...........                                                              [ 17%]
+tests/hazmat/primitives/test_concatkdf.py .............................. [ 17%]
+                                                                         [ 17%]
+tests/hazmat/primitives/test_constant_time.py ..                         [ 17%]
+tests/hazmat/primitives/test_dh.py ............................s........ [ 18%]
+................................................................         [ 19%]
+tests/hazmat/primitives/test_dsa.py .................................... [ 20%]
+........................................................................ [ 22%]
+...................................................                      [ 23%]
+tests/hazmat/primitives/test_ec.py ..................................... [ 23%]
+..................s.........................s........................... [ 25%]
+..........................................................               [ 26%]
+tests/hazmat/primitives/test_ed25519.py .........................        [ 27%]
+tests/hazmat/primitives/test_ed448.py s..s.............................. [ 27%]
+......                                                                   [ 27%]
+tests/hazmat/primitives/test_hash_vectors.py ...................         [ 28%]
+tests/hazmat/primitives/test_hashes.py ................................. [ 28%]
+................                                                         [ 29%]
+tests/hazmat/primitives/test_hkdf.py ..............................      [ 29%]
+tests/hazmat/primitives/test_hkdf_vectors.py ..                          [ 29%]
+tests/hazmat/primitives/test_hmac.py ..........                          [ 30%]
+tests/hazmat/primitives/test_hmac_vectors.py ........                    [ 30%]
+tests/hazmat/primitives/test_hpke.py ................................... [ 31%]
+........................................................................ [ 32%]
+........................................................................ [ 33%]
+........................................................................ [ 35%]
+........................................                                 [ 36%]
+tests/hazmat/primitives/test_kbkdf.py .................................. [ 37%]
+...............                                                          [ 37%]
+tests/hazmat/primitives/test_kbkdf_vectors.py .                          [ 37%]
+tests/hazmat/primitives/test_keywrap.py ................                 [ 37%]
+tests/hazmat/primitives/test_mldsa.py s................................. [ 38%]
+.......................s................................................ [ 39%]
+................                                                         [ 40%]
+tests/hazmat/primitives/test_mlkem.py s................................. [ 40%]
+.................                                                        [ 41%]
+tests/hazmat/primitives/test_padding.py ................................ [ 41%]
+............                                                             [ 42%]
+tests/hazmat/primitives/test_pbkdf2hmac.py .............                 [ 42%]
+tests/hazmat/primitives/test_pbkdf2hmac_vectors.py .                     [ 42%]
+tests/hazmat/primitives/test_pkcs12.py ................................. [ 43%]
+........................................................................ [ 44%]
+........................................................................ [ 46%]
+.................                                                        [ 46%]
+tests/hazmat/primitives/test_pkcs7.py .................................. [ 47%]
+......................................................................ss [ 48%]
+                                                                         [ 48%]
+tests/hazmat/primitives/test_poly1305.py s....................           [ 49%]
+tests/hazmat/primitives/test_rsa.py .................................... [ 49%]
+........................................................................ [ 51%]
+................s....................................................... [ 52%]
+..................s...................................................s. [ 54%]
+............................................                             [ 55%]
+tests/hazmat/primitives/test_scrypt.py .s.....................           [ 55%]
+tests/hazmat/primitives/test_serialization.py .......................... [ 56%]
+........................................................................ [ 57%]
+........................................................................ [ 59%]
+..............                                                           [ 59%]
+tests/hazmat/primitives/test_sm4.py ........                             [ 59%]
+tests/hazmat/primitives/test_ssh.py ..........................s......... [ 60%]
+........................................................................ [ 61%]
+.......................................................                  [ 62%]
+tests/hazmat/primitives/test_x25519.py s.........................        [ 63%]
+tests/hazmat/primitives/test_x448.py s.......................            [ 63%]
+tests/hazmat/primitives/test_x963_vectors.py ..                          [ 63%]
+tests/hazmat/primitives/test_x963kdf.py ..............                   [ 64%]
+tests/hazmat/primitives/test_xofhash.py s........                        [ 64%]
+tests/hazmat/primitives/twofactor/test_hotp.py ......................... [ 64%]
+..............                                                           [ 65%]
+tests/hazmat/primitives/twofactor/test_totp.py ......................... [ 65%]
+................                                                         [ 66%]
+tests/hazmat/test_oid.py ....                                            [ 66%]
+tests/test_cobblestone.py .............................................. [ 67%]
+..............................................................           [ 68%]
+tests/test_cryptography_utils.py .                                       [ 68%]
+tests/test_doubles.py ..............                                     [ 68%]
+tests/test_fernet.py ...........................................         [ 69%]
+tests/test_meta.py ..................................................... [ 70%]
+.........................                                                [ 71%]
+tests/test_utils.py ........................................             [ 72%]
+tests/test_warnings.py ..                                                [ 72%]
+tests/wycheproof/test_aes.py ssss                                        [ 72%]
+tests/wycheproof/test_chacha20poly1305.py s                              [ 72%]
+tests/wycheproof/test_cmac.py s                                          [ 72%]
+tests/wycheproof/test_cobblestone.py ss                                  [ 72%]
+tests/wycheproof/test_dsa.py ssss                                        [ 72%]
+tests/wycheproof/test_ecdh.py ssssssssssssss                             [ 72%]
+tests/wycheproof/test_ecdsa.py ssssssssssssssssssssssssssssss            [ 73%]
+tests/wycheproof/test_eddsa.py ss                                        [ 73%]
+tests/wycheproof/test_hkdf.py ssss                                       [ 73%]
+tests/wycheproof/test_hmac.py sssssssss                                  [ 73%]
+tests/wycheproof/test_keywrap.py ss                                      [ 73%]
+tests/wycheproof/test_mldsa.py sssssssss                                 [ 73%]
+tests/wycheproof/test_mlkem.py ssssss                                    [ 73%]
+tests/wycheproof/test_pbkdf2.py sssss                                    [ 73%]
+tests/wycheproof/test_rsa.py sssssssssssssssssssssssssssssssssssssssssss [ 74%]
+ssssssssssssssss                                                         [ 75%]
+tests/wycheproof/test_utils.py .                                         [ 75%]
+tests/wycheproof/test_x25519.py s                                        [ 75%]
+tests/wycheproof/test_x448.py s                                          [ 75%]
+tests/x509/test_name.py .....                                            [ 75%]
+tests/x509/test_ocsp.py ................................................ [ 76%]
+.......................................                                  [ 77%]
+tests/x509/test_x509.py ................................................ [ 78%]
+........................................................................ [ 79%]
+........................................................................ [ 81%]
+........................................................................ [ 82%]
+........................................................................ [ 84%]
+........................................................................ [ 85%]
+.........................................                                [ 86%]
+tests/x509/test_x509_crlbuilder.py ..................................... [ 87%]
+.........                                                                [ 87%]
+tests/x509/test_x509_ext.py ............................................ [ 88%]
+........................................................................ [ 89%]
+........................................................................ [ 91%]
+........................................................................ [ 92%]
+........................................................................ [ 94%]
+........................................................................ [ 95%]
+........................................................................ [ 97%]
+.........................................................                [ 98%]
+tests/x509/test_x509_revokedcertbuilder.py ....................          [ 98%]
+tests/x509/verification/test_limbo.py ssss                               [ 98%]
+tests/x509/verification/test_verification.py ........................... [ 99%]
+..............................                                           [100%]
+
+=============================== warnings summary ===============================
+tests/hazmat/primitives/test_argon2.py:54
+  /home/runner/work/_temp/project/code/tests/hazmat/primitives/test_argon2.py:54: PytestWarning: fixture 'clazz' is wrapped by @staticmethod above @pytest.fixture; place @pytest.fixture above @staticmethod
+    @staticmethod
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] ../venv-tests-3.15/lib/python3.15/site-packages/_pytest/config/__init__.py:2200: no 'x509_limbo_root' option found
+SKIPPED [1] tests/hazmat/primitives/utils.py:60: Does not support IDEA ECB (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/utils.py:60: Does not support IDEA CBC (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/utils.py:60: Does not support IDEA OFB (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/utils.py:60: Does not support IDEA CFB (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_aead.py:48: Requires OpenSSL without ChaCha20Poly1305 support
+SKIPPED [1] tests/hazmat/primitives/test_aead.py:826: Requires OpenSSL without AESOCB3 support
+SKIPPED [1] tests/hazmat/primitives/test_aes.py:264: AES-256 in dummy-mode mode not supported
+SKIPPED [1] tests/hazmat/primitives/test_argon2.py:38: Supports argon2 so can't test unsupported path (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_dh.py:441: DH keys less than 512 bits are unsupported
+SKIPPED [1] tests/hazmat/primitives/test_ec.py:580: ECDSA deterministic signing is supported by this backend <OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>
+SKIPPED [1] tests/hazmat/primitives/test_ec.py:869: Requires FIPS (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_ed448.py:29: Requires OpenSSL without Ed448 support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_ed448.py:64: ed448 contexts are not currently supported
+SKIPPED [1] tests/hazmat/primitives/test_mldsa.py:87: Requires a backend without ML-DSA support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_mldsa.py:470: Requires a backend without SHAKE256 support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_mlkem.py:66: Requires a backend without ML-KEM support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_pkcs7.py:1579: Requires OpenSSL with no PKCS1 v1.5 padding support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_pkcs7.py:1591: Requires OpenSSL with no PKCS1 v1.5 padding support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_poly1305.py:26: Requires OpenSSL without poly1305 support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_rsa.py:1784: Does not support PKCS1v1.5. (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_rsa.py:2158: Requires FIPS (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_rsa.py:2497: Requires FIPS (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_scrypt.py:52: Supports scrypt so can't test unsupported path (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_ssh.py:388: Requires that bcrypt is missing (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_x25519.py:30: Requires OpenSSL without X25519 support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_x448.py:29: Requires OpenSSL without X448 support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_xofhash.py:29: Requires backend without XOF support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [154] ../venv-tests-3.15/lib/python3.15/site-packages/_pytest/config/__init__.py:2200: no 'wycheproof_root' option found
+SKIPPED [4] tests/x509/verification/test_limbo.py:204: no 'x509_limbo_root' option found
+================ 4670 passed, 186 skipped, 1 warning in 32.27s =================
+
+$ ['/home/runner/work/_temp/project/venv-tests-3.15/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'tests/', '-n0', '--no-cov']
+============================= test session starts ==============================
+platform linux -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+benchmark: 5.3.1 (defaults: timer=time.perf_counter disable_gc=False min_rounds=5 min_time=0.000005 max_time=1.0 calibration_precision=10 warmup=False warmup_iterations=100000)
+OpenSSL: OpenSSL 3.5.5 27 Jan 2026
+FIPS Enabled: False
+rootdir: /home/runner/work/_temp/project/code
+configfile: pyproject.toml
+plugins: benchmark-5.3.1, cov-7.1.0, xdist-3.9.0
+collected 4856 items
+
+tests/bench/test_aead.py ..........                                      [  0%]
+tests/bench/test_ec_load.py ..                                           [  0%]
+tests/bench/test_fernet.py .                                             [  0%]
+tests/bench/test_hashes.py .                                             [  0%]
+tests/bench/test_hkdf.py .                                               [  0%]
+tests/bench/test_hmac.py .                                               [  0%]
+tests/bench/test_x509.py ..............s                                 [  0%]
+tests/hazmat/asn1/test_api.py .......................................... [  1%]
+..................                                                       [  1%]
+tests/hazmat/asn1/test_serialization.py ................................ [  2%]
+........................................................................ [  4%]
+..........................................                               [  4%]
+tests/hazmat/backends/test_openssl.py ..................                 [  5%]
+tests/hazmat/bindings/test_openssl.py .......                            [  5%]
+tests/hazmat/primitives/decrepit/test_3des.py ..........                 [  5%]
+tests/hazmat/primitives/decrepit/test_algorithms.py .................... [  6%]
+........................................................................ [  7%]
+...ssss.......                                                           [  7%]
+tests/hazmat/primitives/decrepit/test_arc4.py .                          [  7%]
+tests/hazmat/primitives/decrepit/test_rc2.py .                           [  7%]
+tests/hazmat/primitives/test_aead.py s.................................. [  8%]
+...............................................s........................ [ 10%]
+...................................................                      [ 11%]
+tests/hazmat/primitives/test_aes.py ................s..............      [ 11%]
+tests/hazmat/primitives/test_aes_gcm.py ................                 [ 12%]
+tests/hazmat/primitives/test_argon2.py s................................ [ 12%]
+...................................................                      [ 13%]
+tests/hazmat/primitives/test_asym_utils.py .......                       [ 13%]
+tests/hazmat/primitives/test_block.py ........................           [ 14%]
+tests/hazmat/primitives/test_camellia.py ....                            [ 14%]
+tests/hazmat/primitives/test_chacha20.py ................                [ 14%]
+tests/hazmat/primitives/test_ciphers.py ................................ [ 15%]
+................................                                         [ 16%]
+tests/hazmat/primitives/test_cmac.py ................................... [ 16%]
+...........                                                              [ 17%]
+tests/hazmat/primitives/test_concatkdf.py .............................. [ 17%]
+                                                                         [ 17%]
+tests/hazmat/primitives/test_constant_time.py ..                         [ 17%]
+tests/hazmat/primitives/test_dh.py ............................s........ [ 18%]
+................................................................         [ 19%]
+tests/hazmat/primitives/test_dsa.py .................................... [ 20%]
+........................................................................ [ 22%]
+...................................................                      [ 23%]
+tests/hazmat/primitives/test_ec.py ..................................... [ 23%]
+..................s.........................s........................... [ 25%]
+..........................................................               [ 26%]
+tests/hazmat/primitives/test_ed25519.py .........................        [ 27%]
+tests/hazmat/primitives/test_ed448.py s..s.............................. [ 27%]
+......                                                                   [ 27%]
+tests/hazmat/primitives/test_hash_vectors.py ...................         [ 28%]
+tests/hazmat/primitives/test_hashes.py ................................. [ 28%]
+................                                                         [ 29%]
+tests/hazmat/primitives/test_hkdf.py ..............................      [ 29%]
+tests/hazmat/primitives/test_hkdf_vectors.py ..                          [ 29%]
+tests/hazmat/primitives/test_hmac.py ..........                          [ 30%]
+tests/hazmat/primitives/test_hmac_vectors.py ........                    [ 30%]
+tests/hazmat/primitives/test_hpke.py ................................... [ 31%]
+........................................................................ [ 32%]
+........................................................................ [ 33%]
+........................................................................ [ 35%]
+........................................                                 [ 36%]
+tests/hazmat/primitives/test_kbkdf.py .................................. [ 37%]
+...............                                                          [ 37%]
+tests/hazmat/primitives/test_kbkdf_vectors.py .                          [ 37%]
+tests/hazmat/primitives/test_keywrap.py ................                 [ 37%]
+tests/hazmat/primitives/test_mldsa.py s................................. [ 38%]
+.......................s................................................ [ 39%]
+................                                                         [ 40%]
+tests/hazmat/primitives/test_mlkem.py s................................. [ 40%]
+.................                                                        [ 41%]
+tests/hazmat/primitives/test_padding.py ................................ [ 41%]
+............                                                             [ 42%]
+tests/hazmat/primitives/test_pbkdf2hmac.py .............                 [ 42%]
+tests/hazmat/primitives/test_pbkdf2hmac_vectors.py .                     [ 42%]
+tests/hazmat/primitives/test_pkcs12.py ................................. [ 43%]
+........................................................................ [ 44%]
+........................................................................ [ 46%]
+.................                                                        [ 46%]
+tests/hazmat/primitives/test_pkcs7.py .................................. [ 47%]
+......................................................................ss [ 48%]
+                                                                         [ 48%]
+tests/hazmat/primitives/test_poly1305.py s....................           [ 49%]
+tests/hazmat/primitives/test_rsa.py .................................... [ 49%]
+........................................................................ [ 51%]
+................s....................................................... [ 52%]
+..................s...................................................s. [ 54%]
+............................................                             [ 55%]
+tests/hazmat/primitives/test_scrypt.py .s.....................           [ 55%]
+tests/hazmat/primitives/test_serialization.py .......................... [ 56%]
+........................................................................ [ 57%]
+........................................................................ [ 59%]
+..............                                                           [ 59%]
+tests/hazmat/primitives/test_sm4.py ........                             [ 59%]
+tests/hazmat/primitives/test_ssh.py ..........................s......... [ 60%]
+........................................................................ [ 61%]
+.......................................................                  [ 62%]
+tests/hazmat/primitives/test_x25519.py s.........................        [ 63%]
+tests/hazmat/primitives/test_x448.py s.......................            [ 63%]
+tests/hazmat/primitives/test_x963_vectors.py ..                          [ 63%]
+tests/hazmat/primitives/test_x963kdf.py ..............                   [ 64%]
+tests/hazmat/primitives/test_xofhash.py s........                        [ 64%]
+tests/hazmat/primitives/twofactor/test_hotp.py ......................... [ 64%]
+..............                                                           [ 65%]
+tests/hazmat/primitives/twofactor/test_totp.py ......................... [ 65%]
+................                                                         [ 66%]
+tests/hazmat/test_oid.py ....                                            [ 66%]
+tests/test_cobblestone.py .............................................. [ 67%]
+..............................................................           [ 68%]
+tests/test_cryptography_utils.py .                                       [ 68%]
+tests/test_doubles.py ..............                                     [ 68%]
+tests/test_fernet.py ...........................................         [ 69%]
+tests/test_meta.py ..................................................... [ 70%]
+.........................                                                [ 71%]
+tests/test_utils.py ........................................             [ 72%]
+tests/test_warnings.py ..                                                [ 72%]
+tests/wycheproof/test_aes.py ssss                                        [ 72%]
+tests/wycheproof/test_chacha20poly1305.py s                              [ 72%]
+tests/wycheproof/test_cmac.py s                                          [ 72%]
+tests/wycheproof/test_cobblestone.py ss                                  [ 72%]
+tests/wycheproof/test_dsa.py ssss                                        [ 72%]
+tests/wycheproof/test_ecdh.py ssssssssssssss                             [ 72%]
+tests/wycheproof/test_ecdsa.py ssssssssssssssssssssssssssssss            [ 73%]
+tests/wycheproof/test_eddsa.py ss                                        [ 73%]
+tests/wycheproof/test_hkdf.py ssss                                       [ 73%]
+tests/wycheproof/test_hmac.py sssssssss                                  [ 73%]
+tests/wycheproof/test_keywrap.py ss                                      [ 73%]
+tests/wycheproof/test_mldsa.py sssssssss                                 [ 73%]
+tests/wycheproof/test_mlkem.py ssssss                                    [ 73%]
+tests/wycheproof/test_pbkdf2.py sssss                                    [ 73%]
+tests/wycheproof/test_rsa.py sssssssssssssssssssssssssssssssssssssssssss [ 74%]
+ssssssssssssssss                                                         [ 75%]
+tests/wycheproof/test_utils.py .                                         [ 75%]
+tests/wycheproof/test_x25519.py s                                        [ 75%]
+tests/wycheproof/test_x448.py s                                          [ 75%]
+tests/x509/test_name.py .....                                            [ 75%]
+tests/x509/test_ocsp.py ................................................ [ 76%]
+.......................................                                  [ 77%]
+tests/x509/test_x509.py ................................................ [ 78%]
+........................................................................ [ 79%]
+........................................................................ [ 81%]
+........................................................................ [ 82%]
+........................................................................ [ 84%]
+........................................................................ [ 85%]
+.........................................                                [ 86%]
+tests/x509/test_x509_crlbuilder.py ..................................... [ 87%]
+.........                                                                [ 87%]
+tests/x509/test_x509_ext.py ............................................ [ 88%]
+........................................................................ [ 89%]
+........................................................................ [ 91%]
+........................................................................ [ 92%]
+........................................................................ [ 94%]
+........................................................................ [ 95%]
+........................................................................ [ 97%]
+.........................................................                [ 98%]
+tests/x509/test_x509_revokedcertbuilder.py ....................          [ 98%]
+tests/x509/verification/test_limbo.py ssss                               [ 98%]
+tests/x509/verification/test_verification.py ........................... [ 99%]
+..............................                                           [100%]
+
+=============================== warnings summary ===============================
+tests/hazmat/primitives/test_argon2.py:54
+  /home/runner/work/_temp/project/code/tests/hazmat/primitives/test_argon2.py:54: PytestWarning: fixture 'clazz' is wrapped by @staticmethod above @pytest.fixture; place @pytest.fixture above @staticmethod
+    @staticmethod
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] ../venv-tests-3.15/lib/python3.15/site-packages/_pytest/config/__init__.py:2200: no 'x509_limbo_root' option found
+SKIPPED [1] tests/hazmat/primitives/utils.py:60: Does not support IDEA ECB (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/utils.py:60: Does not support IDEA CBC (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/utils.py:60: Does not support IDEA OFB (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/utils.py:60: Does not support IDEA CFB (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_aead.py:48: Requires OpenSSL without ChaCha20Poly1305 support
+SKIPPED [1] tests/hazmat/primitives/test_aead.py:826: Requires OpenSSL without AESOCB3 support
+SKIPPED [1] tests/hazmat/primitives/test_aes.py:264: AES-256 in dummy-mode mode not supported
+SKIPPED [1] tests/hazmat/primitives/test_argon2.py:38: Supports argon2 so can't test unsupported path (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_dh.py:441: DH keys less than 512 bits are unsupported
+SKIPPED [1] tests/hazmat/primitives/test_ec.py:580: ECDSA deterministic signing is supported by this backend <OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>
+SKIPPED [1] tests/hazmat/primitives/test_ec.py:869: Requires FIPS (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_ed448.py:29: Requires OpenSSL without Ed448 support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_ed448.py:64: ed448 contexts are not currently supported
+SKIPPED [1] tests/hazmat/primitives/test_mldsa.py:87: Requires a backend without ML-DSA support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_mldsa.py:470: Requires a backend without SHAKE256 support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_mlkem.py:66: Requires a backend without ML-KEM support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_pkcs7.py:1579: Requires OpenSSL with no PKCS1 v1.5 padding support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_pkcs7.py:1591: Requires OpenSSL with no PKCS1 v1.5 padding support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_poly1305.py:26: Requires OpenSSL without poly1305 support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_rsa.py:1784: Does not support PKCS1v1.5. (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_rsa.py:2158: Requires FIPS (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_rsa.py:2497: Requires FIPS (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_scrypt.py:52: Supports scrypt so can't test unsupported path (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_ssh.py:388: Requires that bcrypt is missing (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_x25519.py:30: Requires OpenSSL without X25519 support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_x448.py:29: Requires OpenSSL without X448 support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [1] tests/hazmat/primitives/test_xofhash.py:29: Requires backend without XOF support (<OpenSSLBackend(version: OpenSSL 3.5.5 27 Jan 2026, FIPS: False, Legacy: True)>)
+SKIPPED [154] ../venv-tests-3.15/lib/python3.15/site-packages/_pytest/config/__init__.py:2200: no 'wycheproof_root' option found
+SKIPPED [4] tests/x509/verification/test_limbo.py:204: no 'x509_limbo_root' option found
+================ 4670 passed, 186 skipped, 1 warning in 39.56s =================

@@ -1,0 +1,276 @@
+
+$ uv venv -q --python 3.11 /home/runner/work/_temp/project/venv-release-radar-agent-3.11
+
+$ uv pip install -r requirements.txt pytest httpx
+Using Python 3.11.18 environment at: /home/runner/work/_temp/project/venv-release-radar-agent-3.11
+Resolved 100 packages in 302ms
+Downloading google-cloud-aiplatform (9.0MiB)
+Downloading google-api-python-client (16.4MiB)
+Downloading grpcio (7.1MiB)
+Downloading sqlalchemy (4.5MiB)
+Downloading aiohttp (1.8MiB)
+Downloading google-genai (1.2MiB)
+Downloading google-adk (1.7MiB)
+ Downloaded aiohttp
+ Downloaded google-adk
+ Downloaded google-genai
+ Downloaded sqlalchemy
+ Downloaded grpcio
+ Downloaded google-cloud-aiplatform
+ Downloaded google-api-python-client
+Prepared 56 packages in 321ms
+Installed 100 packages in 70ms
+ + absolufy-imports==0.3.1
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + authlib==1.10.0
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpickle==3.1.3
+ + cryptography==51.0.1
+ + distro==1.9.0
+ + docstring-parser==0.18.0
+ + fastapi==0.115.12
+ + frozenlist==1.8.0
+ + google-adk==1.9.0
+ + google-api-core==2.46.2
+ + google-api-python-client==2.204.1
+ + google-auth==2.63.7
+ + google-auth-httplib2==0.4.4
+ + google-cloud-aiplatform==2.13.0
+ + google-cloud-bigquery==3.47.2
+ + google-cloud-core==2.9.2
+ + google-cloud-resource-manager==1.19.0
+ + google-cloud-secret-manager==2.34.0
+ + google-cloud-speech==2.41.0
+ + google-cloud-storage==2.19.0
+ + google-cloud-trace==1.21.0
+ + google-crc32c==1.9.1
+ + google-genai==2.34.0
+ + google-resumable-media==2.11.1
+ + googleapis-common-protos==1.76.0
+ + graphviz==0.21
+ + grpc-google-iam-v1==0.14.6
+ + grpcio==1.86.1
+ + grpcio-status==1.86.1
+ + h11==0.16.0
+ + httpcore==1.0.9
+ + httpcore2==2.18.1
+ + httplib2==0.32.1
+ + httpx==0.29.0
+ + httpx2==2.18.1
+ + idna==3.22
+ + iniconfig==2.3.1
+ + joserfc==1.8.0
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + mcp==2.4.0
+ + mcp-types==2.4.0
+ + multidict==7.3.0
+ + opentelemetry-api==1.46.2
+ + opentelemetry-exporter-gcp-trace==1.15.0
+ + opentelemetry-exporter-http-transport==0.67b2
+ + opentelemetry-exporter-otlp-common==0.67b2
+ + opentelemetry-exporter-otlp-proto-common==1.46.2
+ + opentelemetry-exporter-otlp-proto-http==1.46.2
+ + opentelemetry-proto==1.46.2
+ + opentelemetry-resourcedetector-gcp==1.14.0
+ + opentelemetry-sdk==1.46.2
+ + opentelemetry-semantic-conventions==0.67b2
+ + packaging==26.4
+ + pluggy==1.7.0
+ + propcache==0.5.4
+ + proto-plus==1.29.0
+ + protobuf==7.37.1
+ + pyasn1==0.6.5
+ + pyasn1-modules==0.4.2
+ + pycparser==3.12
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pyjwt==2.15.1
+ + pyparsing==3.3.4
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + python-dotenv==1.2.4
+ + python-multipart==0.0.37
+ + pyyaml==6.0.5
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rpds-py==2026.9.1
+ + sniffio==1.3.1
+ + sqlalchemy==2.1.10
+ + sse-starlette==3.0.3
+ + starlette==0.46.2
+ + tenacity==9.1.4
+ + truststore==0.10.5
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + tzlocal==5.4.5
+ + uritemplate==4.2.0
+ + urllib3==2.8.1
+ + uvicorn==0.34.2
+ + watchdog==7.1.1
+ + websockets==17.4
+ + yarl==1.25.1
+
+$ uv venv -q --python 3.12 /home/runner/work/_temp/project/venv-release-radar-agent-3.12
+
+$ uv pip install -r requirements.txt pytest httpx
+Using Python 3.12.16 environment at: /home/runner/work/_temp/project/venv-release-radar-agent-3.12
+Resolved 100 packages in 61ms
+Downloading sqlalchemy (4.5MiB)
+Downloading aiohttp (1.8MiB)
+Downloading grpcio (7.0MiB)
+ Downloaded aiohttp
+ Downloaded sqlalchemy
+ Downloaded grpcio
+Prepared 9 packages in 130ms
+Installed 100 packages in 72ms
+ + absolufy-imports==0.3.1
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + authlib==1.10.0
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpickle==3.1.3
+ + cryptography==51.0.1
+ + distro==1.9.0
+ + docstring-parser==0.18.0
+ + fastapi==0.115.12
+ + frozenlist==1.8.0
+ + google-adk==1.9.0
+ + google-api-core==2.46.2
+ + google-api-python-client==2.204.1
+ + google-auth==2.63.7
+ + google-auth-httplib2==0.4.4
+ + google-cloud-aiplatform==2.13.0
+ + google-cloud-bigquery==3.47.2
+ + google-cloud-core==2.9.2
+ + google-cloud-resource-manager==1.19.0
+ + google-cloud-secret-manager==2.34.0
+ + google-cloud-speech==2.41.0
+ + google-cloud-storage==2.19.0
+ + google-cloud-trace==1.21.0
+ + google-crc32c==1.9.1
+ + google-genai==2.34.0
+ + google-resumable-media==2.11.1
+ + googleapis-common-protos==1.76.0
+ + graphviz==0.21
+ + grpc-google-iam-v1==0.14.6
+ + grpcio==1.86.1
+ + grpcio-status==1.86.1
+ + h11==0.16.0
+ + httpcore==1.0.9
+ + httpcore2==2.18.1
+ + httplib2==0.32.1
+ + httpx==0.29.0
+ + httpx2==2.18.1
+ + idna==3.22
+ + iniconfig==2.3.1
+ + joserfc==1.8.0
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + mcp==2.4.0
+ + mcp-types==2.4.0
+ + multidict==7.3.0
+ + opentelemetry-api==1.46.2
+ + opentelemetry-exporter-gcp-trace==1.15.0
+ + opentelemetry-exporter-http-transport==0.67b2
+ + opentelemetry-exporter-otlp-common==0.67b2
+ + opentelemetry-exporter-otlp-proto-common==1.46.2
+ + opentelemetry-exporter-otlp-proto-http==1.46.2
+ + opentelemetry-proto==1.46.2
+ + opentelemetry-resourcedetector-gcp==1.14.0
+ + opentelemetry-sdk==1.46.2
+ + opentelemetry-semantic-conventions==0.67b2
+ + packaging==26.4
+ + pluggy==1.7.0
+ + propcache==0.5.4
+ + proto-plus==1.29.0
+ + protobuf==7.37.1
+ + pyasn1==0.6.5
+ + pyasn1-modules==0.4.2
+ + pycparser==3.12
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pyjwt==2.15.1
+ + pyparsing==3.3.4
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + python-dotenv==1.2.4
+ + python-multipart==0.0.37
+ + pyyaml==6.0.5
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rpds-py==2026.9.1
+ + sniffio==1.3.1
+ + sqlalchemy==2.1.10
+ + sse-starlette==3.0.3
+ + starlette==0.46.2
+ + tenacity==9.1.4
+ + truststore==0.10.5
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + tzlocal==5.4.5
+ + uritemplate==4.2.0
+ + urllib3==2.8.1
+ + uvicorn==0.34.2
+ + watchdog==7.1.1
+ + websockets==17.4
+ + yarl==1.25.1
+
+$ ['/home/runner/work/_temp/project/venv-release-radar-agent-3.11/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'tests/unit']
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent
+plugins: anyio-4.16.0
+collected 33 items
+
+tests/unit/test_radar.py .........                                       [ 27%]
+tests/unit/test_ranker.py ......                                         [ 45%]
+tests/unit/test_scheduler_api.py .....                                   [ 60%]
+tests/unit/test_yanked_releases.py .............                         [100%]
+
+=============================== warnings summary ===============================
+../../../venv-release-radar-agent-3.11/lib/python3.11/site-packages/starlette/testclient.py:37
+  /home/runner/work/_temp/project/venv-release-radar-agent-3.11/lib/python3.11/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 33 passed, 1 warning in 0.44s =========================
+
+$ ['/home/runner/work/_temp/project/venv-release-radar-agent-3.12/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'tests/unit']
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code/always_on_agents/release_radar_agent
+plugins: anyio-4.16.0
+collected 33 items
+
+tests/unit/test_radar.py .........                                       [ 27%]
+tests/unit/test_ranker.py ......                                         [ 45%]
+tests/unit/test_scheduler_api.py .....                                   [ 60%]
+tests/unit/test_yanked_releases.py .............                         [100%]
+
+=============================== warnings summary ===============================
+../../../venv-release-radar-agent-3.12/lib/python3.12/site-packages/starlette/testclient.py:37
+  /home/runner/work/_temp/project/venv-release-radar-agent-3.12/lib/python3.12/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 33 passed, 1 warning in 0.84s =========================

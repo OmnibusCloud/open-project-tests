@@ -1,0 +1,907 @@
+{
+ "repository": "Shubhamsaboo/awesome-llm-apps",
+ "commit": "fa05e91024a5ed31fbb33f7395e242fde6812066",
+ "suites": [
+  {
+   "name": "always-on-hn-briefing",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "fetch",
+     "exit": 0,
+     "seconds": 1.7
+    },
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.7
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.6
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.6
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 2.2
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 2.7
+    }
+   ]
+  },
+  {
+   "name": "release-radar-agent",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.8
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 1.0
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 1.4
+    }
+   ]
+  },
+  {
+   "name": "openai-remote-mcp-bridge",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.2
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 1.8
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 2.7
+    }
+   ]
+  },
+  {
+   "name": "insurance-claim-live-agent-py",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.2
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 2.3
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 3.3
+    }
+   ]
+  },
+  {
+   "name": "earnings-call-analyst-agent",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.6
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 2.4
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 2.8
+    }
+   ]
+  },
+  {
+   "name": "ai-agent-governance",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 1.3
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 1.8
+    }
+   ]
+  },
+  {
+   "name": "ai-codebase-migration-agent",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 1.8
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 1.6
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 4.4
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 6.4
+    }
+   ]
+  },
+  {
+   "name": "mixture-of-agents",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.2
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 2.2
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 3.1
+    }
+   ]
+  },
+  {
+   "name": "ai-breakup-recovery-agent",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.9
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.8
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 0.5
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 0.6
+    }
+   ]
+  },
+  {
+   "name": "multimodal-coding-agent-team",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.2
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 0.5
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 0.6
+    }
+   ]
+  },
+  {
+   "name": "gemini-agentic-rag",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.8
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 0.5
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 0.6
+    }
+   ]
+  },
+  {
+   "name": "ai-tic-tac-toe-agent",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 1.7
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.9
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 0.5
+    }
+   ]
+  },
+  {
+   "name": "windows-use-autonomous-agent",
+   "python": "3.12",
+   "steps": [
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 0.2
+    }
+   ]
+  },
+  {
+   "name": "ai-travel-planner-backend",
+   "python": "3.12",
+   "steps": [
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 0.2
+    }
+   ]
+  },
+  {
+   "name": "ai-legal-agent-team",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 4.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 6.7
+    }
+   ]
+  },
+  {
+   "name": "ai-pr-review-agent-team",
+   "python": "3.12",
+   "steps": [
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 1.4
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.6
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 3.3
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 2.5
+    }
+   ]
+  },
+  {
+   "name": "ai-email-gtm-outreach-agent",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 4.5
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 7.0
+    }
+   ]
+  },
+  {
+   "name": "ai-financial-coach-agent",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 1.1
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 10.8
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 21.2
+    }
+   ]
+  },
+  {
+   "name": "ai-data-analysis-agent",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.7
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 4.0
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 4.7
+    }
+   ]
+  },
+  {
+   "name": "ai-competitor-intelligence-agent-team",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.2
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.2
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 1.4
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 2.0
+    }
+   ]
+  },
+  {
+   "name": "product-launch-intelligence-agent",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.3
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 4.3
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 6.1
+    }
+   ]
+  },
+  {
+   "name": "ai-life-insurance-advisor-agent",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.2
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.2
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 4.4
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 7.1
+    }
+   ]
+  },
+  {
+   "name": "agentic-typed-rag-pydanticai",
+   "python": "3.12",
+   "steps": [
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 1.0
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 4.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 3.7
+    }
+   ]
+  },
+  {
+   "name": "self-improving-agent-skills",
+   "python": "3.11",
+   "steps": [
+    {
+     "step": "python 3.11",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.11",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 2.2
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 3.3
+    }
+   ]
+  },
+  {
+   "name": "ai-deep-research-agent",
+   "python": "3.12",
+   "steps": [
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.4
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 3.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 2.9
+    }
+   ]
+  },
+  {
+   "name": "ai-knowledge-explorer",
+   "python": "3.12",
+   "steps": [
+    {
+     "step": "python 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "install on 3.12",
+     "exit": 0,
+     "seconds": 1.0
+    },
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 2.4
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 2.1
+    }
+   ]
+  }
+ ]
+}

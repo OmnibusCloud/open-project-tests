@@ -1,0 +1,601 @@
+
+$ git init -q . && git fetch -q --depth 1 https://github.com/boto/boto3 7be6b63b1e7a335a39340447c025763b2afac68d && git checkout -q FETCH_HEAD && git submodule -q update --init --depth 1
+
+$ uv venv -q --python 3.15 /home/runner/work/_temp/project/venv-tests-3.15
+
+$ uv pip install pip setuptools==71.1.0 packaging==24.1
+Using Python 3.15.3 environment at: /home/runner/work/_temp/project/venv-tests-3.15
+Resolved 3 packages in 97ms
+Downloading pip (1.9MiB)
+Downloading setuptools (2.2MiB)
+ Downloaded pip
+ Downloaded setuptools
+Prepared 3 packages in 69ms
+Installed 3 packages in 340ms
+ + packaging==24.1
+ + pip==26.3.1
+ + setuptools==71.1.0
+
+$ python -m pip install -q -r requirements.txt
+
+$ python -m pip install -q -r requirements-dev-lock.txt
+
+$ python -m pip install -q -e .
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'boto3.data.cloudformation' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'boto3.data.cloudformation' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'boto3.data.cloudformation' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'boto3.data.cloudformation' to be distributed and are
+          already explicitly excluding 'boto3.data.cloudformation' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'boto3.data.cloudwatch' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'boto3.data.cloudwatch' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'boto3.data.cloudwatch' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'boto3.data.cloudwatch' to be distributed and are
+          already explicitly excluding 'boto3.data.cloudwatch' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'boto3.data.dynamodb' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'boto3.data.dynamodb' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'boto3.data.dynamodb' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'boto3.data.dynamodb' to be distributed and are
+          already explicitly excluding 'boto3.data.dynamodb' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'boto3.data.ec2' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'boto3.data.ec2' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'boto3.data.ec2' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'boto3.data.ec2' to be distributed and are
+          already explicitly excluding 'boto3.data.ec2' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'boto3.data.glacier' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'boto3.data.glacier' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'boto3.data.glacier' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'boto3.data.glacier' to be distributed and are
+          already explicitly excluding 'boto3.data.glacier' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'boto3.data.iam' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'boto3.data.iam' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'boto3.data.iam' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'boto3.data.iam' to be distributed and are
+          already explicitly excluding 'boto3.data.iam' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'boto3.data.s3' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'boto3.data.s3' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'boto3.data.s3' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'boto3.data.s3' to be distributed and are
+          already explicitly excluding 'boto3.data.s3' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'boto3.data.sns' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'boto3.data.sns' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'boto3.data.sns' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'boto3.data.sns' to be distributed and are
+          already explicitly excluding 'boto3.data.sns' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'boto3.data.sqs' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'boto3.data.sqs' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'boto3.data.sqs' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'boto3.data.sqs' to be distributed and are
+          already explicitly excluding 'boto3.data.sqs' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/build_py.py:215: BuildBackendWarning: Package 'boto3.examples' is absent from the `packages` configuration.
+  !!
+  
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'boto3.examples' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+  
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'boto3.examples' is explicitly added
+          to the `packages` configuration field.
+  
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+  
+          You can read more about "package discovery" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+  
+          If you don't want 'boto3.examples' to be distributed and are
+          already explicitly excluding 'boto3.examples' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+  
+          You can read more about "package data files" on setuptools documentation page:
+  
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+  
+  
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+  
+  !!
+    check.warn(importable)
+  /tmp/pip-build-env-fc4ob96p/overlay/lib/python3.15/site-packages/setuptools/command/editable_wheel.py:354: BuildBackendWarning: Editable installation.
+  !!
+  
+          ********************************************************************************
+          Please be careful with folders in your working directory with the same
+          name as your package as they may take precedence during imports.
+          ********************************************************************************
+  
+  !!
+    with strategy, WheelFile(wheel_path, "w") as wheel_obj:
+
+$ ['/home/runner/work/_temp/project/venv-tests-3.15/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'unit/', 'functional/', '--no-cov']
+============================= test session starts ==============================
+platform linux -- Python 3.15.3, pytest-9.0.3, pluggy-1.5.0
+rootdir: /home/runner/work/_temp/project/code
+configfile: pyproject.toml
+plugins: cov-5.0.0
+collected 1563 items
+
+unit/docs/test_action.py ..                                              [  0%]
+unit/docs/test_attr.py ..                                                [  0%]
+unit/docs/test_client.py .                                               [  0%]
+unit/docs/test_collection.py .                                           [  0%]
+unit/docs/test_docstring.py ..............                               [  1%]
+unit/docs/test_method.py .......                                         [  1%]
+unit/docs/test_resource.py ..                                            [  1%]
+unit/docs/test_service.py .......                                        [  2%]
+unit/docs/test_subresource.py .                                          [  2%]
+unit/docs/test_utils.py ......                                           [  2%]
+unit/docs/test_waiter.py .                                               [  2%]
+unit/dynamodb/test_conditions.py ....................................... [  5%]
+........................................................................ [  9%]
+.....                                                                    [ 10%]
+unit/dynamodb/test_table.py ............                                 [ 11%]
+unit/dynamodb/test_transform.py .....................                    [ 12%]
+unit/dynamodb/test_types.py .......................................      [ 14%]
+unit/ec2/test_createtags.py ..                                           [ 14%]
+unit/ec2/test_deletetags.py .                                            [ 15%]
+unit/resources/test_action.py ............                               [ 15%]
+unit/resources/test_collection.py .....................                  [ 17%]
+unit/resources/test_collection_smoke.py ................................ [ 19%]
+.......................................................                  [ 22%]
+unit/resources/test_factory.py ........................................  [ 25%]
+unit/resources/test_model.py ...................                         [ 26%]
+unit/resources/test_params.py .................                          [ 27%]
+unit/resources/test_response.py ......................                   [ 28%]
+unit/s3/test_inject.py ......................                            [ 30%]
+unit/s3/test_transfer.py ..............................                  [ 32%]
+unit/test_boto3.py ........                                              [ 32%]
+unit/test_changelog.py s                                                 [ 32%]
+unit/test_crt.py ssssssssssssss...                                       [ 33%]
+unit/test_session.py ..............................                      [ 35%]
+unit/test_utils.py .....                                                 [ 36%]
+functional/docs/test_cloudwatch.py ..                                    [ 36%]
+functional/docs/test_dynamodb.py ...                                     [ 36%]
+functional/docs/test_ec2.py .                                            [ 36%]
+functional/docs/test_s3.py .                                             [ 36%]
+functional/docs/test_smoke.py .......................................... [ 39%]
+........................................................................ [ 43%]
+........................................................................ [ 48%]
+........................................................................ [ 53%]
+........................................................................ [ 57%]
+........................................................................ [ 62%]
+.........................................................                [ 66%]
+functional/dynamodb/test_stubber_conditions.py ..                        [ 66%]
+functional/dynamodb/test_table.py ...                                    [ 66%]
+functional/test_collection.py ..                                         [ 66%]
+functional/test_crt.py ss.ssssssss                                       [ 67%]
+functional/test_dynamodb.py ..                                           [ 67%]
+functional/test_ec2.py ...                                               [ 67%]
+functional/test_resource.py ...                                          [ 67%]
+functional/test_s3.py .......................                            [ 69%]
+functional/test_session.py ....                                          [ 69%]
+functional/test_smoke.py ............................................... [ 72%]
+........................................................................ [ 77%]
+........................................................................ [ 81%]
+........................................................................ [ 86%]
+........................................................................ [ 90%]
+........................................................................ [ 95%]
+......................................................................   [ 99%]
+functional/test_utils.py .                                               [100%]
+
+=============================== warnings summary ===============================
+tests/functional/docs/test_smoke.py::test_documentation[dynamodbstreams]
+  /home/runner/work/_temp/project/venv-tests-3.15/lib/python3.15/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname PDT identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+    warnings.warn("tzname {tzname} identified but not understood.  "
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========== 1538 passed, 25 skipped, 1 warning in 610.06s (0:10:10) ============
+
+$ ['/home/runner/work/_temp/project/venv-tests-3.15/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'unit/', 'functional/', '--no-cov']
+============================= test session starts ==============================
+platform linux -- Python 3.15.3, pytest-9.0.3, pluggy-1.5.0
+rootdir: /home/runner/work/_temp/project/code
+configfile: pyproject.toml
+plugins: cov-5.0.0
+collected 1563 items
+
+unit/docs/test_action.py ..                                              [  0%]
+unit/docs/test_attr.py ..                                                [  0%]
+unit/docs/test_client.py .                                               [  0%]
+unit/docs/test_collection.py .                                           [  0%]
+unit/docs/test_docstring.py ..............                               [  1%]
+unit/docs/test_method.py .......                                         [  1%]
+unit/docs/test_resource.py ..                                            [  1%]
+unit/docs/test_service.py .......                                        [  2%]
+unit/docs/test_subresource.py .                                          [  2%]
+unit/docs/test_utils.py ......                                           [  2%]
+unit/docs/test_waiter.py .                                               [  2%]
+unit/dynamodb/test_conditions.py ....................................... [  5%]
+........................................................................ [  9%]
+.....                                                                    [ 10%]
+unit/dynamodb/test_table.py ............                                 [ 11%]
+unit/dynamodb/test_transform.py .....................                    [ 12%]
+unit/dynamodb/test_types.py .......................................      [ 14%]
+unit/ec2/test_createtags.py ..                                           [ 14%]
+unit/ec2/test_deletetags.py .                                            [ 15%]
+unit/resources/test_action.py ............                               [ 15%]
+unit/resources/test_collection.py .....................                  [ 17%]
+unit/resources/test_collection_smoke.py ................................ [ 19%]
+.......................................................                  [ 22%]
+unit/resources/test_factory.py ........................................  [ 25%]
+unit/resources/test_model.py ...................                         [ 26%]
+unit/resources/test_params.py .................                          [ 27%]
+unit/resources/test_response.py ......................                   [ 28%]
+unit/s3/test_inject.py ......................                            [ 30%]
+unit/s3/test_transfer.py ..............................                  [ 32%]
+unit/test_boto3.py ........                                              [ 32%]
+unit/test_changelog.py s                                                 [ 32%]
+unit/test_crt.py ssssssssssssss...                                       [ 33%]
+unit/test_session.py ..............................                      [ 35%]
+unit/test_utils.py .....                                                 [ 36%]
+functional/docs/test_cloudwatch.py ..                                    [ 36%]
+functional/docs/test_dynamodb.py ...                                     [ 36%]
+functional/docs/test_ec2.py .                                            [ 36%]
+functional/docs/test_s3.py .                                             [ 36%]
+functional/docs/test_smoke.py .......................................... [ 39%]
+........................................................................ [ 43%]
+........................................................................ [ 48%]
+........................................................................ [ 53%]
+........................................................................ [ 57%]
+........................................................................ [ 62%]
+.........................................................                [ 66%]
+functional/dynamodb/test_stubber_conditions.py ..                        [ 66%]
+functional/dynamodb/test_table.py ...                                    [ 66%]
+functional/test_collection.py ..                                         [ 66%]
+functional/test_crt.py ss.ssssssss                                       [ 67%]
+functional/test_dynamodb.py ..                                           [ 67%]
+functional/test_ec2.py ...                                               [ 67%]
+functional/test_resource.py ...                                          [ 67%]
+functional/test_s3.py .......................                            [ 69%]
+functional/test_session.py ....                                          [ 69%]
+functional/test_smoke.py ............................................... [ 72%]
+........................................................................ [ 77%]
+........................................................................ [ 81%]
+........................................................................ [ 86%]
+........................................................................ [ 90%]
+........................................................................ [ 95%]
+......................................................................   [ 99%]
+functional/test_utils.py .                                               [100%]
+
+=============================== warnings summary ===============================
+tests/functional/docs/test_smoke.py::test_documentation[dynamodbstreams]
+  /home/runner/work/_temp/project/venv-tests-3.15/lib/python3.15/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname PDT identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+    warnings.warn("tzname {tzname} identified but not understood.  "
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========== 1538 passed, 25 skipped, 1 warning in 628.15s (0:10:28) ============

@@ -1,0 +1,1378 @@
+
+$ git init -q . && git fetch -q --depth 1 https://github.com/urllib3/urllib3 2cb4be9effbdb919d95b20b7142d71826f5d103b && git checkout -q FETCH_HEAD && git submodule -q update --init --depth 1
+
+$ uv venv -q --python 3.15 /home/runner/work/_temp/project/venv-tests-3.15
+
+$ uv pip install --group dev -e .[brotli,h2,socks,zstd]
+Using Python 3.15.3 environment at: /home/runner/work/_temp/project/venv-tests-3.15
+   Updating https://github.com/urllib3/hypercorn (urllib3-changes)
+    Updated https://github.com/urllib3/hypercorn (851cf5998398310f9e2912938924f753e9bed6b4)
+Resolved 60 packages in 1.48s
+   Building urllib3 @ file:///home/runner/work/_temp/project/code
+   Building hypercorn @ git+https://github.com/urllib3/hypercorn@851cf5998398310f9e2912938924f753e9bed6b4
+Downloading cryptography (4.9MiB)
+Downloading pygments (1.2MiB)
+Downloading memray (10.9MiB)
+Downloading brotli (1.4MiB)
+ Downloaded pygments
+ Downloaded brotli
+ Downloaded cryptography
+      Built urllib3 @ file:///home/runner/work/_temp/project/code
+ Downloaded memray
+      Built hypercorn @ git+https://github.com/urllib3/hypercorn@851cf5998398310f9e2912938924f753e9bed6b4
+Prepared 58 packages in 287ms
+Installed 60 packages in 19ms
+ + aiofiles==25.1.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + blinker==1.9.0
+ + brotli==1.2.1
+ + build==1.6.1
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + click==8.5.1
+ + coverage==7.18.0
+ + cryptography==51.0.1
+ + exceptiongroup==1.3.2
+ + execnet==2.1.2
+ + flask==3.1.3
+ + h11==0.16.0
+ + h2==4.4.1
+ + hpack==4.2.0
+ + httpcore==1.0.9
+ + httpx==0.29.0
+ + hypercorn==0.15.0 (from git+https://github.com/urllib3/hypercorn@851cf5998398310f9e2912938924f753e9bed6b4)
+ + hyperframe==6.2.1
+ + idna==3.22
+ + iniconfig==2.3.1
+ + itsdangerous==2.2.0
+ + jinja2==3.1.6
+ + linkify-it-py==2.2.3
+ + markdown-it-py==4.4.0
+ + markupsafe==3.0.4
+ + mdit-py-plugins==0.8.0
+ + mdurl==0.1.2
+ + memray==1.21.0
+ + outcome==1.3.0.post0
+ + packaging==26.4
+ + platformdirs==4.16.0
+ + pluggy==1.7.0
+ + priority==2.0.0
+ + pycparser==3.12
+ + pygments==2.21.0
+ + pyopenssl==26.5.1
+ + pyproject-hooks==1.3.3
+ + pysocks==1.7.1
+ + pytest==9.2.0
+ + pytest-cov==7.1.0
+ + pytest-memray==1.11.0
+ + pytest-socket==0.8.1
+ + pytest-timeout==2.4.0
+ + pytest-xdist==3.9.0
+ + quart==0.23.1
+ + quart-trio==0.13.0
+ + rich==15.0.0
+ + sniffio==1.3.1
+ + sortedcontainers==2.4.0
+ + textual==8.2.8
+ + towncrier==26.9.0
+ + trio==0.35.0
+ + trustme==1.2.1
+ + typing-extensions==4.16.0
+ + urllib3==0.1.dev1 (from file:///home/runner/work/_temp/project/code)
+ + werkzeug==3.1.9
+ + wsproto==1.3.2
+
+$ ['/home/runner/work/_temp/project/venv-tests-3.15/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'test/', '-n0', '--no-cov']
+============================= test session starts ==============================
+platform linux -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code
+configfile: pyproject.toml
+plugins: anyio-4.16.0, socket-0.8.1, cov-7.1.0, xdist-3.9.0, platformdirs-4.16.0, memray-1.11.0, timeout-2.4.0
+collected 3050 items / 1 skipped
+
+test/contrib/test_pyopenssl.py ......................................... [  1%]
+........................................ssssssssssssssssssssssssssssssss [  3%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [  6%]
+ssssssssssssssssssssssss...............................................s [  8%]
+s......xs................................................s.....ss......x [ 10%]
+s....s...............................sssss......................         [ 12%]
+test/contrib/test_pyopenssl_dependencies.py ..                           [ 12%]
+test/contrib/test_socks.py .....................                         [ 13%]
+test/test_collections.py ............................................... [ 15%]
+...                                                                      [ 15%]
+test/test_compatibility.py ..                                            [ 15%]
+test/test_connection.py ................................................ [ 16%]
+........................................................................ [ 19%]
+........................................................................ [ 21%]
+........................................................................ [ 24%]
+...............................                                          [ 25%]
+test/test_connectionpool.py ............................................ [ 26%]
+........................................................................ [ 28%]
+............................                                             [ 29%]
+test/test_exceptions.py ....................                             [ 30%]
+test/test_fields.py ....................                                 [ 31%]
+test/test_filepost.py .........                                          [ 31%]
+test/test_http2_connection.py ...................                        [ 31%]
+test/test_http2_probe.py .                                               [ 32%]
+test/test_no_ssl.py ..                                                   [ 32%]
+test/test_poolmanager.py ...........................................     [ 33%]
+test/test_proxymanager.py .............................................. [ 34%]
+..............                                                           [ 35%]
+test/test_queue_monkeypatch.py .                                         [ 35%]
+test/test_response.py .................................................. [ 37%]
+........................................................................ [ 39%]
+........................................................................ [ 41%]
+......................................................................   [ 44%]
+test/test_retry.py ..................................................... [ 45%]
+......................                                                   [ 46%]
+test/test_ssl.py ....................................................... [ 48%]
+.                                                                        [ 48%]
+test/test_ssltransport.py ..................                             [ 49%]
+test/test_util.py ...................................................... [ 50%]
+........................................................................ [ 53%]
+........................................................................ [ 55%]
+........................................................................ [ 57%]
+........................................................................ [ 60%]
+........................................................................ [ 62%]
+........................................................................ [ 64%]
+......sss...sss......................................................... [ 67%]
+...........................................                              [ 68%]
+test/test_wait.py .............                                          [ 69%]
+test/with_dummyserver/test_chunked_transfer.py .......................   [ 69%]
+test/with_dummyserver/test_connection.py ..............................  [ 70%]
+test/with_dummyserver/test_connectionpool.py ........................... [ 71%]
+........................................................................ [ 74%]
+........................................................................ [ 76%]
+.................................................................        [ 78%]
+test/with_dummyserver/test_https.py ssssssssssssssssssssssssssssssssssss [ 79%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 82%]
+ssssssssssssssssssss.................................................... [ 84%]
+...xs................................................s.............xs... [ 86%]
+.s.....EEEEEEEEEE.E.....                                                 [ 87%]
+test/with_dummyserver/test_no_ssl.py ..                                  [ 87%]
+test/with_dummyserver/test_poolmanager.py .............................. [ 88%]
+........................................................................ [ 91%]
+............................                                             [ 92%]
+test/with_dummyserver/test_proxy_poolmanager.py ........................ [ 92%]
+.......................................EEE............EEE............... [ 95%]
+                                                                         [ 95%]
+test/with_dummyserver/test_socketlevel.py .............................. [ 96%]
+.........................................sssss.......................... [ 98%]
+....................s.s.s.....................                           [100%]
+
+==================================== ERRORS ====================================
+_ ERROR at setup of TestHTTPS_Hostname.test_common_name_without_san_fails[localhost] _
+
+loopback_host = 'localhost'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01b171270>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_common_name_without_san_fails[127.0.0.1] _
+
+loopback_host = '127.0.0.1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01b1cbe80>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_common_name_without_san_fails[::1] _
+
+loopback_host = '::1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01b1cb7f0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_common_name_without_san_with_different_common_name _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server_with_different_common_name(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name="example.com")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:158: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01b148c80>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[localhost-True] _
+
+loopback_host = 'localhost'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01b235860>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[localhost-False] _
+
+loopback_host = 'localhost'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01b171270>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[127.0.0.1-True] _
+
+loopback_host = '127.0.0.1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01b099810>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[127.0.0.1-False] _
+
+loopback_host = '127.0.0.1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01afc0ff0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[::1-True] _
+
+loopback_host = '::1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01afc25d0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[::1-False] _
+
+loopback_host = '::1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01afc2a30>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_____ ERROR at setup of TestHTTPS_Hostname.test_assert_hostname_invalid_cn _____
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server_with_different_common_name(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name="example.com")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:158: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01afc3700>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_assert_fingerprint_md5 _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01d54c500>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_assert_fingerprint_md5_non_matching[False] _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01af81680>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_assert_fingerprint_md5_non_matching[True] _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01d5bf9d0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+__ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_no_san[http] __
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01afd72a0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_no_san[https] __
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01afd64e0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_no_san_hostname_checks_common_name _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fa022a2b230>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fa01ae15a90>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+=============================== warnings summary ===============================
+test/contrib/test_pyopenssl.py: 15 warnings
+test/with_dummyserver/test_socketlevel.py: 18 warnings
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_socketlevel.py:241: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    context = ssl.SSLContext(ssl_version)
+
+test/contrib/test_socks.py: 19 warnings
+  /home/runner/work/_temp/project/code/dummyserver/socketserver.py:125: NoIPv6Warning: No IPv6 support. Falling back to IPv4.
+    warnings.warn("No IPv6 support. Falling back to IPv4.", NoIPv6Warning)
+
+test/contrib/test_socks.py::TestSOCKSWithTLS::test_basic_request
+  /home/runner/work/_temp/project/code/test/contrib/test_socks.py:817: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    context = better_ssl.SSLContext(ssl.PROTOCOL_SSLv23)  # type: ignore[misc]
+
+test/with_dummyserver/test_connectionpool.py::TestConnectionPool::test_source_address[http]
+test/with_dummyserver/test_connectionpool.py::TestConnectionPool::test_source_address[https]
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_connectionpool.py:883: NoIPv6Warning: No IPv6 support: skipping.
+    warnings.warn("No IPv6 support: skipping.", NoIPv6Warning)
+
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_client_cert_with_string_password
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_client_cert_with_bytes_password
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_socketlevel.py:449: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    ssl_context = ssl_.SSLContext(ssl_.PROTOCOL_SSLv23)
+
+test/with_dummyserver/test_socketlevel.py: 10 warnings
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_socketlevel.py:476: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    context = ssl_.SSLContext(ssl_.PROTOCOL_SSLv23)
+
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_load_keyfile_with_invalid_password[0]
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_load_keyfile_with_invalid_password[1]
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_load_keyfile_with_invalid_password[letmei0]
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_load_keyfile_with_invalid_password[letmei1]
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_socketlevel.py:489: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    context = ssl_.SSLContext(ssl_.PROTOCOL_SSLv23)
+
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_load_invalid_cert_file
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_socketlevel.py:499: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    context = ssl_.SSLContext(ssl_.PROTOCOL_SSLv23)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_common_name_without_san_fails[localhost] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_common_name_without_san_fails[127.0.0.1] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_common_name_without_san_fails[::1] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_common_name_without_san_with_different_common_name - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[localhost-True] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[localhost-False] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[127.0.0.1-True] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[127.0.0.1-False] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[::1-True] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[::1-False] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_assert_hostname_invalid_cn - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_assert_fingerprint_md5 - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_assert_fingerprint_md5_non_matching[False] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_assert_fingerprint_md5_non_matching[True] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_no_san[http] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_no_san[https] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_no_san_hostname_checks_common_name - ValueError: general_names must be a non-empty list
+==== 2742 passed, 288 skipped, 4 xfailed, 72 warnings, 17 errors in 52.53s =====
+
+$ ['/home/runner/work/_temp/project/venv-tests-3.15/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'test/', '-n0', '--no-cov']
+============================= test session starts ==============================
+platform linux -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code
+configfile: pyproject.toml
+plugins: anyio-4.16.0, socket-0.8.1, cov-7.1.0, xdist-3.9.0, platformdirs-4.16.0, memray-1.11.0, timeout-2.4.0
+collected 3050 items / 1 skipped
+
+test/contrib/test_pyopenssl.py ......................................... [  1%]
+........................................ssssssssssssssssssssssssssssssss [  3%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [  6%]
+ssssssssssssssssssssssss...............................................s [  8%]
+s......xs................................................s.....ss......x [ 10%]
+s....s...............................sssss......................         [ 12%]
+test/contrib/test_pyopenssl_dependencies.py ..                           [ 12%]
+test/contrib/test_socks.py .....................                         [ 13%]
+test/test_collections.py ............................................... [ 15%]
+...                                                                      [ 15%]
+test/test_compatibility.py ..                                            [ 15%]
+test/test_connection.py ................................................ [ 16%]
+........................................................................ [ 19%]
+........................................................................ [ 21%]
+........................................................................ [ 24%]
+...............................                                          [ 25%]
+test/test_connectionpool.py ............................................ [ 26%]
+........................................................................ [ 28%]
+............................                                             [ 29%]
+test/test_exceptions.py ....................                             [ 30%]
+test/test_fields.py ....................                                 [ 31%]
+test/test_filepost.py .........                                          [ 31%]
+test/test_http2_connection.py ...................                        [ 31%]
+test/test_http2_probe.py .                                               [ 32%]
+test/test_no_ssl.py ..                                                   [ 32%]
+test/test_poolmanager.py ...........................................     [ 33%]
+test/test_proxymanager.py .............................................. [ 34%]
+..............                                                           [ 35%]
+test/test_queue_monkeypatch.py .                                         [ 35%]
+test/test_response.py .................................................. [ 37%]
+........................................................................ [ 39%]
+........................................................................ [ 41%]
+......................................................................   [ 44%]
+test/test_retry.py ..................................................... [ 45%]
+......................                                                   [ 46%]
+test/test_ssl.py ....................................................... [ 48%]
+.                                                                        [ 48%]
+test/test_ssltransport.py ..................                             [ 49%]
+test/test_util.py ...................................................... [ 50%]
+........................................................................ [ 53%]
+........................................................................ [ 55%]
+........................................................................ [ 57%]
+........................................................................ [ 60%]
+........................................................................ [ 62%]
+........................................................................ [ 64%]
+......sss...sss......................................................... [ 67%]
+...........................................                              [ 68%]
+test/test_wait.py .............                                          [ 69%]
+test/with_dummyserver/test_chunked_transfer.py .......................   [ 69%]
+test/with_dummyserver/test_connection.py ..............................  [ 70%]
+test/with_dummyserver/test_connectionpool.py ........................... [ 71%]
+........................................................................ [ 74%]
+........................................................................ [ 76%]
+.................................................................        [ 78%]
+test/with_dummyserver/test_https.py ssssssssssssssssssssssssssssssssssss [ 79%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 82%]
+ssssssssssssssssssss.................................................... [ 84%]
+...xs................................................s.............xs... [ 86%]
+.s.....EEEEEEEEEE.E.....                                                 [ 87%]
+test/with_dummyserver/test_no_ssl.py ..                                  [ 87%]
+test/with_dummyserver/test_poolmanager.py .............................. [ 88%]
+........................................................................ [ 91%]
+............................                                             [ 92%]
+test/with_dummyserver/test_proxy_poolmanager.py ........................ [ 92%]
+.......................................EEE............EEE............... [ 95%]
+                                                                         [ 95%]
+test/with_dummyserver/test_socketlevel.py .............................. [ 96%]
+.........................................sssss.......................... [ 98%]
+....................s.s.s.....................                           [100%]
+
+==================================== ERRORS ====================================
+_ ERROR at setup of TestHTTPS_Hostname.test_common_name_without_san_fails[localhost] _
+
+loopback_host = 'localhost'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59a0eca50>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_common_name_without_san_fails[127.0.0.1] _
+
+loopback_host = '127.0.0.1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd599884b90>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_common_name_without_san_fails[::1] _
+
+loopback_host = '::1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd5999992c0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_common_name_without_san_with_different_common_name _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server_with_different_common_name(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name="example.com")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:158: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59999b0c0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[localhost-True] _
+
+loopback_host = 'localhost'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd599884b90>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[localhost-False] _
+
+loopback_host = 'localhost'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd599999900>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[127.0.0.1-True] _
+
+loopback_host = '127.0.0.1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59999ad00>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[127.0.0.1-False] _
+
+loopback_host = '127.0.0.1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd599998320>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[::1-True] _
+
+loopback_host = '::1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59999b2f0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPS_Hostname.test_hostname_checks_common_name_respected[::1-False] _
+
+loopback_host = '::1'
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server(
+        loopback_host: str, tmp_path_factory: pytest.TempPathFactory
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name=loopback_host)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59999a030>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_____ ERROR at setup of TestHTTPS_Hostname.test_assert_hostname_invalid_cn _____
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture()
+    def no_san_server_with_different_common_name(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[ServerConfig]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+>       server_cert = ca.issue_cert(common_name="example.com")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:158: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59999b4d0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_assert_fingerprint_md5 _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59cacb160>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_assert_fingerprint_md5_non_matching[False] _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59c89b480>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_assert_fingerprint_md5_non_matching[True] _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59984a3f0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+__ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_no_san[http] __
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59c810870>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_no_san[https] __
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59c723e80>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+_ ERROR at setup of TestHTTPSProxyVerification.test_https_proxy_no_san_hostname_checks_common_name _
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x7fd5a1a06780>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-1'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture
+    def no_san_proxy_with_server(
+        tmp_path_factory: pytest.TempPathFactory,
+    ) -> typing.Generator[tuple[ServerConfig, ServerConfig]]:
+        tmpdir = tmp_path_factory.mktemp("certs")
+        ca = trustme.CA()
+        # only common name, no subject alternative names
+>       proxy_cert = ca.issue_cert(common_name="localhost")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/conftest.py:186: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../venv-tests-3.15/lib/python3.15/site-packages/trustme/__init__.py:412: in issue_cert
+    x509.SubjectAlternativeName(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'SubjectAlternativeName' object has no attribute '_general_names'") raised in repr()] SubjectAlternativeName object at 0x7fd59c723ed0>
+general_names = []
+
+    def __init__(self, general_names: Iterable[GeneralName]) -> None:
+        general_names = list(general_names)
+        if not general_names:
+>           raise ValueError("general_names must be a non-empty list")
+E           ValueError: general_names must be a non-empty list
+
+../venv-tests-3.15/lib/python3.15/site-packages/cryptography/x509/extensions.py:1674: ValueError
+=============================== warnings summary ===============================
+test/contrib/test_pyopenssl.py: 15 warnings
+test/with_dummyserver/test_socketlevel.py: 18 warnings
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_socketlevel.py:241: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    context = ssl.SSLContext(ssl_version)
+
+test/contrib/test_socks.py: 19 warnings
+  /home/runner/work/_temp/project/code/dummyserver/socketserver.py:125: NoIPv6Warning: No IPv6 support. Falling back to IPv4.
+    warnings.warn("No IPv6 support. Falling back to IPv4.", NoIPv6Warning)
+
+test/contrib/test_socks.py::TestSOCKSWithTLS::test_basic_request
+  /home/runner/work/_temp/project/code/test/contrib/test_socks.py:817: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    context = better_ssl.SSLContext(ssl.PROTOCOL_SSLv23)  # type: ignore[misc]
+
+test/with_dummyserver/test_connectionpool.py::TestConnectionPool::test_source_address[http]
+test/with_dummyserver/test_connectionpool.py::TestConnectionPool::test_source_address[https]
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_connectionpool.py:883: NoIPv6Warning: No IPv6 support: skipping.
+    warnings.warn("No IPv6 support: skipping.", NoIPv6Warning)
+
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_client_cert_with_string_password
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_client_cert_with_bytes_password
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_socketlevel.py:449: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    ssl_context = ssl_.SSLContext(ssl_.PROTOCOL_SSLv23)
+
+test/with_dummyserver/test_socketlevel.py: 10 warnings
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_socketlevel.py:476: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    context = ssl_.SSLContext(ssl_.PROTOCOL_SSLv23)
+
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_load_keyfile_with_invalid_password[0]
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_load_keyfile_with_invalid_password[1]
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_load_keyfile_with_invalid_password[letmei0]
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_load_keyfile_with_invalid_password[letmei1]
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_socketlevel.py:489: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    context = ssl_.SSLContext(ssl_.PROTOCOL_SSLv23)
+
+test/with_dummyserver/test_socketlevel.py::TestClientCerts::test_load_invalid_cert_file
+  /home/runner/work/_temp/project/code/test/with_dummyserver/test_socketlevel.py:499: DeprecationWarning: ssl.PROTOCOL_TLS is deprecated
+    context = ssl_.SSLContext(ssl_.PROTOCOL_SSLv23)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_common_name_without_san_fails[localhost] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_common_name_without_san_fails[127.0.0.1] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_common_name_without_san_fails[::1] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_common_name_without_san_with_different_common_name - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[localhost-True] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[localhost-False] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[127.0.0.1-True] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[127.0.0.1-False] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[::1-True] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_hostname_checks_common_name_respected[::1-False] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_https.py::TestHTTPS_Hostname::test_assert_hostname_invalid_cn - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_assert_fingerprint_md5 - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_assert_fingerprint_md5_non_matching[False] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_assert_fingerprint_md5_non_matching[True] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_no_san[http] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_no_san[https] - ValueError: general_names must be a non-empty list
+ERROR test/with_dummyserver/test_proxy_poolmanager.py::TestHTTPSProxyVerification::test_https_proxy_no_san_hostname_checks_common_name - ValueError: general_names must be a non-empty list
+==== 2742 passed, 288 skipped, 4 xfailed, 72 warnings, 17 errors in 59.81s =====

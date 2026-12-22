@@ -1,0 +1,278 @@
+
+$ uv venv -q --python 3.11 /home/runner/work/_temp/project/venv-gemini-agentic-rag-3.11
+
+$ uv pip install -r requirements.txt pytest
+Using Python 3.11.18 environment at: /home/runner/work/_temp/project/venv-gemini-agentic-rag-3.11
+Resolved 113 packages in 265ms
+Downloading langchain-community (2.4MiB)
+Downloading numpy (17.4MiB)
+Downloading pillow (6.3MiB)
+Downloading grpcio-tools (2.4MiB)
+Downloading streamlit (8.7MiB)
+ Downloaded grpcio-tools
+ Downloaded langchain-community
+ Downloaded streamlit
+ Downloaded pillow
+ Downloaded numpy
+Prepared 23 packages in 234ms
+Installed 113 packages in 200ms
+ + agno==3.3.5
+ + agnoctl==0.2.1
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + altair==5.5.0
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + beautifulsoup4==4.15.0
+ + blinker==1.9.0
+ + cachetools==5.5.2
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cryptography==51.0.1
+ + dataclasses-json==0.6.7
+ + distro==1.9.0
+ + docstring-parser==0.18.0
+ + exa-py==2.31.0
+ + frozenlist==1.8.0
+ + gitdb==4.0.12
+ + gitpython==3.2.1
+ + google-auth==2.63.7
+ + google-genai==3.12.0
+ + grpcio==1.86.1
+ + grpcio-tools==1.71.2
+ + h11==0.16.0
+ + h2==4.4.1
+ + hpack==4.2.0
+ + httpcore==1.0.9
+ + httpcore2==2.18.1
+ + httpx==0.29.0
+ + httpx-sse==0.4.3
+ + httpx2==2.18.1
+ + hyperframe==6.2.1
+ + idna==3.22
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + jiter==0.21.0
+ + jsonpatch==1.49
+ + jsonpointer==3.12
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + langchain==0.3.25
+ + langchain-community==0.3.13
+ + langchain-core==0.3.63
+ + langchain-qdrant==0.2.0
+ + langchain-text-splitters==0.3.8
+ + langsmith==0.2.11
+ + markdown-it-py==4.4.0
+ + markupsafe==3.0.4
+ + marshmallow==3.26.2
+ + mdurl==0.1.2
+ + multidict==7.3.0
+ + mypy-extensions==1.2.0
+ + narwhals==2.31.0
+ + numpy==1.26.4
+ + openai==3.74.1
+ + orjson==3.13.0
+ + packaging==24.2
+ + pandas==2.3.3
+ + pillow==11.3.0
+ + pluggy==1.7.0
+ + portalocker==2.10.1
+ + prompt-toolkit==3.0.53
+ + propcache==0.5.4
+ + protobuf==5.29.6
+ + pyarrow==27.0.0
+ + pyasn1==0.6.5
+ + pyasn1-modules==0.4.2
+ + pycparser==3.12
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pydantic-settings==2.16.4
+ + pydeck==0.9.4
+ + pygments==2.21.0
+ + pypdf==7.4.2
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + python-dotenv==1.2.4
+ + pytz==2026.6
+ + pyyaml==6.0.5
+ + qdrant-client==1.12.1
+ + questionary==2.1.1
+ + referencing==0.37.0
+ + requests==2.34.2
+ + requests-toolbelt==1.0.0
+ + rich==13.9.4
+ + rpds-py==2026.9.1
+ + setuptools==84.2.1
+ + shellingham==1.5.4
+ + smmap==5.0.3
+ + sniffio==1.3.1
+ + soupsieve==4.1.6
+ + sqlalchemy==2.1.10
+ + streamlit==1.41.1
+ + tenacity==9.1.4
+ + toml==0.10.2
+ + tornado==6.6.2
+ + truststore==0.10.5
+ + typer==0.29.5
+ + typing-extensions==4.16.0
+ + typing-inspect==0.9.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.1
+ + watchdog==6.0.0
+ + wcwidth==0.9.6
+ + websockets==17.4
+ + yarl==1.25.1
+
+$ uv venv -q --python 3.12 /home/runner/work/_temp/project/venv-gemini-agentic-rag-3.12
+
+$ uv pip install -r requirements.txt pytest
+Using Python 3.12.16 environment at: /home/runner/work/_temp/project/venv-gemini-agentic-rag-3.12
+Resolved 113 packages in 99ms
+Downloading pillow (6.3MiB)
+Downloading grpcio-tools (2.4MiB)
+ Downloaded grpcio-tools
+ Downloaded pillow
+Prepared 3 packages in 60ms
+Installed 113 packages in 104ms
+ + agno==3.3.5
+ + agnoctl==0.2.1
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + altair==5.5.0
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + beautifulsoup4==4.15.0
+ + blinker==1.9.0
+ + cachetools==5.5.2
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cryptography==51.0.1
+ + dataclasses-json==0.6.7
+ + distro==1.9.0
+ + docstring-parser==0.18.0
+ + exa-py==2.31.0
+ + frozenlist==1.8.0
+ + gitdb==4.0.12
+ + gitpython==3.2.1
+ + google-auth==2.63.7
+ + google-genai==3.12.0
+ + grpcio==1.86.1
+ + grpcio-tools==1.71.2
+ + h11==0.16.0
+ + h2==4.4.1
+ + hpack==4.2.0
+ + httpcore==1.0.9
+ + httpcore2==2.18.1
+ + httpx==0.29.0
+ + httpx-sse==0.4.3
+ + httpx2==2.18.1
+ + hyperframe==6.2.1
+ + idna==3.22
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + jiter==0.21.0
+ + jsonpatch==1.49
+ + jsonpointer==3.12
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + langchain==0.3.25
+ + langchain-community==0.3.13
+ + langchain-core==0.3.63
+ + langchain-qdrant==0.2.0
+ + langchain-text-splitters==0.3.8
+ + langsmith==0.2.11
+ + markdown-it-py==4.4.0
+ + markupsafe==3.0.4
+ + marshmallow==3.26.2
+ + mdurl==0.1.2
+ + multidict==7.3.0
+ + mypy-extensions==1.2.0
+ + narwhals==2.31.0
+ + numpy==2.5.5
+ + openai==3.74.1
+ + orjson==3.13.0
+ + packaging==24.2
+ + pandas==2.3.3
+ + pillow==11.3.0
+ + pluggy==1.7.0
+ + portalocker==2.10.1
+ + prompt-toolkit==3.0.53
+ + propcache==0.5.4
+ + protobuf==5.29.6
+ + pyarrow==27.0.0
+ + pyasn1==0.6.5
+ + pyasn1-modules==0.4.2
+ + pycparser==3.12
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pydantic-settings==2.16.4
+ + pydeck==0.9.4
+ + pygments==2.21.0
+ + pypdf==7.4.2
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + python-dotenv==1.2.4
+ + pytz==2026.6
+ + pyyaml==6.0.5
+ + qdrant-client==1.12.1
+ + questionary==2.1.1
+ + referencing==0.37.0
+ + requests==2.34.2
+ + requests-toolbelt==1.0.0
+ + rich==13.9.4
+ + rpds-py==2026.9.1
+ + setuptools==84.2.1
+ + shellingham==1.5.4
+ + smmap==5.0.3
+ + sniffio==1.3.1
+ + soupsieve==4.1.6
+ + sqlalchemy==2.1.10
+ + streamlit==1.41.1
+ + tenacity==9.1.4
+ + toml==0.10.2
+ + tornado==6.6.2
+ + truststore==0.10.5
+ + typer==0.29.5
+ + typing-extensions==4.16.0
+ + typing-inspect==0.9.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.1
+ + watchdog==6.0.0
+ + wcwidth==0.9.6
+ + websockets==17.4
+ + yarl==1.25.1
+
+$ ['/home/runner/work/_temp/project/venv-gemini-agentic-rag-3.11/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'test_gemini_model.py']
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code/rag_tutorials/gemini_agentic_rag
+plugins: anyio-4.16.0
+collected 4 items
+
+test_gemini_model.py ....                                                [100%]
+
+============================== 4 passed in 0.01s ===============================
+
+$ ['/home/runner/work/_temp/project/venv-gemini-agentic-rag-3.12/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'test_gemini_model.py']
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code/rag_tutorials/gemini_agentic_rag
+plugins: anyio-4.16.0
+collected 4 items
+
+test_gemini_model.py ....                                                [100%]
+
+============================== 4 passed in 0.06s ===============================

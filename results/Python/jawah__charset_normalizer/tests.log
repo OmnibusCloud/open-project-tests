@@ -1,0 +1,93 @@
+
+$ git init -q . && git fetch -q --depth 1 https://github.com/jawah/charset_normalizer 0b45fe26ec06006533c4b038fe239a01957e9d71 && git checkout -q FETCH_HEAD && git submodule -q update --init --depth 1
+
+$ uv venv -q --python 3.15 /home/runner/work/_temp/project/venv-tests-3.15
+
+$ uv pip install --require-hashes -r dev-requirements.txt
+Using Python 3.15.3 environment at: /home/runner/work/_temp/project/venv-tests-3.15
+Resolved 6 packages in 139ms
+Downloading pygments (1.2MiB)
+ Downloaded pygments
+Prepared 6 packages in 84ms
+Installed 6 packages in 4ms
+ + coverage==7.17.4
+ + iniconfig==2.3.1
+ + packaging==26.3
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==9.0.3
+
+$ uv pip install --no-deps -e .
+Using Python 3.15.3 environment at: /home/runner/work/_temp/project/venv-tests-3.15
+Resolved 1 package in 1.80s
+   Building charset-normalizer @ file:///home/runner/work/_temp/project/code
+      Built charset-normalizer @ file:///home/runner/work/_temp/project/code
+Prepared 1 package in 151ms
+Installed 1 package in 1ms
+ + charset-normalizer==3.5.3 (from file:///home/runner/work/_temp/project/code)
+
+$ ['/home/runner/work/_temp/project/venv-tests-3.15/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'tests/']
+============================= test session starts ==============================
+platform linux -- Python 3.15.3, pytest-9.0.3, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code
+configfile: pyproject.toml
+collected 707 items
+
+tests/test_base_detection.py ........................................... [  6%]
+............                                                             [  7%]
+tests/test_cli.py ............................                           [ 11%]
+tests/test_cli_json.py .............                                     [ 13%]
+tests/test_coherence_detection.py ..........................             [ 17%]
+tests/test_custom_encoding.py ..                                         [ 17%]
+tests/test_detect_legacy.py ........                                     [ 18%]
+tests/test_edge_case.py .....                                            [ 19%]
+tests/test_full_detection.py ..................                          [ 21%]
+tests/test_isbinary.py ......                                            [ 22%]
+tests/test_large_payload.py ....................                         [ 25%]
+tests/test_logging.py ....                                               [ 26%]
+tests/test_mess_detection.py ........................................... [ 32%]
+........................................................................ [ 42%]
+.........................................................                [ 50%]
+tests/test_preemptive_detection.py ..................................... [ 55%]
+..........                                                               [ 57%]
+tests/test_thread_safety.py ..                                           [ 57%]
+tests/test_utils.py .................................................... [ 64%]
+........................................................................ [ 74%]
+........................................................................ [ 85%]
+........................................................................ [ 95%]
+.................................                                        [100%]
+
+============================= 707 passed in 2.50s ==============================
+
+$ ['/home/runner/work/_temp/project/venv-tests-3.15/bin/python', '-m', 'pytest', '-p', 'python_probe', '-p', 'no:cacheprovider', 'tests/']
+============================= test session starts ==============================
+platform linux -- Python 3.15.3, pytest-9.0.3, pluggy-1.7.0
+rootdir: /home/runner/work/_temp/project/code
+configfile: pyproject.toml
+collected 707 items
+
+tests/test_base_detection.py ........................................... [  6%]
+............                                                             [  7%]
+tests/test_cli.py ............................                           [ 11%]
+tests/test_cli_json.py .............                                     [ 13%]
+tests/test_coherence_detection.py ..........................             [ 17%]
+tests/test_custom_encoding.py ..                                         [ 17%]
+tests/test_detect_legacy.py ........                                     [ 18%]
+tests/test_edge_case.py .....                                            [ 19%]
+tests/test_full_detection.py ..................                          [ 21%]
+tests/test_isbinary.py ......                                            [ 22%]
+tests/test_large_payload.py ....................                         [ 25%]
+tests/test_logging.py ....                                               [ 26%]
+tests/test_mess_detection.py ........................................... [ 32%]
+........................................................................ [ 42%]
+.........................................................                [ 50%]
+tests/test_preemptive_detection.py ..................................... [ 55%]
+..........                                                               [ 57%]
+tests/test_thread_safety.py ..                                           [ 57%]
+tests/test_utils.py .................................................... [ 64%]
+........................................................................ [ 74%]
+........................................................................ [ 85%]
+........................................................................ [ 95%]
+.................................                                        [100%]
+
+============================= 707 passed in 3.17s ==============================
