@@ -19,7 +19,7 @@ work = tempfile.mkdtemp()
 root, log, steps = os.path.join(work, "project"), os.path.join(work, "log.txt"), []
 shutil.copytree(os.path.join(HERE, "tests", "node_pack_sample"), root)
 subprocess.run(["npm", "install", "-s", "--no-fund", "--no-audit"], cwd=root, check=True)
-quickjs, wrong, count = sandbox.quickjs(sys.argv[1]), 0, 0
+quickjs, wrong, count, told = sandbox.quickjs(sys.argv[1]), 0, 0, []
 programs = node_pack.packed([(file, runner, file, {}) for runner, (file, *_) in RUNNERS.items()], root, os.path.join(work, "programs"), steps, log, dict(os.environ))
 for (runner, (file, above, good, bad)), program in zip(RUNNERS.items(), programs):
     if "error" in program:
@@ -31,7 +31,9 @@ for (runner, (file, above, good, bad)), program in zip(RUNNERS.items(), programs
         count += 1
         if row["passed"] != must:
             wrong += 1
-            print("WRONG", runner, "-", name, row["trap"], repr(row["said"]), row["err"][-900:])
+            same = row["err"] in told
+            told.append(row["err"])
+            print("WRONG", runner, "-", name, row["trap"], repr(row["said"]), "as before" if same else row["err"][-900:])
     print(f"{runner} is looked at: {len(program['text']):,} characters, {row['fuel'] / 1e9:.1f}e9 units for the last")
 print(f"all {count} as expected" if not wrong else f"{wrong} WRONG")
 sys.exit(wrong > 0)

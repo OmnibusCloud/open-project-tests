@@ -18,6 +18,9 @@ give('EventTarget', EventTarget)
 
 globalThis.__env__ = { NODE_ENV: 'test', CI: 'true', TZ: 'UTC' }   // what unenv takes for the environment; without it, it takes all globals for one
 
+// Enough of a process for what loads before node.mjs puts unenv's in its place.
+give('process', { env: globalThis.__env__, argv: ['node', 'test'], execArgv: [], platform: 'linux', arch: 'x64', pid: 1, version: 'v26.0.0', versions: { node: '26.0.0' }, cwd: () => globalThis.__root, nextTick: (f, ...rest) => { queueMicrotask(() => f(...rest)) }, emitWarning () {}, on () { return this }, once () { return this }, off () { return this }, emit: () => false })
+
 const bytesOf = part => part instanceof Blob ? part.held : ArrayBuffer.isView(part) ? new Uint8Array(part.buffer, part.byteOffset, part.byteLength) : part instanceof ArrayBuffer ? new Uint8Array(part) : new TextEncoder().encode(String(part))
 class Blob {
   constructor (parts = [], { type = '' } = {}) {
