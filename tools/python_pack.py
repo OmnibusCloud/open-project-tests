@@ -5,10 +5,11 @@ For GitHub's runners only: it runs a stranger's code.
 
 --of fits draws among the tests that touch nothing the sandbox lacks; --of files among those whose only touch is files, read or written, which the
 program carries along. Needs the package wasmtime. Leaves tasks.jsonl (a taskset of Verify) and tried.json."""
-import argparse, collections, glob, json, os, random, re, shutil, subprocess, sys, tempfile, time
+import argparse, collections, glob, json, os, random, re, shutil, subprocess, sys, tempfile
 from look import read, why_not
+import sandbox
 from python_run import HERE, INSTALL_S, WORK, step
-SEED, VERSION, FUEL, MEMORY, OF_A_TASK = 20261218, "3.14", 240_000_000_000, 2 << 30, 8_000_000
+SEED, VERSION = 20261218, "3.14"
 BROUGHT = {"numpy": "python-3.14.6-numpy-2.5.4", "sympy": "python-3.14.6-sympy-1.14.0"}   # what a runtime of the sandbox has inside: a task takes one of them
 OPTIONS = ("-p", "no:cacheprovider", "-p", "no:faulthandler", "--capture=sys", "--assert=plain")
 PLUGINS = "import importlib.metadata as m; print(*(e.name + '\\t' + e.module.split('.')[0] for e in m.entry_points(group='pytest11')), sep='\\n')"
@@ -100,7 +101,7 @@ def program(asked, needs, plugins, env, python, cwd, root, args, log):
     def with_empty(names):
         return guest.replace('"@PLAN@"', literal(json.dumps(dict(plan, empty=names)))).replace('"@WORDS@"', words).replace('"@DATA@"', data)
     size = len(with_empty([]))
-    return ((with_empty, runtime), None) if size <= OF_A_TASK else (None, f"larger than a task may be: {size:,} characters")
+    return ((with_empty, runtime), None) if size <= sandbox.OF_A_TASK else (None, f"larger than a task may be: {size:,} characters")
 
 
 def lacking(result):
@@ -109,50 +110,6 @@ def lacking(result):
     name = found[-1].split(".")[0] if found else ""
     name = {"_ssl": "ssl", "_ctypes": "ctypes", "_sqlite3": "sqlite3"}.get(name, name)
     return name if name in sys.stdlib_module_names else None
-
-
-def task_of(index, runtime, text, asked):
-    return {"index": index, "runtime": runtime, "entry": "test.py", "sources": {"test.py": text}, "args": [asked], "suite": [{"expected_stdout": "passed\n"}], "limits": {"fuel": FUEL, "memory": MEMORY}}
-
-
-class Sandbox:
-    """python.wasm of the sandbox's runtime under wasmtime, with the sandbox's arguments, environment and fuel."""
-
-    def __init__(self, runtime):
-        import wasmtime
-        self.w, self.runtime = wasmtime, os.path.join(runtime, "python-3.14.6")
-        config = wasmtime.Config()
-        config.consume_fuel = True
-        config.max_wasm_stack = 2 << 20   # the most this binding allows; the sandbox gives 8 MiB
-        self.engine = wasmtime.Engine(config)
-        self.module = wasmtime.Module.from_file(self.engine, os.path.join(self.runtime, "python.wasm"))
-
-    def run(self, text, args):
-        w, folder = self.w, tempfile.mkdtemp()
-        out, err = os.path.join(folder, "out"), os.path.join(folder, "err")
-        wasi = w.WasiConfig()
-        wasi.argv = ["python.wasm", "-P", "-B", "-c", text, *args]
-        wasi.env = [("PYTHONHOME", "/"), ("PYTHONHASHSEED", "0"), ("PYTHONDONTWRITEBYTECODE", "1"), ("PYTHONUNBUFFERED", "1")]
-        wasi.preopen_dir(self.runtime, "/", False)
-        wasi.stdout_file, wasi.stderr_file = out, err
-        store = w.Store(self.engine)
-        store.set_limits(memory_size=MEMORY)
-        store.set_wasi(wasi)
-        store.set_fuel(FUEL)
-        linker = w.Linker(self.engine)
-        linker.define_wasi()
-        begun, trap = time.time(), None
-        try:
-            linker.instantiate(store, self.module).exports(store)["_start"](store)
-        except w.ExitTrap as e:
-            trap = None if e.code == 0 else f"exit {e.code}"
-        except (w.Trap, w.WasmtimeError) as e:
-            trap = str(e).strip().splitlines()[-1][:300]
-        text_of = lambda p: open(p, "rb").read().decode("utf-8", "replace")
-        said = text_of(out)
-        result = {"passed": said == "passed\n" and trap is None, "said": said[:1500], "trap": trap, "err": text_of(err)[-2500:], "fuel": FUEL - store.get_fuel(), "seconds": round(time.time() - begun, 1)}
-        shutil.rmtree(folder, ignore_errors=True)
-        return result
 
 
 def main():
@@ -170,7 +127,7 @@ def main():
     all_ = sorted((name, *t) for name in suites for t in candidates(folder, name, o.of))
     drawn = sorted(random.Random(SEED).sample(all_, min(o.draw, len(all_))))
     print(f"{o.repository}: {len(drawn)} drawn of {len(all_)}", flush=True)
-    root, steps, tried, sandbox = os.path.join(WORK, "code"), [], [], Sandbox(o.runtime)
+    root, steps, tried, python_of_the_sandbox = os.path.join(WORK, "code"), [], [], sandbox.python(o.runtime)
     clean = {k: v for k, v in os.environ.items() if not k.startswith(("GITHUB_", "ACTIONS_", "RUNNER_"))}
     clean["CI"] = "true"
     log = os.path.join(out, "log.txt")
@@ -206,18 +163,18 @@ def main():
                 text, runtime = text
                 if runtime != "python-3.14.6":   # it starts from a state the sandbox keeps, which only the sandbox itself can start
                     row.update(characters=len(text([])), runtime=runtime)
-                    tasks.write(json.dumps(task_of(len(tried) - 1, runtime, text([]), asked)) + "\n")
+                    tasks.write(json.dumps(sandbox.task(len(tried) - 1, runtime, "test.py", text([]), asked)) + "\n")
                     print(f"  {asked}: for {runtime}, {row['characters']:,} characters", flush=True)
                     continue
                 # Strictly first. Then, noted apart, with an empty module in the place of each one that the sandbox's Python lacks.
-                empty, result = [], sandbox.run(text([]), [asked])
+                empty, result = [], python_of_the_sandbox(text([]), [asked])
                 row.update(characters=len(text([])), **result)
                 while not result["passed"] and len(empty) < 8 and lacking(result) not in (None, *empty):
                     empty.append(lacking(result))
-                    result = sandbox.run(text(empty), [asked])
+                    result = python_of_the_sandbox(text(empty), [asked])
                 if empty:
                     row["with empty modules"] = {"modules": empty, **result}
-                tasks.write(json.dumps(task_of(len(tried) - 1, runtime, text(empty), asked)) + "\n")
+                tasks.write(json.dumps(sandbox.task(len(tried) - 1, runtime, "test.py", text(empty), asked)) + "\n")
                 ends = "passed" if row["passed"] else f"NOT, and {'passed' if result['passed'] else 'NOT'} with empty {', '.join(empty)}" if empty else "NOT"
                 print(f"  {asked}: {ends} {row['characters']:,} characters {result['fuel'] / 1e9:.1f}e9 {result['seconds']} s {result['trap'] or ''} {'' if result['passed'] else result['said'][-300:] + result['err'][-700:]}", flush=True)
             shutil.rmtree(venv, ignore_errors=True)

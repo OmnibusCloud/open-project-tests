@@ -3,7 +3,7 @@ name: The check's own tests
 on:
   push:
     branches: [main]
-    paths: ['probes/**', 'tests/**', 'tools/**', 'carrier/**', '.github/workflows/checks.yml']
+    paths: ['packages/**', 'probes/**', 'tests/**', 'tools/**', 'carrier/**', '.github/workflows/checks.yml']
 
 permissions: {}
 
@@ -35,6 +35,25 @@ jobs:
           package-manager-cache: false
       - run: npm install -s --prefix /tmp/tools --no-fund --no-audit typescript@5.9.3 esbuild@0.25.12
       - run: python3 tests/check_node_probe.py
+
+  node-pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          package-manager-cache: false
+      - run: |
+          curl -sSfL -o /tmp/verify-wasm.zip https://github.com/OmnibusCloud/Controllers/releases/download/verify-v0.15.0/verify-wasm.zip
+          echo "8cf98ea1a36a99ac96b2b95d3c2f2e056864bc3c25a19acf6a602c2bf6bb67b2  /tmp/verify-wasm.zip" | sha256sum -c
+          mkdir -p /tmp/runtime /tmp/tools && unzip -q /tmp/verify-wasm.zip qjs-wasi.wasm -d /tmp/runtime
+          cp packages/node.json /tmp/tools/package.json && npm install -s --prefix /tmp/tools --no-fund --no-audit
+          pipx install -q uv && uv venv -q /tmp/python && uv pip install -q --python /tmp/python/bin/python wasmtime==48.0.0
+      - run: /tmp/python/bin/python tests/check_node_pack.py /tmp/runtime
 
   rust:
     runs-on: ubuntu-latest

@@ -1,0 +1,5 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`cases > a snapshot 1`] = `"text"`;
+
+exports[`cases > a wrong snapshot 1`] = `"text"`;

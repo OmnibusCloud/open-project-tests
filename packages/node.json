@@ -1,0 +1,9 @@
+{
+ "private": true,
+ "description": "What a program for the sandbox's QuickJS is made with: npm install --prefix <folder>",
+ "dependencies": {
+  "esbuild": "0.25.12", "typescript": "5.9.3",
+  "unenv": "2.0.0-rc.25", "core-js": "3.52.0", "event-target-shim": "6.0.2", "fastestsmallesttextencoderdecoder": "1.0.22", "readable-stream": "4.8.0", "@sinonjs/fake-timers": "15.5.0",
+  "@vitest/runner": "4.1.11", "@vitest/expect": "4.1.11", "@vitest/snapshot": "4.1.11", "@vitest/spy": "4.1.11", "chai": "6.2.2"
+ }
+}

@@ -1,0 +1,91 @@
+// Puts a test file of a TypeScript project, all it imports and a small runner into one program for the sandbox's QuickJS:
+//
+//   node tools/node_pack.mjs <root> <files.json> <out folder>
+//
+// files.json lists [{ file, runner, name?, options? }]: the file from the root, its runner, the file as the runner names it, options for esbuild.
+// Leaves <number>.js for each and packed.json, which says how long each is or why there is none. The packages of the carrier lie in TOOLS.
+import fs from 'node:fs'
+import path from 'node:path'
+import { builtinModules, createRequire } from 'node:module'
+import { pathToFileURL } from 'node:url'
+
+const [root, list, out] = process.argv.slice(2).map(p => path.resolve(p))
+const TOOLS = path.resolve(process.env.TOOLS || '/tmp/tools'), CARRIER = path.join(import.meta.dirname, '..', 'carrier', 'node')
+const tools = createRequire(path.join(TOOLS, 'x.js'))
+const esbuild = tools('esbuild')
+const { defineEnv } = await import(pathToFileURL(path.join(TOOLS, 'node_modules', 'unenv', 'dist', 'index.mjs')))
+const { alias } = defineEnv({ nodeCompat: true }).env
+const BUILTIN = new Set(builtinModules.map(m => m.replace(/^node:/, '')).concat('sqlite', 'test'))
+const RUNNERS = { vitest: 'vitest.mjs', 'vite-plus': 'vitest.mjs', mocha: 'mocha.mjs', uvu: 'uvu.mjs', 'node:test': 'node_test.mjs', ubq: 'ubqtest.mjs' }
+const OWN = { async_hooks: 'async_hooks.mjs', stream: 'stream.mjs' }
+const GUEST_ROOT = '/project'
+const LOADERS = { '.ts': 'ts', '.mts': 'ts', '.cts': 'ts', '.tsx': 'tsx', '.jsx': 'jsx', '.js': 'jsx', '.mjs': 'js', '.cjs': 'js' }
+
+const carry = runner => ({
+  name: 'carry',
+  setup (build) {
+    const at = (p, a) => build.resolve(p, { kind: a.kind, resolveDir: TOOLS, pluginData: 'asked' })
+    build.onResolve({ filter: /^qjs:/ }, a => ({ path: a.path, external: true }))
+    build.onResolve({ filter: /^ubqtest-itself$/ }, a => build.resolve('ubqtest', { kind: a.kind, resolveDir: root, pluginData: 'asked' }))
+    build.onResolve({ filter: /^(vitest|vite-plus\/test|@vitest\/(expect|spy|snapshot|runner))$/ }, a => a.pluginData === 'asked' ? undefined : a.path.startsWith('@') ? at(a.path, a) : { path: path.join(CARRIER, 'vitest.mjs') })
+    build.onResolve({ filter: /^(mocha|uvu|ubqtest)$/ }, a => a.pluginData === 'asked' ? undefined : { path: path.join(CARRIER, a.path + '.mjs') })
+    build.onResolve({ filter: /.*/ }, a => {
+      if (a.pluginData === 'asked') return
+      const name = a.path.replace(/^node:/, '')
+      if (a.path === 'node:test') return { path: path.join(CARRIER, 'node_test.mjs') }
+      // Of a name both have, Node's own is meant, as Node itself decides.
+      if (BUILTIN.has(name) && !a.path.endsWith('/') && a.kind === 'require-call') return { path: a.path, namespace: 'required', pluginData: a.importer }
+      if (BUILTIN.has(name) && !a.path.endsWith('/')) return OWN[name] ? { path: path.join(CARRIER, OWN[name]) } : alias[a.path] ? at(alias[a.path], a) : { path: a.path, namespace: 'absent' }
+      if (/^unenv\//.test(a.path) || (a.importer.startsWith(CARRIER) && !/^[./]/.test(a.path))) return at(a.path, a)
+    })
+    // What is required gets what Node would give: the function or the object itself, not a module around it.
+    build.onLoad({ filter: /.*/, namespace: 'required' }, a => ({ contents: `import * as all from ${JSON.stringify(a.path)}; module.exports = all.default ?? all`, resolveDir: root }))
+    build.onLoad({ filter: /.*/, namespace: 'absent' }, a => ({ contents: `module.exports = new Proxy({}, { get: (_, name) => { if (typeof name === 'string' && name !== '__esModule') throw new Error('${a.path} is not in the sandbox: ' + name) } })` }))
+    build.onLoad({ filter: /\.(css|scss|sass|less|svg|png|jpe?g|gif|webp|woff2?|ttf|eot|ico)$/ }, () => ({ contents: '' }))
+    // A file is told the place it would have in the project.
+    build.onLoad({ filter: /\.[cm]?[jt]sx?$/ }, async a => {
+      const inside = path.relative(root, a.path).split(path.sep).join('/')
+      if (inside.startsWith('..') || inside.includes('node_modules/')) return
+      let text = await fs.promises.readFile(a.path, 'utf8')
+      const place = `${GUEST_ROOT}/${inside}`, loader = LOADERS[path.extname(a.path)]
+      text = text.replaceAll('import.meta.url', JSON.stringify('file://' + place)).replaceAll('import.meta.filename', JSON.stringify(place)).replaceAll('import.meta.dirname', JSON.stringify(path.posix.dirname(place)))
+      const names = Object.entries({ __filename: place, __dirname: path.posix.dirname(place) }).filter(([n]) => new RegExp(`(?<![\\w$.])${n}\\b`).test(text) && !new RegExp(`(const|let|var|function|class) +${n}\\b`).test(text))
+      return { contents: names.length ? `const ${names.map(([n, v]) => `${n} = ${JSON.stringify(v)}`).join(', ')};${text}` : text, loader }
+    })
+  }
+})
+
+async function pack ({ file, runner, name = file, options = {} }) {
+  const saved = path.join(root, path.dirname(file), '__snapshots__', path.basename(file) + '.snap')
+  const from = p => JSON.stringify(p.split(path.sep).join('/'))
+  const entry = `import ${from(path.join(CARRIER, 'web.mjs'))}
+import ${from(path.join(CARRIER, 'node.mjs'))}
+import { failed } from ${from(path.join(CARRIER, 'answer.mjs'))}
+import * as runner from ${from(path.join(CARRIER, RUNNERS[runner]))}
+globalThis.__root = ${JSON.stringify(GUEST_ROOT)}
+const load = () => import(${from(path.join(root, file))})
+try {
+  runner.at?.(${JSON.stringify(name)})
+  ${runner.startsWith('vit') ? `await runner.go(${JSON.stringify(name)}, load, ${JSON.stringify(fs.existsSync(saved) ? fs.readFileSync(saved, 'utf8') : null)})` : `await load(); await runner.go(${JSON.stringify(name)})`}
+} catch (e) { failed(e) }
+`
+  const { outputFiles: [made] } = await esbuild.build({
+    stdin: { contents: entry, resolveDir: root, sourcefile: 'entry.mjs' }, absWorkingDir: root, bundle: true, write: false, platform: 'node', format: 'esm', target: 'es2023', logLevel: 'silent', treeShaking: true, legalComments: 'none',
+    outfile: path.join(root, 'program.js'), jsx: 'automatic', supported: { 'top-level-await': true }, define: { 'process.env.NODE_ENV': '"test"', 'import.meta.vitest': 'undefined' }, minifySyntax: false, minifyWhitespace: true, plugins: [carry(runner)], ...options
+  })
+  return made.text
+}
+
+fs.mkdirSync(out, { recursive: true })
+const said = []
+for (const [i, asked] of JSON.parse(fs.readFileSync(list, 'utf8')).entries()) {
+  try {
+    const text = await pack(asked)
+    fs.writeFileSync(path.join(out, `${i}.js`), text)
+    said.push({ file: asked.file, characters: text.length })
+  } catch (e) {
+    said.push({ file: asked.file, error: (e.errors?.slice(0, 5).map(x => `${x.text} (${x.location?.file ?? ''}:${x.location?.line ?? ''})`).join('; ') || String(e.stack ?? e)).slice(0, 1500) })
+  }
+}
+fs.writeFileSync(path.join(out, 'packed.json'), JSON.stringify(said, null, 1))
+for (const s of said) console.log(`${s.file}: ${s.error ?? `${s.characters} characters`}`)
