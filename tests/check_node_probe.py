@@ -18,7 +18,7 @@ PROJECT = {"node": "", "install": ["npm install --no-fund --no-audit", "node pla
     {"name": "vitest", "runner": "vitest", "command": "npx vitest run --dir test/vitest"},
     {"name": "node", "runner": "node:test", "command": 'node --test "test/node/*.test.mjs"'},
     {"name": "mocha", "runner": "mocha", "command": 'npx mocha -r ts-node/register "test/mocha/*.spec.ts"', "env": {"TS_NODE_TRANSPILE_ONLY": "true"}},
-    {"name": "uvu", "runner": "uvu", "command": 'npx uvu -r ts-node/register/transpile-only test/uvu "\\.test\\.ts$"'},
+    {"name": "uvu", "runner": "uvu", "command": 'npx uvu -r ts-node/register/transpile-only test/uvu "\\.test\\.ts$"', "files from": "test/uvu"},
     {"name": "ubq", "runner": "ubq", "command": "npx ubq test/ubq/cases.test.ts"}]}
 
 
@@ -56,6 +56,10 @@ for suite in (s["name"] for s in PROJECT["suites"]):
         wrong += 1
         print("WRONG what was read at loading is not noted")
     print(suite, "is looked at:", len(seen), "tests")
+lost = [(s["name"], x["step"], x["exit"]) for s in [{"name": "project", "steps": json.load(open(os.path.join(out, "run.json"), encoding="utf-8"))["steps"]}, *json.load(open(os.path.join(out, "run.json"), encoding="utf-8"))["suites"]] for x in s["steps"] if x["exit"] != 0 and x["step"] not in ("outcomes", "touch")]
+if lost:
+    wrong += 1
+    print("WRONG steps that failed:", lost)
 if wrong:
     for log in sorted(os.listdir(out)):
         if log.endswith(".log"):

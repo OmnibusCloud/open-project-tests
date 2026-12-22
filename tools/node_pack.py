@@ -18,7 +18,7 @@ def candidates(folder, suite):
 
 def file_of(test, suite):
     """The test's file from the project's root, and as its runner names it."""
-    return os.path.normpath(os.path.join(suite.get("files from", "."), test["file"])).replace(os.sep, "/"), test["file"]
+    return test["file"], test["file"].removeprefix(suite.get("files from", "") + "/")
 
 
 def packed(asked, root, out, steps, log, env):

@@ -121,7 +121,10 @@ def run_project(repository, commit, source, project, out):
         elif suite["runner"] == "node:test":
             command = command.replace("--test ", f"--test --test-reporter={os.path.join(PROBES, 'node_reporter.mjs')} --test-reporter-destination={report} ", 1)
         step(about_it["steps"], mode, command, RUN_S if mode == "outcomes" else TOUCH_S, os.path.join(out, suite["name"] + ".log"), cwd=os.path.join(root, suite.get("dir", ".")), env=env)
-        return folder, reported(suite["runner"], report, folder, root)
+        tests = reported(suite["runner"], report, folder, root)
+        for t in tests if "files from" in suite else ():   # the runner names its files from there; the name of the test stays its own
+            t["file"] = suite["files from"] + "/" + t["file"]
+        return folder, tests
 
     node = lambda *a: ["node", os.path.join(HERE, "tools", a[0]), a[1], root, *a[2:]] if a[0].endswith(".cjs") else ["node", os.path.join(HERE, "tools", a[0]), root, *a[1:]]
     tools = dict(clean, TYPESCRIPT=os.path.join(TOOLS, "node_modules", "typescript"), ESBUILD=os.path.join(TOOLS, "node_modules", "esbuild"))
