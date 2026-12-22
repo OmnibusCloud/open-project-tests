@@ -2,7 +2,7 @@
 import json, os, shutil, tempfile, threading, time
 from concurrent.futures import ThreadPoolExecutor
 FUEL, MEMORY, OF_A_TASK = 240_000_000_000, 2 << 30, 8_000_000   # a task's units of fuel, its memory and the characters of its text
-LONGEST_S = 600   # of real time, for a program that only waits burns no fuel
+LONGEST_S = int(os.environ.get("LONGEST_S", 600))   # of real time, for a program that only waits burns no fuel
 
 
 class Sandbox:

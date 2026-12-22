@@ -157,6 +157,7 @@ such a package in their turn.
 - **The modules of Node that only compute** come from packages (unenv, readable-stream, events) or from this repository, as do the names of the web that QuickJS has not
   (core-js, event-target-shim and our own `TextDecoder`, timers and `Blob`). Every other module of Node is there by name and fails when it is called, also while the file is
   being loaded.
+- **A page is not carried.** A file that asks vitest for jsdom or its like, as tests of React's components do, finds no `document` and fails: those packages lean on Node's own modules.
 - **Limits of time are lifted,** the test's own among them, for they say how fast a machine is. The sandbox's fuel is the limit, the same 240,000,000,000 units, with 2 GiB
   of memory and 8 million characters of text.
 - **It passes** when the runner says so of the test with its hooks. It is found by its name, or by its place in the file where a runner of another version writes values into
