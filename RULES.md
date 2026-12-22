@@ -188,3 +188,11 @@ numbers were known when this was written.
 - **A test fits** when it passes on all three. One failure is enough for it not to fit. A machine that could not run a task says nothing of the test.
 - **Noted apart, outside the result:** whether the fuel is the same on every system. It should be, to the unit.
 - What passed is taken as it was packed for the trial: the same program text or module, the same arguments, the same expected output.
+
+**2026-12-22, 08:02 UTC, after the first run in Verify.** One test of each Python and Rust project that has one went first, 13 in all, each on Windows and on macOS. Nothing was
+changed for what it showed, so it counts with the runs that follow.
+
+- Twelve passed on both, with the same fuel to the unit.
+- The thirteenth, rand's, was refused: Verify takes no module with a function larger than 128 KiB, and the largest of rand's test program has 218 KB. The trial outside Verify knows
+  no such bound, and it is not taught it: this is what the step is for. All 29 of rand's drawn tests stand in that one program. No other drawn Rust program passes a bound of Verify's on
+  the size of its functions or on how many functions, types, imports and exports it has.

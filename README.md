@@ -14,7 +14,7 @@ This repository counts them for twelve projects each in Python, TypeScript and R
 | The lists and the thirty-six projects | done: [`lists`](lists), [`picks`](picks), with everything that was passed over and why |
 | The projects' own tests, what each touches and the functions it enters | Python: done, [`results/Python`](results/Python). TypeScript: done, [`results/TypeScript`](results/TypeScript). Rust: done, [`results/Rust`](results/Rust) |
 | Thirty tests of each project in the sandbox's own runtime, on one system | Python: done, [`results/Python-sandbox`](results/Python-sandbox). TypeScript: done, [`results/TypeScript-sandbox`](results/TypeScript-sandbox). Rust: every test that may fit was run, the numbers are in `results/Rust`; clash-verge-rev runs once more, with the sandbox's clock |
-| The same tests in the sandbox on Windows, Linux and macOS | not begun |
+| The same tests in the sandbox on Windows, Linux and macOS | begun: 13 of 555, of which 12 pass on Windows and on macOS and rand's is refused (RULES.md, section 7) |
 
 The measure so far: of the functions with a branch that a project's passing tests enter, the share entered by tests that fit the sandbox. The median of the twelve,
 before the three systems (`python tools/fits.py <language>` gives every project, with its interval):
