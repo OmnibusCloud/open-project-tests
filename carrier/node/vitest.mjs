@@ -13,7 +13,7 @@ export const assert = chai.assert, should = chai.should
 
 const client = new SnapshotClient({ isEqual: (a, b) => equals(a, b, [iterableEquality, subsetEquality]) })
 let running = null
-const about = () => ({ filepath: running.file.filepath, name: names(running).slice(1).join(' > '), testId: running.id })
+const about = () => ({ filepath: running.file.filepath, name: names(running).join(' > '), testId: running.id })
 function snapshots ({ Assertion }, utils) {
   const received = (assertion, throws) => {
     const it = utils.flag(assertion, 'object')
@@ -88,7 +88,7 @@ export const inject = () => { throw new Error('inject needs what the settings pr
 export const expectTypeOf = () => new Proxy(() => {}, { get: () => expectTypeOf(), apply: () => expectTypeOf() })
 export const assertType = () => {}
 
-const names = t => { const found = []; for (; t; t = t.suite) found.unshift(t === t.file ? '' : t.name); return found }
+const names = t => { const found = []; for (; t && t !== t.file; t = t.suite) found.unshift(t.name); return found }   // without the file
 const all = tasks => tasks.flatMap(t => t.type === 'suite' ? all(t.tasks) : [t])
 Object.assign(globalThis, { expect, vi, vitest: vi, ...Object.fromEntries(['describe', 'suite', 'it', 'test', 'beforeAll', 'afterAll', 'beforeEach', 'afterEach', 'onTestFailed', 'onTestFinished'].map(n => [n, runner[n]])) })
 
@@ -102,13 +102,13 @@ export async function go (file, load, saved) {
     config: { root: globalThis.__root, name: '', setupFiles: [], passWithNoTests: false, allowOnly: true, testTimeout: 0, hookTimeout: 0, retry: 0, maxConcurrency: 5, includeTaskLocation: false, tags: [], strictTags: false, sequence: { shuffle: false, concurrent: false, seed: 0, hooks: 'stack', setupFiles: 'list' } },
     importFile: async (_, why) => { if (why === 'collect') await load() },
     onCollected: files => {
-      const found = all(files[0].tasks).filter(t => [file, ...names(t).slice(1)].join(' > ') === plain)
+      const found = all(files[0].tasks).filter(t => [file, ...names(t)].join(' > ') === plain)
       one = found[Math.min(number, found.length) - 1] ?? null
       const only = tasks => tasks.map(t => { const mine = t.type === 'suite' ? only(t.tasks) : t === one; t.mode = mine ? 'run' : 'skip'; return mine }).some(Boolean)
       only(files[0].tasks)
       files[0].mode = 'run'
     },
-    onBeforeTryTask: t => { running = t; expect.setState({ assertionCalls: 0, isExpectingAssertions: false, isExpectingAssertionsError: null, expectedAssertionsNumber: null, expectedAssertionsNumberErrorGen: null, testPath: path, currentTestName: names(t).slice(1).join(' > '), snapshotState: client.getSnapshotState(path), task: t }) },
+    onBeforeTryTask: t => { running = t; expect.setState({ assertionCalls: 0, isExpectingAssertions: false, isExpectingAssertionsError: null, expectedAssertionsNumber: null, expectedAssertionsNumberErrorGen: null, testPath: path, currentTestName: names(t).join(' > '), snapshotState: client.getSnapshotState(path), task: t }) },
     onAfterTryTask: () => {
       const s = expect.getState()
       if (s.expectedAssertionsNumber !== null && s.assertionCalls !== s.expectedAssertionsNumber) throw s.expectedAssertionsNumberErrorGen()
@@ -119,5 +119,5 @@ export async function go (file, load, saved) {
   })
   const errors = [done, ...all(done.tasks)].flatMap(t => t.result?.errors ?? [])
   if (one?.result?.state === 'pass' && !errors.length) return passed()
-  failed(errors[0] ?? (one ? `it ended as ${one.result?.state}` : `no test "${plain}" among ${all(done.tasks).length}: ${all(done.tasks).slice(0, 5).map(t => names(t).slice(1).join(' > ')).join(' | ')}`))
+  failed(errors[0] ?? (one ? `it ended as ${one.result?.state}` : `no test "${plain}" among ${all(done.tasks).length}: ${all(done.tasks).slice(0, 5).map(t => names(t).join(' > ')).join(' | ')}`))
 }

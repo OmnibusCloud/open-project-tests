@@ -17,7 +17,7 @@ const { defineEnv } = await import(pathToFileURL(path.join(TOOLS, 'node_modules'
 const { alias } = defineEnv({ nodeCompat: true }).env
 const BUILTIN = new Set(builtinModules.map(m => m.replace(/^node:/, '')).concat('sqlite', 'test'))
 const RUNNERS = { vitest: 'vitest.mjs', 'vite-plus': 'vitest.mjs', mocha: 'mocha.mjs', uvu: 'uvu.mjs', 'node:test': 'node_test.mjs', ubq: 'ubqtest.mjs' }
-const OWN = { async_hooks: 'async_hooks.mjs', stream: 'stream.mjs' }
+const OWN = { async_hooks: 'async_hooks.mjs', events: 'events.mjs', stream: 'stream.mjs' }
 const GUEST_ROOT = '/project'
 const LOADERS = { '.ts': 'ts', '.mts': 'ts', '.cts': 'ts', '.tsx': 'tsx', '.jsx': 'jsx', '.js': 'jsx', '.mjs': 'js', '.cjs': 'js' }
 
@@ -26,6 +26,7 @@ const carry = runner => ({
   setup (build) {
     const at = (p, a) => build.resolve(p, { kind: a.kind, resolveDir: TOOLS, pluginData: 'asked' })
     build.onResolve({ filter: /^qjs:/ }, a => ({ path: a.path, external: true }))
+    build.onResolve({ filter: /^events-itself$/ }, a => at('events/', a))
     build.onResolve({ filter: /^ubqtest-itself$/ }, a => build.resolve('ubqtest', { kind: a.kind, resolveDir: root, pluginData: 'asked' }))
     build.onResolve({ filter: /^(vitest|vite-plus\/test|@vitest\/(expect|spy|snapshot|runner))$/ }, a => a.pluginData === 'asked' ? undefined : a.path.startsWith('@') ? at(a.path, a) : { path: path.join(CARRIER, 'vitest.mjs') })
     build.onResolve({ filter: /^(mocha|uvu|ubqtest)$/ }, a => a.pluginData === 'asked' ? undefined : { path: path.join(CARRIER, a.path + '.mjs') })
