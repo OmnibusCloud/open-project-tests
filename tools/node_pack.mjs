@@ -64,14 +64,17 @@ const carry = (runner, compile) => ({
       let text = await fs.promises.readFile(a.path, 'utf8')
       if (inside.includes('node_modules/') && !/import\.meta\.|__filename|__dirname/.test(text)) return
       const place = `${GUEST_ROOT}/${inside}`, loader = LOADERS[path.extname(a.path)]
-      text = text.replaceAll('import.meta.url', JSON.stringify('file://' + place)).replaceAll('import.meta.filename', JSON.stringify(place)).replaceAll('import.meta.dirname', JSON.stringify(path.posix.dirname(place)))
-      const names = Object.entries({ __filename: place, __dirname: path.posix.dirname(place) }).filter(([n]) => new RegExp(`(?<![\\w$.])${n}\\b`).test(text) && !new RegExp(`(const|let|var|function|class) +${n}\\b`).test(text))
+      text = text.replace(/\bimport\.meta\.(url|filename|dirname)\b/g, '__its_$1')   // a name, for the words may stand in a string as well
+      const folder = path.posix.dirname(place)
+      const names = Object.entries({ __filename: place, __dirname: folder, __its_url: 'file://' + place, __its_filename: place, __its_dirname: folder }).filter(([n]) => new RegExp(`(?<![\\w$.])${n}\\b`).test(text) && !new RegExp(`(const|let|var|function|class) +${n}\\b`).test(text))
       if (compile && !inside.includes('node_modules/')) text = compile(text, a.path)
       // A name put together from pieces to hide it from a packer.
       text = text.replace(/\brequire\(((?:"[^"\n]*"\s*\+\s*)+"[^"\n]*")\)/g, (_, pieces) => `require(${JSON.stringify([...pieces.matchAll(/"([^"\n]*)"/g)].map(m => m[1]).join(''))})`)
       // A file that both imports and sets module.exports is one that the project turns into CommonJS before it runs.
       if (/\bmodule\.exports\b/.test(text) && /^\s*(import|export)\b/m.test(text)) text = (await esbuild.transform(text, { format: 'cjs', loader, sourcefile: a.path, jsx: 'automatic' })).code
-      return { contents: names.length ? `var ${names.map(([n, v]) => `${n} = ${JSON.stringify(v)}`).join(', ')};${text}` : text, loader }
+      if (!names.length) return { contents: text, loader }
+      const [, first = '', rest] = /^(#!.*\n)?([^]*)$/.exec(text), strict = /^\s*(['"])use strict\1/.test(rest) ? '"use strict";' : ''
+      return { contents: `${first}${strict}var ${names.map(([n, v]) => `${n} = ${JSON.stringify(v)}`).join(', ')};${rest}`, loader }
     })
   }
 })

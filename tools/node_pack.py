@@ -25,9 +25,9 @@ def file_of(test, suite):
     return test["file"], test["file"].removeprefix(suite.get("files from", "") + "/")
 
 
-def how(suite, project):
-    """What the packer is told of a suite beside its files: its runner, its settings, and by what ts-node compiles it."""
-    env = {**project.get("env", {}), **suite.get("env", {})}
+def how(suite, given):
+    """What the packer is told of a suite beside its files: its runner, its settings with those given to all, and by what ts-node compiles it."""
+    env = {**given, **suite.get("env", {})}
     found = {"runner": suite["runner"], "options": suite.get("esbuild", {}), "env": env}
     return dict(found, tsconfig=env.get("TS_NODE_PROJECT", "tsconfig.json")) if "ts-node/register" in suite["command"] else found
 
@@ -75,14 +75,16 @@ def main():
     print(f"{o.repository}: {len(drawn)} drawn of {len(all_)}", flush=True)
     root, steps, rows, log = os.path.join(WORK, "code"), [], [], os.path.join(out, "log.txt")
     clean = {k: v for k, v in os.environ.items() if not k.startswith(("GITHUB_", "ACTIONS_", "RUNNER_"))}
-    clean.update(CI="true", **project.get("env", {}))
+    given = dict(project.get("env", {}))
+    clean.update(CI="true", **given)
     os.makedirs(root, exist_ok=True)
     good = step(steps, "fetch", f"git init -q . && git fetch -q --depth 1 https://github.com/{o.repository} {about['commit']} && git checkout -q FETCH_HEAD && git submodule -q update --init --depth 1", INSTALL_S, log, cwd=root)
     if good and "env file" in project:
         for line in open(os.path.join(root, project["env file"]), encoding="utf-8"):
             name, equals, value = line.strip().partition("=")
             if equals and not name.startswith("#"):
-                clean[name] = value.strip("'\"")
+                given[name] = value.strip("'\"")
+        clean.update(given)
     for name in ("before", "install", "build"):
         for command in project.get(name, ()):
             good = good and step(steps, f"{name}: {command}", command, INSTALL_S, log, cwd=root, env=clean)
@@ -91,12 +93,11 @@ def main():
     quickjs, files = sandbox.quickjs(o.runtime), {}
     for name, id_ in drawn:
         s = suites[name]
-        files.setdefault((*file_of(all_[name, id_], s), name), how(s, project))
+        files.setdefault((*file_of(all_[name, id_], s), name), how(s, given))
     programs = dict(zip(files, packed([{"file": real, "name": shown, **told} for (real, shown, _), told in files.items()], root, os.path.join(WORK, "programs"), steps, log, clean)))
     with open(os.path.join(out, "tasks.jsonl"), "w", encoding="utf-8", newline="\n") as tasks:
-        for i, (name, id_) in enumerate(drawn):
-            test = all_[name, id_]
-            row, task = tried(i, test, programs[(*file_of(test, suites[name]), name)], quickjs)
+        ends = sandbox.each(lambda i: tried(i, all_[drawn[i]], programs[(*file_of(all_[drawn[i]], suites[drawn[i][0]]), drawn[i][0])], quickjs), range(len(drawn)))
+        for (name, id_), (row, task) in zip(drawn, ends):
             rows.append(dict(row, suite=name))
             if task:
                 tasks.write(json.dumps(task) + "\n")

@@ -1,7 +1,7 @@
 // The same cases for every runner: each gives true, or something else, or throws. tests/check_node_pack.py knows how each ends in the sandbox.
 import path from 'path'
 import { inspect } from 'util'
-import { heard, load, place, same, twice } from '../lib/work'
+import { heard, load, place, same, twice, words } from '../lib/work'
 import mixed from '../lib/mixed'
 
 export const cases: Record<string, () => unknown> = {
@@ -9,7 +9,7 @@ export const cases: Record<string, () => unknown> = {
   'waits': async () => await heard() === 'heard' && same(),
   'bytes': () => Buffer.from('é€').toString('hex') === 'c3a9e282ac' && new TextDecoder().decode(new TextEncoder().encode('é€')) === 'é€',
   'web': async () => new URL('../b?c=1', 'https://a.example/x/y').href === 'https://a.example/b?c=1' && structuredClone(new Map([[1, 2]])).get(1) === 2 && AbortSignal.abort().aborted,
-  'its place': () => path.basename(place()) === 'work.ts' && inspect({ a: 1 }).includes('a'),
+  'its place': () => path.basename(place()) === 'work.ts' && words().startsWith('by ') && inspect({ a: 1 }).includes('a'),
   'wrong': () => twice(2) === 5,
   'throws later': async () => { await null; throw new Error('later') },
   'reads': () => load().length > 0

@@ -27,8 +27,9 @@ for (runner, (file, above, good, bad)), program in zip(RUNNERS.items(), programs
         wrong += 1
         print("WRONG", runner, program["error"], open(log, encoding="utf-8", errors="replace").read()[-1500:])
         continue
-    for name, must in [(n, True) for n in good] + [(n, False) for n in bad + ["not there"]]:
-        row, task = node_pack.tried(0, {"id": f"{file} > " + (name[1:] if name[0] == "<" else above + name), "place": "0/22" if name == "another name" else "0/0"}, program, quickjs)
+    names = [(n, True) for n in good] + [(n, False) for n in bad + ["not there"]]
+    rows = sandbox.each(lambda n: node_pack.tried(0, {"id": f"{file} > " + (n[0][1:] if n[0][0] == "<" else above + n[0]), "place": "0/22" if n[0] == "another name" else "0/0"}, program, quickjs)[0], names)
+    for (name, must), row in zip(names, rows):
         count += 1
         if row["passed"] != must:
             wrong += 1
