@@ -10,12 +10,12 @@
     {
      "step": "fetch",
      "exit": 0,
-     "seconds": 1.2
+     "seconds": 1.1
     },
     {
      "step": "rust",
      "exit": 0,
-     "seconds": 8.2
+     "seconds": 5.7
     },
     {
      "step": "before: sudo apt-get update -q && sudo apt-get install -y -q libxslt1.1 libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev patchelf",
@@ -25,182 +25,182 @@
     {
      "step": "outcomes: -p clash-verge --all-features",
      "exit": 0,
-     "seconds": 226.7
+     "seconds": 299.7
     },
     {
      "step": "outcomes: -p clash-verge-dns-policy",
      "exit": 0,
-     "seconds": 5.4
+     "seconds": 6.9
     },
     {
      "step": "outcomes: -p clash-verge-draft",
      "exit": 0,
-     "seconds": 11.5
+     "seconds": 15.2
     },
     {
      "step": "outcomes: -p clash-verge-task",
      "exit": 0,
-     "seconds": 2.7
+     "seconds": 3.6
     },
     {
      "step": "outcomes: -p clash-verge-media-unlock",
      "exit": 0,
-     "seconds": 33.8
+     "seconds": 44.9
     },
     {
      "step": "outcomes: -p clash-verge-logging",
      "exit": 0,
-     "seconds": 4.5
+     "seconds": 5.7
     },
     {
      "step": "outcomes: -p clash-verge-signal",
      "exit": 0,
-     "seconds": 2.2
+     "seconds": 2.8
     },
     {
      "step": "outcomes: -p clash-verge-i18n",
      "exit": 0,
-     "seconds": 6.5
+     "seconds": 8.7
     },
     {
      "step": "outcomes: -p clash-verge-limiter",
      "exit": 0,
-     "seconds": 4.6
+     "seconds": 6.4
     },
     {
      "step": "outcomes: -p clash-verge-subscription",
      "exit": 0,
-     "seconds": 5.2
+     "seconds": 7.2
     },
     {
      "step": "outcomes: -p clash-verge-runtime-bundle",
      "exit": 0,
-     "seconds": 2.8
+     "seconds": 3.8
     },
     {
      "step": "outcomes: -p clash-verge-config-render",
      "exit": 0,
-     "seconds": 2.6
+     "seconds": 3.4
     },
     {
      "step": "outcomes: -p clash-verge-profile-script",
      "exit": 0,
-     "seconds": 28.2
+     "seconds": 37.3
     },
     {
      "step": "outcomes: -p clash-verge-proxy-view",
      "exit": 0,
-     "seconds": 3.4
+     "seconds": 4.6
     },
     {
      "step": "outcomes: -p clash-verge-profile",
      "exit": 0,
-     "seconds": 0.8
+     "seconds": 1.0
     },
     {
      "step": "outcomes: -p clash-verge-backup-archive",
      "exit": 0,
-     "seconds": 9.0
+     "seconds": 12.1
     },
     {
      "step": "outcomes: -p clash-verge-network",
      "exit": 0,
-     "seconds": 14.0
+     "seconds": 18.9
     },
     {
      "step": "outcomes: -p tauri-plugin-clash-verge-sysinfo",
      "exit": 0,
-     "seconds": 57.3
+     "seconds": 76.6
     },
     {
      "step": "touch: -p clash-verge --all-features",
      "exit": 0,
-     "seconds": 365.1
+     "seconds": 496.9
     },
     {
      "step": "touch: -p clash-verge-dns-policy",
      "exit": 0,
-     "seconds": 5.9
+     "seconds": 7.9
     },
     {
      "step": "touch: -p clash-verge-draft",
      "exit": 0,
-     "seconds": 12.1
+     "seconds": 16.1
     },
     {
      "step": "touch: -p clash-verge-task",
      "exit": 0,
-     "seconds": 3.2
+     "seconds": 4.2
     },
     {
      "step": "touch: -p clash-verge-media-unlock",
      "exit": 0,
-     "seconds": 35.8
+     "seconds": 47.8
     },
     {
      "step": "touch: -p clash-verge-logging",
      "exit": 0,
-     "seconds": 4.8
+     "seconds": 6.3
     },
     {
      "step": "touch: -p clash-verge-signal",
      "exit": 0,
-     "seconds": 2.4
+     "seconds": 3.1
     },
     {
      "step": "touch: -p clash-verge-i18n",
      "exit": 0,
-     "seconds": 7.0
+     "seconds": 9.4
     },
     {
      "step": "touch: -p clash-verge-limiter",
      "exit": 0,
-     "seconds": 8.6
+     "seconds": 10.9
     },
     {
      "step": "touch: -p clash-verge-subscription",
      "exit": 0,
-     "seconds": 6.1
+     "seconds": 8.1
     },
     {
      "step": "touch: -p clash-verge-runtime-bundle",
      "exit": 0,
-     "seconds": 3.7
+     "seconds": 5.0
     },
     {
      "step": "touch: -p clash-verge-config-render",
      "exit": 0,
-     "seconds": 4.8
+     "seconds": 6.5
     },
     {
      "step": "touch: -p clash-verge-profile-script",
      "exit": 0,
-     "seconds": 32.4
+     "seconds": 41.9
     },
     {
      "step": "touch: -p clash-verge-proxy-view",
      "exit": 0,
-     "seconds": 3.9
+     "seconds": 5.1
     },
     {
      "step": "touch: -p clash-verge-profile",
      "exit": 0,
-     "seconds": 1.1
+     "seconds": 1.6
     },
     {
      "step": "touch: -p clash-verge-backup-archive",
      "exit": 0,
-     "seconds": 9.8
+     "seconds": 12.8
     },
     {
      "step": "touch: -p clash-verge-network",
      "exit": 0,
-     "seconds": 17.7
+     "seconds": 23.1
     },
     {
      "step": "touch: -p tauri-plugin-clash-verge-sysinfo",
      "exit": 0,
-     "seconds": 64.5
+     "seconds": 81.7
     },
     {
      "step": "build for wasm32-wasip1: -p clash-verge --all-features",

@@ -20,3 +20,4 @@
 | 2026-12-22 07:45 | thirty tests of each TypeScript project that may fit, by the draw of the rules, run 51003369358 | yes: `results/TypeScript-sandbox` |
 | 2026-12-22 08:00 | one drawn test of each Python and Rust project in Verify, each on two machines, job 01a29cc4-a8f8-7de5-9f10-b2c9e60aa3e1 | yes, as the first of the runs over three systems: Windows and macOS |
 | 2026-12-22 08:16 | the thirty tests of each Python project once more, and with the stand-ins what does not pass, run 51008773015 | noted apart: `results/Python-stand-ins`. Without the stand-ins every test ended as in `results/Python-sandbox` |
+| 2026-12-22 07:58 | clash-verge-rev once more, with the sandbox's clock, run 51005486586 | yes: `results/Rust`, in the place of the earlier one; the same 29 of 30 tests fit |
