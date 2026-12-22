@@ -58,7 +58,7 @@ class Sandbox:
         self.w, self.runtime = wasmtime, os.path.join(runtime, "python-3.14.6")
         config = wasmtime.Config()
         config.consume_fuel = True
-        config.max_wasm_stack = 8 << 20
+        config.max_wasm_stack = 2 << 20   # the most this binding allows; the sandbox gives 8 MiB
         self.engine = wasmtime.Engine(config)
         self.module = wasmtime.Module.from_file(self.engine, os.path.join(self.runtime, "python.wasm"))
 
