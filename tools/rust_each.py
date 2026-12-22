@@ -49,8 +49,12 @@ def touched(trace, binary, root, own):
         note("unwatched", "the test has no thread of its own")
     children = set()
     for line in lines[begin or 0:]:
-        found = CALL.match(line)
-        if not found or line.split(" ", 1)[0] in children:
+        found, who = CALL.match(line), line.split(" ", 1)[0]
+        if "execve" in line and line.endswith("= 0"):   # told in one line or in two; from here on it is another program
+            children.add(who)
+        elif not found or who in children:
+            continue
+        if not found:
             continue
         name, rest = found.groups()
         if name in ("clone", "clone3", "fork", "vfork"):
@@ -60,8 +64,6 @@ def touched(trace, binary, root, own):
                 note("processes", name)
         elif name in ("execve", "execveat"):
             note("processes", (TEXT.search(rest) or [None, name])[1])
-            if rest.endswith("= 0"):   # from here on it is another program
-                children.add(line.split(" ", 1)[0])
         elif name in NETWORK:
             note("network", name + " " + rest.split(",")[0][:40])
         elif name == "getrandom":
