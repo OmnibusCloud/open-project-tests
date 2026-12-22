@@ -75,23 +75,26 @@ def write(path, head, rows):
 
 
 def main(repository, out):
+    about = next(p for p in json.load(open(os.path.join(HERE, "picks", "TypeScript.json"), encoding="utf-8"))["taken"] if p["repository"] == repository)
+    run_project(repository, about["commit"], f"https://github.com/{repository}", json.load(open(os.path.join(HERE, "projects", "TypeScript.json"), encoding="utf-8"))[repository], out)
+
+
+def run_project(repository, commit, source, project, out):
     out = os.path.abspath(out)
     os.makedirs(out, exist_ok=True)
-    about = next(p for p in json.load(open(os.path.join(HERE, "picks", "TypeScript.json"), encoding="utf-8"))["taken"] if p["repository"] == repository)
-    project = json.load(open(os.path.join(HERE, "projects", "TypeScript.json"), encoding="utf-8"))[repository]
     root = os.path.join(os.path.realpath(WORK), "code")
     os.makedirs(root)
     clean = {k: v for k, v in os.environ.items() if not k.startswith(("GITHUB_", "ACTIONS_", "RUNNER_"))}
     clean.update(CI="true", **project.get("env", {}))
     steps, log = [], os.path.join(out, "install.log")
     suites = [dict(s, name=s.get("name", "tests")) for s in project["suites"]]
-    done = {"repository": repository, "commit": about["commit"], "language": "TypeScript", "node": project["node"], "steps": steps, "suites": [{"name": s["name"], "runner": s["runner"], "steps": []} for s in suites]}
+    done = {"repository": repository, "commit": commit, "language": "TypeScript", "node": project["node"], "steps": steps, "suites": [{"name": s["name"], "runner": s["runner"], "steps": []} for s in suites]}
 
     def leave():
         with open(os.path.join(out, "run.json"), "w", encoding="utf-8") as f:
             json.dump(done, f, indent=1)
 
-    fetch = f"git init -q . && git fetch -q --depth 1 https://github.com/{repository} {about['commit']} && git checkout -q FETCH_HEAD && git submodule -q update --init --depth 1"
+    fetch = f"git init -q . && git fetch -q --depth 1 {source} {commit} && git checkout -q FETCH_HEAD && git submodule -q update --init --depth 1"
     good = step(steps, "fetch", fetch, INSTALL_S, log, cwd=root)
     if good and "env file" in project:
         for line in open(os.path.join(root, project["env file"]), encoding="utf-8"):
