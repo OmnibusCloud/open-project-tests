@@ -6,7 +6,7 @@ For GitHub's runners only: it runs a stranger's code.
 --of fits draws among the tests that touch nothing the sandbox lacks; --of files among those whose only touch is files, read or written, which the
 program carries along. Needs the package wasmtime. Leaves tasks.jsonl (a taskset of Verify) and tried.json."""
 import argparse, collections, glob, json, os, random, re, shutil, subprocess, sys, tempfile, time
-from python_look import read, why_not
+from look import read, why_not
 from python_run import HERE, INSTALL_S, WORK, step
 SEED, VERSION, FUEL, MEMORY, OF_A_TASK = 20261218, "3.14", 240_000_000_000, 2 << 30, 8_000_000
 BROUGHT = {"numpy": "python-3.14.6-numpy-2.5.4", "sympy": "python-3.14.6-sympy-1.14.0"}   # what a runtime of the sandbox has inside: a task takes one of them

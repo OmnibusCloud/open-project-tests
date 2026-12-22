@@ -8,7 +8,7 @@
    "env": {"TS_NODE_PROJECT": "spec/tsconfig.json", "AJV_FULL_TEST": "true"}, "touch env": {"TS_NODE_TRANSPILE_ONLY": "true"}}]},
  "fb55/entities": {"node": "26", "install": ["npm ci"], "build": ["npm run build"],
   "suites": [{"runner": "vitest", "command": "npx vitest run"}]},
- "colinhacks/zod": {"node": "26", "before": ["npm install -g @nubjs/nub@0.8.3"], "install": ["nub install --frozen-lockfile"], "build": ["nub run build"],
+ "colinhacks/zod": {"node": "26", "before": ["npm install -g @nubjs/nub@0.8.3"], "install": ["nub install --frozen-lockfile", "grep -rl typecheck --include='vitest*' --exclude-dir=node_modules . | xargs sed -i 's/enabled: true/enabled: false/'"], "build": ["nub run build"],
   "suites": [{"runner": "vitest", "command": "npx vitest run --typecheck.enabled=false", "esbuild": {"conditions": ["@zod/source"]}}]},
  "pillarjs/iconv-lite": {"node": "26", "install": ["npm install"], "build": ["npm run build"],
   "suites": [{"runner": "vitest", "command": "npx vitest run", "esbuild": {"alias": {"iconv-lite/web": "./lib/index-web.ts", "iconv-lite/encodings": "./encodings", "iconv-lite": "./lib/index-node.ts"}}}]},

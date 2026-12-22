@@ -1,9 +1,10 @@
-"""What the two runs of the Python projects say: how many tests pass, how many touch nothing the sandbox lacks, what keeps the others out.
+"""What the two runs of the projects say: how many tests pass, how many touch nothing the sandbox lacks, what keeps the others out.
 
-    python tools/python_look.py <folder with a folder for each project> [--json <file>]"""
+    python tools/look.py <folder with a folder for each project> [--json <file>]"""
 import collections, glob, gzip, json, os, sys
 SANDBOX_HAS = {"numpy", "sympy", "mpmath"}   # what Verify's Python brings; a task takes one runtime, so numpy and sympy are not had together
-KINDS = ("network", "processes", "threads", "written", "read", "native")   # in this order the first one is named as the reason
+KINDS = ("network", "processes", "threads", "written", "read", "node", "native")   # in this order the first one is named as the reason
+MODULE = 8 << 20   # the largest module a task of Verify brings
 
 
 def read(path):
@@ -22,6 +23,10 @@ def why_not(test):
     needed = [m for m in test["needs compiled"] if not has(m)]
     known = {m.split(".")[0] for m in test["may need compiled"] + test["needs compiled"]}
     called = [m for m in test["touch"].get("native", ()) if not has(m) and m.split(".")[0] not in known]
+    if "module" in test:   # Rust: the test stands in a module built for the sandbox
+        reasons += ["does not build for the sandbox"] if test["module"] is None else ["its module is too large"] if test["module"] > MODULE else []
+    if test.get("unwatched") or "unwatched" in test["touch"]:
+        reasons.append("not seen by the probe")
     return reasons + (["compiled code to load it: " + ", ".join(sorted({m.split(".")[0] for m in needed})[:3])] if needed else []) + (["compiled code called: " + called[0]] if called else [])
 
 
@@ -53,9 +58,9 @@ def project(folder):
                 total["may fit"] += 1
                 fitting |= functions
                 outside.update(t["needs"])
-    return {"repository": run["repository"], "commit": run["commit"], **total, "functions": len(reached), "functions of those that may fit": len(fitting), "seconds": round(seconds, 1),
+    return {"repository": run["repository"], "commit": run["commit"], **total, "functions": len(reached), "functions of those that may fit": len(fitting), "seconds": round(seconds, 1), **({"tests in the documentation": run["doctests"]} if "doctests" in run else {}),
             "first reason": dict(first.most_common()), "every reason": dict(every.most_common()), "compiled": dict(compiled.most_common(6)), "packages of those that may fit": dict(outside.most_common(12)),
-            "steps that failed": [f"{s['name']}: {x['step']} ended with {x['exit']}" for s in run["suites"] for x in s["steps"] if x["exit"] not in (0,)]}
+            "steps that failed": [f"{s['name']}: {x['step']} ended with {x['exit']}" for s in [{"name": "project", "steps": run.get("steps", [])}, *run["suites"]] for x in s["steps"] if x["exit"] != 0]}
 
 
 def main(folder, *options):
