@@ -76,7 +76,7 @@ def run_project(repository, commit, source, project, out):
             f.write(("\n$ " + " ".join(command) + "\n").encode())
             f.flush()
             begin = f.tell()
-            said = subprocess.run(command, cwd=root, env=dict(clean, **SMALL, CARGO_TARGET_DIR=os.path.join(WORK, folder)), stdout=subprocess.PIPE, stderr=f, text=True, errors="replace")
+            said = subprocess.run(command, cwd=root, env=dict(clean, **SMALL, CARGO_TARGET_DIR=os.path.join(WORK, folder.replace(" ", "-"))), stdout=subprocess.PIPE, stderr=f, text=True, errors="replace")
         steps.append({"step": f"build for {folder}: {args}", "exit": said.returncode})
         for line in said.stdout.splitlines():
             row = json.loads(line) if line.startswith("{") else {}
