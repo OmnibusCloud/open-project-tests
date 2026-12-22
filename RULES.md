@@ -219,3 +219,7 @@ signed before it: 25%.
   often it ran, and one failure among its copies would have been a failure of the test. There was none.
 - **What rand's refusal says.** It is of the program cargo makes of all its tests together, for size and with nothing left out. Whether another way of building it passes was not tried: the packing was
   fixed before the run.
+
+**2026-12-22, after the end: `tools/node_mark.cjs` counted some functions of TypeScript that have no branch of their own.** One that only holds another function
+with a branch, declared as a statement of its body, was taken to have one: 97 of the 5,044 functions of the twelve projects, 62 of them zod's. Computed again without them, the median
+is 66.67% as before; that of the eight by downloads 86.46% for 86.47%, that of the four by stars 44.16% for 44.19%. The results are left as they were made, and so is the tool.
