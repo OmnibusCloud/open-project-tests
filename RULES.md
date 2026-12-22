@@ -98,3 +98,33 @@ no code and no test. Section 4 leaves these open:
 - **The packages from outside** of a test are those its file needs when it is loaded, with all that they need in turn, and those it enters. One whose
   import may fail without harm, because the code expects that, is noted apart and keeps no test out. The runner is not counted: section 6 says it has to
   be replaced.
+
+**2026-12-22, before the thirty tests of each Python project were tried in the sandbox.** How a test becomes one program (section 4, point 4):
+
+- **The program is the project's own pytest, given that one test.** The files the test opened when it ran alone on Python 3.14, the sandbox's version,
+  travel in the program's text and are served from memory by the functions a program asks files with. Compiled modules stay behind; of a package that
+  has one, all of its Python source travels, for that is where it keeps its other way. A test that does not pass alone on 3.14 does not fit.
+- **What stays out:** plugins the suite passes without, unless the test needs their package; pytest's fault handler, its cache and its rewriting of `assert`.
+- **It passes** when pytest says so of the test being set up, called and torn down. A task has 240,000,000,000 units of fuel and 2 GiB of memory, the most
+  the sandbox gives, and a text of 8 million characters at most.
+- **What the sandbox's Python lacks of Python's own library** (`zlib`, `ssl`, `mmap` and others) is missing for the test too, which then does not fit. Noted
+  apart, outside the result: whether it passes with an empty module in the place of the missing one.
+- **Also outside the result:** thirty tests whose only touch is files, read or written, tried the same way, for a program can carry those.
+- *Seen before this note:* four tests of each project were tried while the packing was made, by the same draw. All four passed for idna, packaging,
+  charset_normalizer, pyyaml, TheAlgorithms and ui-ux-pro-max-skill, two for awesome-llm-apps, none for requests, urllib3, cryptography and boto3, whose
+  code does not load without `zlib`, `ssl`, sockets or its compiled part. Of markitdown no test may fit.
+
+**2026-12-22, before any TypeScript project was run.** What was read for it: the projects' settings and workflows, and the first lines of three test files.
+
+- **The project's tests** are, where no workflow of the project runs any, those of the script `test` in its settings (iptv). Runs in a browser, runs that only
+  check types and freeCodeCamp's test of its lessons' content, which needs a browser, do not count.
+- **Node is not in the sandbox.** Its modules that only compute (`assert`, `buffer`, `events`, `path`, `punycode`, `querystring`, `stream`, `string_decoder`,
+  `timers`, `url`, `util`) exist as packages in the language and count as such; `os`, `tty` and `process` only answer about the machine. None of these keeps a
+  test out. A call of any other module of Node does: `fs` as a file read or written, `net`, `http`, `dns` and their kin and `fetch` as network, and
+  `crypto`, `zlib`, `vm`, `v8`, `async_hooks`, `readline`, `module` as "Node". Compiled add-ons and WebAssembly count as compiled code.
+- **Whose doing a call is** decides the nearest code on the stack that is not Node's: the loading of modules and what the runner does belong to no test.
+- **What is shared:** what a hook for all tests of a file does belongs to each of them. What happens while a file is being loaded is written down apart and
+  keeps no test out, as with Python: the run in the sandbox settles it.
+- **A function with a branch** has a condition, a loop, `&&`, `||`, `??`, a `catch` or a `case` of its own. A line put at its head into the project's sources, before
+  the second run and before the project is built for it, says that it was entered; the first run is on the sources as they are.
+- **The packages from outside** of a test are those that its file's imports lead to, followed by esbuild.

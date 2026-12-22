@@ -1,0 +1,59 @@
+name: TypeScript projects
+
+on:
+  workflow_dispatch:
+    inputs:
+      projects:
+        description: 'owner/name, several with a space between, or "all"'
+        required: true
+        default: all
+
+permissions: {}   # a stranger's code runs here: no secret is named and the job's token may do nothing
+
+jobs:
+  which:
+    runs-on: ubuntu-latest
+    outputs:
+      projects: ${{ steps.which.outputs.projects }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - id: which
+        env:
+          ASKED: ${{ inputs.projects }}
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'P'
+          import json, os
+          known, asked = json.load(open("projects/TypeScript.json")), os.environ["ASKED"].split()
+          print("projects=" + json.dumps([{"name": k, "slug": k.replace("/", "__"), "node": v["node"]} for k, v in known.items() if asked == ["all"] or k in asked]))
+          P
+
+  run:
+    needs: which
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        project: ${{ fromJSON(needs.which.outputs.projects) }}
+    name: ${{ matrix.project.name }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: ${{ matrix.project.node }}
+          package-manager-cache: false
+      - run: npm install -s --prefix /tmp/tools --no-fund --no-audit typescript@5.9.3 esbuild@0.25.12
+      - env:
+          PROJECT: ${{ matrix.project.name }}
+        run: python3 tools/node_run.py "$PROJECT" results
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: TypeScript-${{ matrix.project.slug }}
+          path: results
+          retention-days: 14
