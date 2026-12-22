@@ -1,0 +1,86 @@
+{
+  "pypi-top.json": {
+    "address": "https://hugovk.github.io/top-pypi-packages/top-pypi-packages.min.json",
+    "at": "2026-12-22T05:35:33Z",
+    "bytes": 787638,
+    "sha256": "d502e930718526669932733ad284d921e2bcd6b315148c810382a9d20113c9e0"
+  },
+  "npm-top.js": {
+    "address": "https://raw.githubusercontent.com/wooorm/npm-high-impact/caacc114e0b10c566f458bd34812f8a45da8d5db/lib/top-download.js",
+    "at": "2026-12-22T05:35:35Z",
+    "bytes": 525004,
+    "sha256": "81e6a8737ab2b7c5fe36eaa0282bc5bc2198a8fb239c8d91e062da4b008159e0"
+  },
+  "crates-1.json": {
+    "address": "https://crates.io/api/v1/crates?sort=recent-downloads&per_page=100&page=1",
+    "at": "2026-12-22T05:35:37Z",
+    "bytes": 94337,
+    "sha256": "a9dfd7e318bab6468d2b1ffc34859c973563dcd6e9428e990c4acdd3ba50e08a"
+  },
+  "crates-2.json": {
+    "address": "https://crates.io/api/v1/crates?sort=recent-downloads&per_page=100&page=2",
+    "at": "2026-12-22T05:35:39Z",
+    "bytes": 96031,
+    "sha256": "f4ba6904a0ded22ffb791240d47df60edbbc98bed016b72920ae4be7d6f22e7e"
+  },
+  "crates-3.json": {
+    "address": "https://crates.io/api/v1/crates?sort=recent-downloads&per_page=100&page=3",
+    "at": "2026-12-22T05:35:42Z",
+    "bytes": 95984,
+    "sha256": "83e2ede96ab7e5429c896ae2279933a7880640756e85cf17dc818c8cd23c5ec4"
+  },
+  "crates-4.json": {
+    "address": "https://crates.io/api/v1/crates?sort=recent-downloads&per_page=100&page=4",
+    "at": "2026-12-22T05:35:44Z",
+    "bytes": 98547,
+    "sha256": "8560f4f74ddc4f3de2d92f6fd47e6b79dd69a81557afe95269c113c1f859f008"
+  },
+  "crates-5.json": {
+    "address": "https://crates.io/api/v1/crates?sort=recent-downloads&per_page=100&page=5",
+    "at": "2026-12-22T05:35:46Z",
+    "bytes": 96770,
+    "sha256": "8d2b3f0a8c295a6e69022df915cbc7abc42cbb933800044db6a66605c3eed07c"
+  },
+  "stars-Python-1.json": {
+    "address": "search/repositories?q=language:Python&sort=stars&order=desc&per_page=100&page=1",
+    "at": "2026-12-22T05:35:52Z",
+    "bytes": 578859,
+    "sha256": "dc8df4dc4bb114a26b739f15390b2b2bfb7f996471eceb1d759204f9ea806d7d"
+  },
+  "stars-Python-2.json": {
+    "address": "search/repositories?q=language:Python&sort=stars&order=desc&per_page=100&page=2",
+    "at": "2026-12-22T05:35:57Z",
+    "bytes": 556917,
+    "sha256": "7717e7cdd40cee8584f92a7743cc528a9cd0888f0a61bb090a23c5081f5e8f91"
+  },
+  "stars-TypeScript-1.json": {
+    "address": "search/repositories?q=language:TypeScript&sort=stars&order=desc&per_page=100&page=1",
+    "at": "2026-12-22T05:36:03Z",
+    "bytes": 551919,
+    "sha256": "848d6343dfb5713e227486d70844940402b0878b232ae3ba662c8d9e41a527af"
+  },
+  "stars-TypeScript-2.json": {
+    "address": "search/repositories?q=language:TypeScript&sort=stars&order=desc&per_page=100&page=2",
+    "at": "2026-12-22T05:36:09Z",
+    "bytes": 551937,
+    "sha256": "414e49562810fff8347680546e5f11dd2469f5b58a1b3b07a0f7fc2a1a1a0580"
+  },
+  "stars-Rust-1.json": {
+    "address": "search/repositories?q=language:Rust&sort=stars&order=desc&per_page=100&page=1",
+    "at": "2026-12-22T05:36:15Z",
+    "bytes": 538229,
+    "sha256": "9989a5511cbeeac1353ff2f92914f08376bcbb53bd01f8750c1ce640e74715cb"
+  },
+  "stars-Rust-2.json": {
+    "address": "search/repositories?q=language:Rust&sort=stars&order=desc&per_page=100&page=2",
+    "at": "2026-12-22T05:36:20Z",
+    "bytes": 539695,
+    "sha256": "ae574fbe9c5ec9e5b664466be0ba9a8cfbf1b2263c57c1b61d008a27d9c58e1b"
+  },
+  "spdx.json": {
+    "address": "https://raw.githubusercontent.com/spdx/license-list-data/8ef412df51e71cd92dafdf837676973375627222/json/licenses.json",
+    "at": "2026-12-22T05:36:22Z",
+    "bytes": 342397,
+    "sha256": "d3373f4dde781043d94f33da9b2ef27a9c61a998fb3f541abe3f97fdac08b042"
+  }
+}
