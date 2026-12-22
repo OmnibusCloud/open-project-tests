@@ -128,3 +128,15 @@ no code and no test. Section 4 leaves these open:
 - **A function with a branch** has a condition, a loop, `&&`, `||`, `??`, a `catch` or a `case` of its own. A line put at its head into the project's sources, before
   the second run and before the project is built for it, says that it was entered; the first run is on the sources as they are.
 - **The packages from outside** of a test are those that its file's imports lead to, followed by esbuild.
+
+**2026-12-22, before any Rust project was run.** What was read for it: the projects' settings and workflows, no code and no test.
+
+- **The project's tests** are the tests of its libraries, programs and test folders, with the widest choice of features its workflow tests on Linux; for a project
+  without a workflow, those of a plain `cargo test`. The tests in its documentation are counted apart and not looked at: each is a program that only the
+  documentation's own tool builds.
+- **It is run twice:** all together as cargo runs them, then each passing test alone, under `strace`, built with coverage. The thread the harness of Rust starts for a
+  test, what the system reads to start a program, and a look whether a file exists keep no test out.
+- **A function with a branch** has an `if`, `match`, loop, `let … else`, `&&` or `||` of its own; `?` is not one. Functions made by macros are not seen.
+- **The module** is what cargo builds for `wasm32-wasip1` from the same features, small (`opt-level = "s"`, no debug information, no symbols). A test may fit when it touches
+  nothing and stands in a module of 8 MiB at most. A project whose tests do not build for that target has none that may fit, and is counted so.
+- **It fits** when it passes alone in the sandbox. A test that must panic does not, for a panic ends the program there.

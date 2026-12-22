@@ -35,3 +35,13 @@ jobs:
           package-manager-cache: false
       - run: npm install -s --prefix /tmp/tools --no-fund --no-audit typescript@5.9.3 esbuild@0.25.12
       - run: python3 tests/check_node_probe.py
+
+  rust:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - run: sudo apt-get install -y -q strace && pipx install -q uv && uv venv -q /tmp/tools && uv pip install -q --python /tmp/tools/bin/python wasmtime==48.0.0 tree-sitter==0.25.2 tree-sitter-rust==0.24.0
+      - run: /tmp/tools/bin/python tests/check_rust_run.py

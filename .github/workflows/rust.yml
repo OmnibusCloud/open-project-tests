@@ -1,0 +1,55 @@
+name: Rust projects
+
+on:
+  workflow_dispatch:
+    inputs:
+      projects:
+        description: 'owner/name, several with a space between, or "all"'
+        required: true
+        default: all
+
+permissions: {}   # a stranger's code runs here: no secret is named and the job's token may do nothing
+
+jobs:
+  which:
+    runs-on: ubuntu-latest
+    outputs:
+      projects: ${{ steps.which.outputs.projects }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - id: which
+        env:
+          ASKED: ${{ inputs.projects }}
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'P'
+          import json, os
+          known, asked = list(json.load(open("projects/Rust.json"))), os.environ["ASKED"].split()
+          print("projects=" + json.dumps([{"name": k, "slug": k.replace("/", "__")} for k in known if asked == ["all"] or k in asked]))
+          P
+
+  run:
+    needs: which
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        project: ${{ fromJSON(needs.which.outputs.projects) }}
+    name: ${{ matrix.project.name }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - run: sudo apt-get install -y -q strace && pipx install -q uv && uv venv -q /tmp/tools && uv pip install -q --python /tmp/tools/bin/python wasmtime==48.0.0 tree-sitter==0.25.2 tree-sitter-rust==0.24.0
+      - env:
+          PROJECT: ${{ matrix.project.name }}
+        run: /tmp/tools/bin/python tools/rust_run.py "$PROJECT" results
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: Rust-${{ matrix.project.slug }}
+          path: results
+          retention-days: 14
