@@ -80,7 +80,8 @@ def run_project(repository, commit, source, project, out):
         steps.append({"step": f"build for {folder}: {args}", "exit": said.returncode})
         for line in said.stdout.splitlines():
             row = json.loads(line) if line.startswith("{") else {}
-            if row.get("reason") == "compiler-artifact" and row.get("executable") and row["profile"]["test"]:
+            # A crate of macros is built for the host whatever is asked, so the file itself has to say that it is a module.
+            if row.get("reason") == "compiler-artifact" and row.get("executable") and row["profile"]["test"] and open(row["executable"], "rb").read(4) == b"\0asm":
                 package = re.split(r"[#@]", row["package_id"].rpartition("/")[2])
                 name = package[1] if len(package) > 2 else re.split(r"[#@ ]", row["package_id"].rpartition("/")[2])[0]
                 modules.setdefault((name, row["target"]["name"].replace("-", "_")), []).append(row["executable"])
