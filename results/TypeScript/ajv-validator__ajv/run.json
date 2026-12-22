@@ -1,0 +1,81 @@
+{
+ "repository": "ajv-validator/ajv",
+ "commit": "f177fe323420ccb23e1a79445fd470cbf80aee7c",
+ "language": "TypeScript",
+ "node": "24",
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 2.2
+  },
+  {
+   "step": "install: npm install",
+   "exit": 0,
+   "seconds": 46.9
+  },
+  {
+   "step": "install: npm run build",
+   "exit": 0,
+   "seconds": 1.6
+  },
+  {
+   "step": "install: npm run json-tests",
+   "exit": 0,
+   "seconds": 0.2
+  },
+  {
+   "step": "install: npm link",
+   "exit": 0,
+   "seconds": 0.2
+  },
+  {
+   "step": "install: npm link --legacy-peer-deps ajv",
+   "exit": 0,
+   "seconds": 1.7
+  },
+  {
+   "step": "build: npm run build",
+   "exit": 0,
+   "seconds": 1.6
+  },
+  {
+   "step": "mark functions",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "build again: npm run build",
+   "exit": 0,
+   "seconds": 1.6
+  }
+ ],
+ "suites": [
+  {
+   "name": "tests",
+   "runner": "mocha",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 41.8
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 6.5
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 42.1
+    }
+   ]
+  }
+ ]
+}

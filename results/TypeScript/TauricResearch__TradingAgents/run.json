@@ -1,0 +1,24 @@
+{
+ "repository": "TauricResearch/TradingAgents",
+ "commit": "1d94c9c3a81567987d56b14b093f98fa995b71cd",
+ "language": "TypeScript",
+ "node": "24",
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.5
+  },
+  {
+   "step": "install: npm install",
+   "exit": 0,
+   "seconds": 7.7
+  },
+  {
+   "step": "mark functions",
+   "exit": 0,
+   "seconds": 0.8
+  }
+ ],
+ "suites": []
+}

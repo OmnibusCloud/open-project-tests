@@ -1,0 +1,61 @@
+{
+ "repository": "pillarjs/iconv-lite",
+ "commit": "ed6fc4995a707110780e3e6e1bf3b34211368521",
+ "language": "TypeScript",
+ "node": "26",
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 1.3
+  },
+  {
+   "step": "install: npm install",
+   "exit": 0,
+   "seconds": 19.2
+  },
+  {
+   "step": "build: npm run build",
+   "exit": 0,
+   "seconds": 4.7
+  },
+  {
+   "step": "mark functions",
+   "exit": 0,
+   "seconds": 0.4
+  },
+  {
+   "step": "build again: npm run build",
+   "exit": 0,
+   "seconds": 4.8
+  }
+ ],
+ "suites": [
+  {
+   "name": "tests",
+   "runner": "vitest",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 27.2
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 2.2
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 33.5
+    }
+   ]
+  }
+ ]
+}

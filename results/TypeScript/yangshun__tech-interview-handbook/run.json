@@ -1,0 +1,56 @@
+{
+ "repository": "yangshun/tech-interview-handbook",
+ "commit": "54acdfaf4024a4b8075af35ca5f1635e33194ad5",
+ "language": "TypeScript",
+ "node": "25.8.1",
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 1.0
+  },
+  {
+   "step": "before: npm install -g pnpm@10.32.1",
+   "exit": 0,
+   "seconds": 0.8
+  },
+  {
+   "step": "install: pnpm install --frozen-lockfile",
+   "exit": 0,
+   "seconds": 7.2
+  },
+  {
+   "step": "mark functions",
+   "exit": 0,
+   "seconds": 0.5
+  }
+ ],
+ "suites": [
+  {
+   "name": "tests",
+   "runner": "vite-plus",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 0.9
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.0
+    },
+    {
+     "step": "touch",
+     "exit": 0,
+     "seconds": 1.0
+    }
+   ]
+  }
+ ]
+}

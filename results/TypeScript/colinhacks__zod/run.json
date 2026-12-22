@@ -1,0 +1,71 @@
+{
+ "repository": "colinhacks/zod",
+ "commit": "a68a1aee7b3b4c189bac19680dd6f0a1ac9e9e9f",
+ "language": "TypeScript",
+ "node": "26",
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.8
+  },
+  {
+   "step": "before: npm install -g @nubjs/nub@0.8.3",
+   "exit": 0,
+   "seconds": 1.3
+  },
+  {
+   "step": "install: nub install --frozen-lockfile",
+   "exit": 0,
+   "seconds": 10.8
+  },
+  {
+   "step": "install: grep -rl typecheck --include='vitest*' --exclude-dir=node_modules . | xargs sed -i 's/enabled: true/enabled: false/'",
+   "exit": 0,
+   "seconds": 0.0
+  },
+  {
+   "step": "build: nub run build",
+   "exit": 0,
+   "seconds": 10.2
+  },
+  {
+   "step": "mark functions",
+   "exit": 0,
+   "seconds": 0.7
+  },
+  {
+   "step": "build again: nub run build",
+   "exit": 1,
+   "seconds": 9.2
+  }
+ ],
+ "suites": [
+  {
+   "name": "tests",
+   "runner": "vitest",
+   "steps": [
+    {
+     "step": "outcomes",
+     "exit": 0,
+     "seconds": 56.8
+    },
+    {
+     "step": "needs",
+     "exit": 0,
+     "seconds": 13.7
+    },
+    {
+     "step": "mark tests",
+     "exit": 0,
+     "seconds": 0.1
+    },
+    {
+     "step": "touch",
+     "exit": 1,
+     "seconds": 73.2
+    }
+   ]
+  }
+ ]
+}
