@@ -1,4 +1,5 @@
 // ubq itself, given the one test: its own code runs it and tells how it ended.
+import { place } from './ubqtest_place.mjs'
 import { subscribe } from 'node:diagnostics_channel'
 import * as own from 'ubqtest-itself'
 import { asked, failed, passed, which } from './answer.mjs'
@@ -13,5 +14,5 @@ subscribe('ubq.event', e => {
   if (e.status === 'pass') passed()
   else failed(e.failure?.message ? `${e.failure.message} ${JSON.stringify(e).slice(0, 1500)}` : JSON.stringify(e).slice(0, 2000))
 })
-export const at = name => { file = name; globalThis.process.env.UBQ_FILE = name }
-export const go = () => { if (!seen) failed(`no test "${plain}"`) }
+export const at = name => { file = name }
+export const go = async () => { if (!seen) failed(`no test "${plain}"`); await place.finish?.() }
