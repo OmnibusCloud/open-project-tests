@@ -1,6 +1,6 @@
 // Node's own names, by the package unenv: what only computes is there in the language, the rest fails when it is called.
-import process from 'node:process'
 import { Buffer } from 'node:buffer'
+import process from 'node:process'
 import assert from 'node:assert'
 import * as util from 'node:util'
 import * as timers from 'node:timers'

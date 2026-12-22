@@ -2,7 +2,7 @@
 import * as os from 'qjs:os'
 import * as std from 'qjs:std'
 import { Event, EventTarget } from 'event-target-shim'
-import 'fastestsmallesttextencoderdecoder'
+import './text.mjs'
 import 'core-js/actual/url'
 import 'core-js/actual/url-search-params'
 import 'core-js/actual/structured-clone'
