@@ -25,12 +25,19 @@ def file_of(test, suite):
     return test["file"], test["file"].removeprefix(suite.get("files from", "") + "/")
 
 
+def how(suite, project):
+    """What the packer is told of a suite beside its files: its runner, its settings, and by what ts-node compiles it."""
+    env = {**project.get("env", {}), **suite.get("env", {})}
+    found = {"runner": suite["runner"], "options": suite.get("esbuild", {}), "env": env}
+    return dict(found, tsconfig=env.get("TS_NODE_PROJECT", "tsconfig.json")) if "ts-node/register" in suite["command"] else found
+
+
 def packed(asked, root, out, steps, log, env):
-    """[(file, runner, name, options)] -> what the packer says of each, in that order, with its text."""
+    """What tools/node_pack.mjs asks for each file -> what it says of each, in that order, with its text."""
     os.makedirs(out, exist_ok=True)
     files = os.path.join(out, "files.json")
     with open(files, "w", encoding="utf-8") as f:
-        json.dump([{"file": a, "runner": b, "name": c, "options": d} for a, b, c, d in asked], f)
+        json.dump(asked, f)
     step(steps, "pack", ["node", os.path.join(HERE, "tools", "node_pack.mjs"), root, files, out], 1200, log, cwd=root, env=env)
     path = os.path.join(out, "packed.json")
     said = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else [{"error": "the packer failed"}] * len(asked)
@@ -84,8 +91,8 @@ def main():
     quickjs, files = sandbox.quickjs(o.runtime), {}
     for name, id_ in drawn:
         s = suites[name]
-        files.setdefault((*file_of(all_[name, id_], s), name), (s["runner"], s.get("esbuild", {})))
-    programs = dict(zip(files, packed([(real, runner, shown, options) for (real, shown, _), (runner, options) in files.items()], root, os.path.join(WORK, "programs"), steps, log, clean)))
+        files.setdefault((*file_of(all_[name, id_], s), name), how(s, project))
+    programs = dict(zip(files, packed([{"file": real, "name": shown, **told} for (real, shown, _), told in files.items()], root, os.path.join(WORK, "programs"), steps, log, clean)))
     with open(os.path.join(out, "tasks.jsonl"), "w", encoding="utf-8", newline="\n") as tasks:
         for i, (name, id_) in enumerate(drawn):
             test = all_[name, id_]

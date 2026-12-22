@@ -1,5 +1,5 @@
 {
   "name": "node-pack-sample",
   "private": true,
-  "devDependencies": { "ubqtest": "1.11.0", "uvu": "0.5.6" }
+  "devDependencies": { "ubqtest": "1.11.0", "uvu": "0.5.6", "typescript": "5.9.3" }
 }

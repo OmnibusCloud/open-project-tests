@@ -2,7 +2,8 @@
 //
 //   node tools/node_pack.mjs <root> <files.json> <out folder>
 //
-// files.json lists [{ file, runner, name?, options? }]: the file from the root, its runner, the file as the runner names it, options for esbuild.
+// files.json lists [{ file, runner, name?, options?, env?, tsconfig? }]: the file from the root, its runner, the file as the runner names it, options for
+// esbuild, the settings it runs with, and the tsconfig.json by which ts-node compiles the project, when it is ts-node that does.
 // Leaves <number>.js for each and packed.json, which says how long each is or why there is none. The packages of the carrier lie in TOOLS.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -21,7 +22,15 @@ const OWN = { async_hooks: 'async_hooks.mjs', events: 'events.mjs', stream: 'str
 const GUEST_ROOT = '/project'
 const LOADERS = { '.ts': 'ts', '.mts': 'ts', '.cts': 'ts', '.tsx': 'tsx', '.jsx': 'jsx', '.js': 'jsx', '.mjs': 'js', '.cjs': 'js' }
 
-const carry = runner => ({
+/** Compiles a file as ts-node would: by the project's own TypeScript and its own settings, into CommonJS. */
+function compiler (tsconfig) {
+  const ts = createRequire(path.join(root, 'x.js'))('typescript'), at = path.join(root, tsconfig)
+  const { options } = ts.parseJsonConfigFileContent(ts.readConfigFile(at, ts.sys.readFile).config, ts.sys, path.dirname(at))
+  Object.assign(options, { module: ts.ModuleKind.CommonJS, sourceMap: false, inlineSourceMap: false, declaration: false, noEmit: false })
+  return (text, file) => /\.[cm]?tsx?$/.test(file) || options.allowJs ? ts.transpileModule(text, { compilerOptions: options, fileName: file }).outputText : text
+}
+
+const carry = (runner, compile) => ({
   name: 'carry',
   setup (build) {
     const at = (p, a) => build.resolve(p, { kind: a.kind, resolveDir: TOOLS, pluginData: 'asked' })
@@ -57,14 +66,17 @@ const carry = runner => ({
       const place = `${GUEST_ROOT}/${inside}`, loader = LOADERS[path.extname(a.path)]
       text = text.replaceAll('import.meta.url', JSON.stringify('file://' + place)).replaceAll('import.meta.filename', JSON.stringify(place)).replaceAll('import.meta.dirname', JSON.stringify(path.posix.dirname(place)))
       const names = Object.entries({ __filename: place, __dirname: path.posix.dirname(place) }).filter(([n]) => new RegExp(`(?<![\\w$.])${n}\\b`).test(text) && !new RegExp(`(const|let|var|function|class) +${n}\\b`).test(text))
+      if (compile && !inside.includes('node_modules/')) text = compile(text, a.path)
+      // A name put together from pieces to hide it from a packer.
+      text = text.replace(/\brequire\(((?:"[^"\n]*"\s*\+\s*)+"[^"\n]*")\)/g, (_, pieces) => `require(${JSON.stringify([...pieces.matchAll(/"([^"\n]*)"/g)].map(m => m[1]).join(''))})`)
       // A file that both imports and sets module.exports is one that the project turns into CommonJS before it runs.
       if (/\bmodule\.exports\b/.test(text) && /^\s*(import|export)\b/m.test(text)) text = (await esbuild.transform(text, { format: 'cjs', loader, sourcefile: a.path, jsx: 'automatic' })).code
-      return { contents: names.length ? `const ${names.map(([n, v]) => `${n} = ${JSON.stringify(v)}`).join(', ')};${text}` : text, loader }
+      return { contents: names.length ? `var ${names.map(([n, v]) => `${n} = ${JSON.stringify(v)}`).join(', ')};${text}` : text, loader }
     })
   }
 })
 
-async function pack ({ file, runner, name = file, options = {} }) {
+async function pack ({ file, runner, name = file, options = {}, env = {}, tsconfig }) {
   const saved = path.join(root, path.dirname(file), '__snapshots__', path.basename(file) + '.snap')
   const from = p => JSON.stringify(p.split(path.sep).join('/'))
   const entry = `import ${from(path.join(CARRIER, 'web.mjs'))}
@@ -72,6 +84,7 @@ import ${from(path.join(CARRIER, 'node.mjs'))}
 import { failed } from ${from(path.join(CARRIER, 'answer.mjs'))}
 import * as runner from ${from(path.join(CARRIER, RUNNERS[runner]))}
 globalThis.__root = ${JSON.stringify(GUEST_ROOT)}
+Object.assign(process.env, ${JSON.stringify(env)})
 const load = () => import(${from(path.join(root, file))})
 try {
   runner.at?.(${JSON.stringify(name)})
@@ -80,7 +93,7 @@ try {
 `
   const { outputFiles: [made] } = await esbuild.build({
     stdin: { contents: entry, resolveDir: root, sourcefile: 'entry.mjs' }, absWorkingDir: root, bundle: true, write: false, platform: 'node', format: 'esm', target: 'es2023', logLevel: 'silent', treeShaking: true, legalComments: 'none',
-    outfile: path.join(root, 'program.js'), jsx: 'automatic', supported: { 'top-level-await': true }, define: { 'process.env.NODE_ENV': '"test"', 'import.meta.vitest': 'undefined' }, minifySyntax: false, minifyWhitespace: true, plugins: [carry(runner)], ...options
+    outfile: path.join(root, 'program.js'), jsx: 'automatic', supported: { 'top-level-await': true }, define: { 'process.env.NODE_ENV': '"test"', 'import.meta.vitest': 'undefined' }, minifySyntax: false, minifyWhitespace: true, plugins: [carry(runner, tsconfig && compiler(tsconfig))], ...options
   })
   return made.text
 }

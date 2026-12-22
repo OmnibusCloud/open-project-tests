@@ -8,9 +8,10 @@ sys.path.insert(0, os.path.join(HERE, "tools"))
 import node_pack, sandbox
 
 GOOD, BAD = ["adds", "waits", "bytes", "web", "its place"], ["wrong", "throws later", "reads"]
-RUNNERS = {   # runner -> (its file, how it joins names, tests that pass, tests that must not)
+RUNNERS = {   # runner, and a word when there are two of it -> (its file, how it joins names, tests that pass, tests that must not)
     "vitest": ("test/vitest.test.ts", "cases > ", GOOD + ["another name", "1 and 2", "hook", "spies", "a clock", "a snapshot in line", "a snapshot", "counts", "slow", "same"], BAD + ["2 and 5", "a wrong snapshot in line", "a wrong snapshot", "counts wrong", "same #2"]),
     "mocha": ("test/mocha.spec.ts", "cases ", GOOD + ["hook", "calls back", "same"], BAD + ["calls back wrong", "same #2"]),
+    "mocha by ts-node": ("test/interop.spec.ts", "interop ", ["calls it", "finds it"], ["calls it wrong"]),
     "node:test": ("test/node.test.mjs", "cases > ", GOOD + ["hook", "same", "<around > inside"], BAD + ["same #2", "<around > inside wrong"]),
     "uvu": ("test/uvu.test.ts", "", GOOD + ["same", "second > hook", "test/uvu.test.ts > adds"], BAD + ["same #2", "test/uvu.test.ts > wrong"]),
     "ubq": ("test/ubq.test.ts", "cases > ", GOOD + ["hook", "spies", "slow"], BAD + ["nothing said"]),
@@ -20,7 +21,7 @@ root, log, steps = os.path.join(work, "project"), os.path.join(work, "log.txt"),
 shutil.copytree(os.path.join(HERE, "tests", "node_pack_sample"), root)
 subprocess.run(["npm", "install", "-s", "--no-fund", "--no-audit"], cwd=root, check=True)
 quickjs, wrong, count, told = sandbox.quickjs(sys.argv[1]), 0, 0, []
-programs = node_pack.packed([(file, runner, file, {}) for runner, (file, *_) in RUNNERS.items()], root, os.path.join(work, "programs"), steps, log, dict(os.environ))
+programs = node_pack.packed([{"file": file, "runner": runner.split()[0], "env": {"ASKED": "yes"}, **({"tsconfig": "tsconfig.json"} if "ts-node" in runner else {})} for runner, (file, *_) in RUNNERS.items()], root, os.path.join(work, "programs"), steps, log, dict(os.environ))
 for (runner, (file, above, good, bad)), program in zip(RUNNERS.items(), programs):
     if "error" in program:
         wrong += 1
