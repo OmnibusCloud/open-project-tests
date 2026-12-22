@@ -52,6 +52,8 @@ const carry = runner => ({
       const place = `${GUEST_ROOT}/${inside}`, loader = LOADERS[path.extname(a.path)]
       text = text.replaceAll('import.meta.url', JSON.stringify('file://' + place)).replaceAll('import.meta.filename', JSON.stringify(place)).replaceAll('import.meta.dirname', JSON.stringify(path.posix.dirname(place)))
       const names = Object.entries({ __filename: place, __dirname: path.posix.dirname(place) }).filter(([n]) => new RegExp(`(?<![\\w$.])${n}\\b`).test(text) && !new RegExp(`(const|let|var|function|class) +${n}\\b`).test(text))
+      // A file that both imports and sets module.exports is one that the project turns into CommonJS before it runs.
+      if (/\bmodule\.exports\b/.test(text) && /^\s*(import|export)\b/m.test(text)) text = (await esbuild.transform(text, { format: 'cjs', loader, sourcefile: a.path, jsx: 'automatic' })).code
       return { contents: names.length ? `const ${names.map(([n, v]) => `${n} = ${JSON.stringify(v)}`).join(', ')};${text}` : text, loader }
     })
   }

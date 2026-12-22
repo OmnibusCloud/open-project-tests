@@ -2,9 +2,10 @@
 import path from 'path'
 import { inspect } from 'util'
 import { heard, load, place, same, twice } from '../lib/work'
+import mixed from '../lib/mixed'
 
 export const cases: Record<string, () => unknown> = {
-  'adds': () => twice(2) === 4,
+  'adds': () => twice(2) === 4 && mixed(3) === 6,
   'waits': async () => await heard() === 'heard' && same(),
   'bytes': () => Buffer.from('é€').toString('hex') === 'c3a9e282ac' && new TextDecoder().decode(new TextEncoder().encode('é€')) === 'é€',
   'web': async () => new URL('../b?c=1', 'https://a.example/x/y').href === 'https://a.example/b?c=1' && structuredClone(new Map([[1, 2]])).get(1) === 2 && AbortSignal.abort().aborted,
