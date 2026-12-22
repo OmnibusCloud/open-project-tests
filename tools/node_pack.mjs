@@ -89,10 +89,12 @@ import * as runner from ${from(path.join(CARRIER, RUNNERS[runner]))}
 globalThis.__root = ${JSON.stringify(GUEST_ROOT)}
 Object.assign(process.env, ${JSON.stringify(env)})
 const load = () => import(${from(path.join(root, file))})
-try {
+// Nothing waits at the program's top: while something does, QuickJS looks at its timers after every step of a promise and fires them before the promises that are ready.
+const all = async () => {
   runner.at?.(${JSON.stringify(name)})
   ${runner.startsWith('vit') ? `await runner.go(${JSON.stringify(name)}, load, ${JSON.stringify(fs.existsSync(saved) ? fs.readFileSync(saved, 'utf8') : null)})` : `await load(); await runner.go(${JSON.stringify(name)})`}
-} catch (e) { failed(e) }
+}
+all().catch(failed)
 `
   const { outputFiles: [made] } = await esbuild.build({
     stdin: { contents: entry, resolveDir: root, sourcefile: 'entry.mjs' }, absWorkingDir: root, bundle: true, write: false, platform: 'node', format: 'esm', target: 'es2023', logLevel: 'silent', treeShaking: true, legalComments: 'none',

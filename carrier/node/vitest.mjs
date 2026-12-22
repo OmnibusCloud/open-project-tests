@@ -12,7 +12,9 @@ export { chai }
 export const assert = chai.assert, should = chai.should
 
 const client = new SnapshotClient({ isEqual: (a, b) => equals(a, b, [iterableEquality, subsetEquality]) })
-let running = null
+let running = null, line = 0
+/** Where a snapshot in the text stands. vitest looks it up to write there, and here nothing is written: every one has a place of its own. */
+const place = () => ({ stacks: [{ method: '__INLINE_SNAPSHOT_OFFSET_1__', file: '', line: 1, column: 1 }, { method: '', file: running.file.filepath, line: ++line, column: 1 }] })
 const about = () => ({ filepath: running.file.filepath, name: names(running).join(' > '), testId: running.id })
 function snapshots ({ Assertion }, utils) {
   const received = (assertion, throws) => {
@@ -26,7 +28,7 @@ function snapshots ({ Assertion }, utils) {
     if (utils.flag(this, 'negate')) throw new Error(`${name} cannot be used with "not"`)
     const properties = !throws && typeof given[0] === 'object' ? given.shift() : undefined
     const text = inline ? given.shift() : undefined
-    client.assert({ received: received(this, throws), properties, isInline: inline, message: given[0], ...(inline && text ? { inlineSnapshot: stripSnapshotIndentation(text) } : {}), error: new Error('snapshot'), errorMessage: utils.flag(this, 'message'), ...about() })
+    client.assert({ received: received(this, throws), properties, isInline: inline, message: given[0], ...(inline && text ? { inlineSnapshot: stripSnapshotIndentation(text) } : {}), error: place(), errorMessage: utils.flag(this, 'message'), ...about() })
   })
   add('toMatchSnapshot', false, false)
   add('matchSnapshot', false, false)
