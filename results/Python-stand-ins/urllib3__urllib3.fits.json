@@ -1,0 +1,887 @@
+{
+ "repository": "urllib3/urllib3",
+ "commit": "2cb4be9effbdb919d95b20b7142d71826f5d103b",
+ "of": "fits",
+ "may fit": 1473,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 1.9
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "test/test_collections.py::TestHTTPHeaderDict::test_inplace_union_with_unsupported_type",
+   "characters": 3196651,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16525143357,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16606461983,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3234687,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17362440964,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_collections.py::TestHTTPHeaderDict::test_repr",
+   "characters": 3196620,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16524376457,
+   "seconds": 2.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16605351285,
+    "seconds": 2.2
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3234656,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17361692467,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_connection.py::TestConnection::test_match_hostname_ip_address_ipv6[::1%42-0:0:0:0:0:0:0:1]",
+   "characters": 3196107,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16519941895,
+   "seconds": 2.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16603497604,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3234143,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17360689029,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_connection.py::TestConnection::test_skip_header[True-User-Agent0-None-accept-encoding1]",
+   "characters": 3196104,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16522477466,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16603560474,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3234140,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17360295695,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_connection.py::TestConnection::test_skip_header[True-user-agent0-None-None]",
+   "characters": 3196092,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16520392302,
+   "seconds": 2.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16604131575,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3234128,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17358886287,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_exceptions.py::TestPickle::test_exceptions[exception1]",
+   "characters": 3191497,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16510653722,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16592458555,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3229533,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17348876581,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_http2_connection.py::TestHTTP2Connection::test_send_ConnectionError",
+   "characters": 3199742,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16533923044,
+   "seconds": 2.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16617680301,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3237778,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17372086463,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_poolmanager.py::TestPoolManager::test_e2e_connect_to_ipv6_scoped[http://[a::b%25zone]]",
+   "characters": 3198392,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16526102493,
+   "seconds": 2.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16610005936,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3236428,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17366491414,
+    "seconds": 2.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestBytesQueueBuffer::test_get_all_many",
+   "characters": 3662745,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19330485546,
+   "seconds": 2.7,
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3700781,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+    "fuel": 20490287901,
+    "seconds": 2.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test__iter__[\\n\\n\\n-expected_stream2]",
+   "characters": 3662766,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19337073933,
+   "seconds": 2.7,
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3700802,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+    "fuel": 20490511615,
+    "seconds": 2.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_buffer_memory_usage_no_decoding[False-None-read1]",
+   "characters": 3662866,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19330775676,
+   "seconds": 2.6,
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3700902,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+    "fuel": 20490291966,
+    "seconds": 2.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_chunk_trailer_line_length[-65537]",
+   "characters": 3662758,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19331209257,
+   "seconds": 2.7,
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3700794,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+    "fuel": 20490646733,
+    "seconds": 2.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_chunked_response_without_crlf_on_end",
+   "characters": 3662761,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19330129828,
+   "seconds": 2.6,
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3700797,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+    "fuel": 20490816682,
+    "seconds": 2.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_decode_brotli_error",
+   "characters": 3662744,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19330627611,
+   "seconds": 2.7,
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3700780,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+    "fuel": 20490860698,
+    "seconds": 2.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_decode_with_max_length_close_to_compressed_data_size[deflate1-read1-0]",
+   "characters": 3662795,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19330384513,
+   "seconds": 2.6,
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3700831,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+    "fuel": 20489627216,
+    "seconds": 2.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_decode_with_max_length_close_to_compressed_data_size[deflate2-read1--1]",
+   "characters": 3662796,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19330400770,
+   "seconds": 2.7,
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3700832,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+    "fuel": 20490620499,
+    "seconds": 2.8
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_response.py::TestResponse::test_get_case_insensitive_headers",
+   "characters": 3662753,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+   "fuel": 19331168810,
+   "seconds": 2.7,
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3700789,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_memray/__init__.py:4: in <module>\n    from .marks import LeakedObjectsFilterFunction\n../venv-tests/lib/python3.14/site-packages/pytest_memray/marks.py:11: in <module>\n    from memray import AllocationRecord\n../venv-tests/lib/python3.14/site-packages/memray/__init__.py:2: in <module>\n    from ._memray import AllocationRecord\nE   ModuleNotFoundError: No module named 'memray._memray'\n",
+    "fuel": 20489715348,
+    "seconds": 2.9
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_retry.py::TestRetry::test_disabled[-1]",
+   "characters": 3197458,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16523808883,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16607772689,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3235494,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17363732756,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_retry.py::TestRetry::test_history",
+   "characters": 3197453,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16526118349,
+   "seconds": 2.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16608477532,
+    "seconds": 2.2
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3235489,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17359639842,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_ssl.py::TestSSL::test_assert_fingerprint_raises_sslerror_on_non_hexadecimal[gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg]",
+   "characters": 3193595,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16514623348,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16597797094,
+    "seconds": 2.2
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3231631,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17353992112,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_ssl.py::TestSSL::test_create_urllib3_context_ssl_version_and_ssl_min_max_version_errors[kwargs1]",
+   "characters": 3193550,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16513397785,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16598208857,
+    "seconds": 2.2
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3231586,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17353665150,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_authority[http://localhost:80-localhost:80]",
+   "characters": 3216132,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16563784928,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16647091774,
+    "seconds": 2.2
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3254168,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17402977763,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_connection_requires_http_tunnel_http_proxy",
+   "characters": 3216131,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16564078908,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16647931318,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3254167,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17403384755,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_control_characters_are_percent_encoded[\\x01]",
+   "characters": 3216136,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16569295472,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16651437561,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3254172,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17402940969,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_control_characters_in_host_raise[\\n-http://127.0.0.1{}/path]",
+   "characters": 3216152,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16570488856,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16652501629,
+    "seconds": 2.2
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3254188,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17403142614,
+    "seconds": 2.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_control_characters_in_host_raise[\\x14-http://victim.example{}Injected/path]",
+   "characters": 3216167,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16569773325,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16652534573,
+    "seconds": 2.2
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3254203,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17403332885,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_encode_invalid_chars[/a%20b c-/a%20b%20c]",
+   "characters": 3216130,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16564773019,
+   "seconds": 2.3,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16648053512,
+    "seconds": 2.2
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3254166,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17403427383,
+    "seconds": 2.3
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_invalid_url[http://\\ud800.com]",
+   "characters": 3216122,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16568973176,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16652597243,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3254158,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17404536698,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_rewind_body",
+   "characters": 3216100,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16564028441,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16646700363,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3254136,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17403728380,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "test/test_util.py::TestUtil::test_to_bytes[test-params4-test]",
+   "characters": 3216116,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:38: in <module>\n    from urllib3.connectionpool import ConnectionPool\nsrc/urllib3/__init__.py:18: in <module>\n    from .connectionpool import HTTPConnectionPool, HTTPSConnectionPool, connection_from_url\nsrc/urllib3/connectionpool.py:15: in <module>\n    from ._request_methods import RequestMethods\nsrc/urllib3/_request_methods.py:10: in <module>\n    from .response import BaseHTTPResponse\nsrc/urllib3/response.py:12: in <module>\n    import zlib\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 16567554117,
+   "seconds": 2.2,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/__init__.py:94: in <module>\n    RESOLVES_LOCALHOST_FQDN = _can_resolve(\"localhost.\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest/__init__.py:85: in _can_resolve\n    socket.getaddrinfo(host, None, socket.AF_UNSPEC)\n/lib/python314.zip/socket.py:987: in getaddrinfo\n    ???\nE   AttributeError: module '_socket' has no attribute 'getaddrinfo'\n",
+    "fuel": 16646411095,
+    "seconds": 2.3
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 3254152,
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/test/conftest.py'.\ntest/conftest.py:13: in <module>\n    import trustme\n../venv-tests/lib/python3.14/site-packages/trustme/__init__.py:14: in <module>\n    from cryptography import x509\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/__init__.py:7: in <module>\n    from cryptography.x509 import certificate_transparency, oid, verification\n../venv-tests/lib/python3.14/site-packages/cryptography/x509/certificate_transparency.py:8: in <module>\n    from cryptography.hazmat.bindings._rust import x509 as rust_x509\nE   ModuleNotFoundError: No module named 'cryptography.hazmat.bindings._rust'\n",
+    "fuel": 17403139994,
+    "seconds": 2.4
+   }
+  }
+ ]
+}

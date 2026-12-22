@@ -1,0 +1,361 @@
+{
+ "repository": "kjd/idna",
+ "commit": "afd11ea4d4be2164a64a948dfc335f478495f864",
+ "of": "fits",
+ "may fit": 6455,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.5
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.5
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_1027",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234816818,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_1047",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234877458,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_1179",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234812687,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_1874",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234903011,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_2050",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16237814574,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_2239",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234857265,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_2420",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234836170,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_2830",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16238016532,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_2880",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16235327141,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_2925",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16237892403,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_301",
+   "characters": 1253734,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16245411078,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_3058",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234716520,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_3076",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16238068629,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_3155",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234474210,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_3169",
+   "characters": 1377110,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 17044850960,
+   "seconds": 3.0
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_3812",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234714915,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_3834",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234873222,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_3956",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16235101640,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_4021",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16238024635,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_4270",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16235040942,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_4397",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234694147,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_443",
+   "characters": 1253734,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16242242670,
+   "seconds": 2.8
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_4556",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16237943742,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_4931",
+   "characters": 1377110,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 17045142472,
+   "seconds": 3.0
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_5242",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16235113833,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_5859",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16237787056,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_6082",
+   "characters": 1253735,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16234899478,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_808",
+   "characters": 1253734,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16245729700,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_831",
+   "characters": 1253734,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16242591804,
+   "seconds": 2.9
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_idna_uts46.py::UTS46Tests::test_uts46_997",
+   "characters": 1253734,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:141: SyntaxWarning: 'return' in a 'finally' block\n  return result\n/home/runner/work/_temp/project/venv-tests/lib/python3.14/site-packages/pluggy/_callers.py:182: SyntaxWarning: 'return' in a 'finally' block\n  return outcome.get_result()\n============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-8.3.5, pluggy-1.5.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_idna_uts46.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 16245762802,
+   "seconds": 2.8
+  }
+ ]
+}

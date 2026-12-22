@@ -28,6 +28,10 @@ before the three systems (`python tools/fits.py <language>` gives every project,
 Rust's is the median of the eleven projects with a share: thiserror's tests enter no function with a branch. Counted as none, it brings the twelve to 6% and the eight
 to 38%. The eight are far apart: four at 75% or more, three at 0%.
 
+**Noted apart, Python with stand-ins:** the same tests, with `zlib`, `ssl` and the missing names of sockets brought along by the test's own program (`carrier/python`; RULES.md,
+section 7), give 48% for the twelve, 57% for the eight and 29% for the four. requests goes from 0% to 70%, nothing else moves: cryptography, markitdown and urllib3's tests need compiled
+packages, boto3 needs `multiprocessing`. `python tools/fits.py Python --stand-ins` gives every project. The result stays 25%.
+
 What keeps tests out of the sandbox is mostly not what they test. Python's lacks `zlib`, `ssl` and sockets, and the HTTP family does not load without them. TypeScript's tests want a page,
 or a runner that swaps modules under them. syn, hashbrown and base64 in Rust ask, for their
 tests alone, for a package that does not compile for WebAssembly.

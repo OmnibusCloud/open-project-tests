@@ -19,3 +19,4 @@
 | 2026-12-22 07:09 to 07:46 | four tests of each TypeScript project in the sandbox's QuickJS, runs 50997207815, 50997604417, 50997918295, 50998295754, 50998398926, 50998663868, 50999398625, 51000165929, 51001831128, 51002267217, 51002551816 and 51003041062 | **No.** Trials while the packing was made; RULES.md, section 7, says what was seen |
 | 2026-12-22 07:45 | thirty tests of each TypeScript project that may fit, by the draw of the rules, run 51003369358 | yes: `results/TypeScript-sandbox` |
 | 2026-12-22 08:00 | one drawn test of each Python and Rust project in Verify, each on two machines, job 01a29cc4-a8f8-7de5-9f10-b2c9e60aa3e1 | yes, as the first of the runs over three systems: Windows and macOS |
+| 2026-12-22 08:16 | the thirty tests of each Python project once more, and with the stand-ins what does not pass, run 51008773015 | noted apart: `results/Python-stand-ins`. Without the stand-ins every test ended as in `results/Python-sandbox` |

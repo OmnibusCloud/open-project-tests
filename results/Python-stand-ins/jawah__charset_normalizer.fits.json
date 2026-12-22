@@ -1,0 +1,361 @@
+{
+ "repository": "jawah/charset_normalizer",
+ "commit": "0b45fe26ec06006533c4b038fe239a01957e9d71",
+ "of": "fits",
+ "may fit": 660,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.4
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.3
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.9
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/test_base_detection.py::test_content_with_bom_or_sig[+/v/YPdwV--utf_7]",
+   "characters": 893621,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_base_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9223423027,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_base_detection.py::test_content_with_bom_or_sig[\\xff\\xfe\\x00\\x00\\x11b\\x00\\x00\\xa1l\\x00\\x00\\tg\\x00\\x00\\xcbW\\x00\\x00(`\\x00\\x00\\x0c\\xff\\x00\\x00\\xcbx\\x00\\x00#x\\x00\\x00\\x84v\\x00\\x00\\xeaS\\x00\\x00/f\\x00\\x00\\x00N\\x00\\x00\\x9bN\\x00\\x00\\xf6e\\x00\\x00\\xf4\\x95\\x00\\x00\\x020\\x00\\x00-utf_32]",
+   "characters": 893984,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_base_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9225854062,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_base_detection.py::test_obviously_ascii_content[g4UsPJdfzNkGW2jwmKDGDilKGKYtpF2X.mx3MaTWL1tL7CNn5U7DeCcodKX7S3lwwJPKNjBT8etY]",
+   "characters": 893681,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_base_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9226075458,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_large_payload.py::test_lazy_decoding_strips_only_signature[\\ufeff-utf_16_le]",
+   "characters": 889632,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_large_payload.py .                                            [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9164664714,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_ascii_character_properties[101]",
+   "characters": 891225,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9227802587,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_ascii_character_properties[112]",
+   "characters": 891225,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9227799417,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_ascii_character_properties[1]",
+   "characters": 891223,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9228573709,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_ascii_character_properties[42]",
+   "characters": 891224,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9227854272,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_ascii_character_properties[50]",
+   "characters": 891224,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9227827758,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_ascii_character_properties[94]",
+   "characters": 891224,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9227838237,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_ascii_information_separators[\\x1c]",
+   "characters": 891231,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9229272883,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_ascii_unprintable_controls[\\x1b]",
+   "characters": 891229,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9228890655,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_decisive_mess_patterns[\\uff85\\uff93\\uff89\\uff94\\u7615\\u9f74\\u9ef5]",
+   "characters": 891281,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9230424187,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_legitimate_nearby_patterns[encyclop\\xe6dia]",
+   "characters": 891240,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9229273701,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_mess_detection[Cehennemin Sava\\u25a0\\xfe\\xb2s\\xb2'da kim?-0.1-0.5]",
+   "characters": 891273,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9231137728,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_semantic_character_information[\\xb2-is_superscript]",
+   "characters": 891248,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9229189867,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_mess_detection.py::test_semantic_character_information[\\xe6-is_ligature]",
+   "characters": 891245,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_mess_detection.py .                                           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9229368866,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_preemptive_detection.py::test_preemptive_mark_replacement[# coding: utf-8-# coding: utf-8]",
+   "characters": 890747,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_preemptive_detection.py .                                     [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9180801373,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_every_supported_encoding_decodes_with_errors_ignore[cp858]",
+   "characters": 889462,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9258269937,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_every_supported_encoding_decodes_with_errors_ignore[cp862]",
+   "characters": 889462,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9258315385,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_every_supported_encoding_decodes_with_errors_ignore[gb2312]",
+   "characters": 889463,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9257867620,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_every_supported_encoding_decodes_with_errors_ignore[iso2022_jp_ext]",
+   "characters": 889471,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9257986269,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_every_supported_encoding_decodes_with_errors_ignore[tis_620]",
+   "characters": 889464,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9256434925,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp1140]",
+   "characters": 889455,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9254507049,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp1253]",
+   "characters": 889455,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9254470325,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp858]",
+   "characters": 889454,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9253672977,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[johab]",
+   "characters": 889454,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9253666697,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[kz1048]",
+   "characters": 889455,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9254478211,
+   "seconds": 1.3
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_single_byte_decoders_can_decode_each_byte_independently[cp1006]",
+   "characters": 889467,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9260600923,
+   "seconds": 1.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_single_byte_decoders_can_decode_each_byte_independently[cp1257]",
+   "characters": 889467,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.0.3, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9260762450,
+   "seconds": 1.4
+  }
+ ]
+}

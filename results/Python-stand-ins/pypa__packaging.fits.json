@@ -1,0 +1,356 @@
+{
+ "repository": "pypa/packaging",
+ "commit": "6d717f61c220a9369ecfeb03a18e9d05d88ef8d0",
+ "of": "fits",
+ "may fit": 64212,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.5
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.8
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/test_markers.py::TestMarker::test_parses_pep345_valid[platform.version > 'things @#4 dsfd (((']",
+   "characters": 967571,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_markers.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 11227533803,
+   "seconds": 2.1
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_markers.py::TestMarker::test_parses_setuptools_legacy_valid[python_implementation == 'dog']",
+   "characters": 967572,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_markers.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 11227119280,
+   "seconds": 2.1
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_markers.py::TestMarker::test_parses_valid[platform_release != 'dog']",
+   "characters": 967549,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_markers.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 11226952287,
+   "seconds": 2.1
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requirements.py::test_basic_valid_requirement_parsing[-sys_platform{ws}!={ws}'linux' and(os_name{ws}=={ws}'linux' or python_version{ws}>={ws}'3.3'{ws}){ws}-gopher:/foo/com--extras3-android12]",
+   "characters": 967309,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requirements.py .                                             [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 11868712943,
+   "seconds": 2.2
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requirements.py::test_basic_valid_requirement_parsing[\\t-sys_platform{ws}!={ws}'linux' and(os_name{ws}=={ws}'linux' or python_version{ws}>={ws}'3.3'{ws}){ws}-None-=={ws}1.0-alpha-extras2-android12]",
+   "characters": 967318,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requirements.py .                                             [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 11868073789,
+   "seconds": 2.2
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_specifiers.py::TestSpecifierSet::test_contains_exclusionary_bridges[>=1,!=1.*,!=2.*,!=3.0,<=3.0-None-3.0.dev0-True]",
+   "characters": 1035681,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_specifiers.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 11424516222,
+   "seconds": 2.1
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1!1.0.1+local-1.0-eq]",
+   "characters": 968591,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34088811685,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1!1.0a0-1.0.dev0-le]",
+   "characters": 968590,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34086973475,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1!1.0a1+local-1.0.dev0-le]",
+   "characters": 968596,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34086082610,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1!1.0a1.dev1-1!1.0a1.dev1-lt]",
+   "characters": 968599,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34094403061,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1!1.0b0-1.0b2-346-lt]",
+   "characters": 968591,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34087949415,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1!1.0b1.dev456-1!1.0rc0-gt]",
+   "characters": 968597,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34087573008,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1!1.0b2-346-1.2+0-lt]",
+   "characters": 968591,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34087962789,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1!1.2.rev33+123456-1!1.2.r32+123456-eq]",
+   "characters": 968609,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34084833432,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1.0-1!1.0a1+local-ge]",
+   "characters": 968591,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34088532831,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1.0.dev0-1!1.0a0-ge]",
+   "characters": 968590,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34087404027,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1.0a0-1!1.0.1.post1-ge]",
+   "characters": 968593,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34088247705,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1.0a1.dev1+local-1!1.0.1-eq]",
+   "characters": 968598,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34091005627,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1.0b2-1!1.0.1.post1-ge]",
+   "characters": 968593,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34088028367,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1.2+1.1-1.2+123-eq]",
+   "characters": 968589,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34089625406,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_false[1.2.r32+123456-1.0rc1.dev1-eq]",
+   "characters": 968600,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34087410917,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_true[1!1.0a1-1!1.0rc1.dev1-le]",
+   "characters": 968594,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34089043925,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_true[1!1.0b2.post345-1!1.0c1-lt]",
+   "characters": 968596,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34086239511,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_true[1!1.2+def-1!1.0c1-gt]",
+   "characters": 968590,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34086944615,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_true[1.0.1-1.0b2.post345.dev456-ne]",
+   "characters": 968599,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34097093013,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_true[1.0.post0-1.2+1.abc-le]",
+   "characters": 968592,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34088333598,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_true[1.0a1+local-1.0.post456-ne]",
+   "characters": 968596,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34087266588,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_true[1.0c1-1!1.0a1.dev1+local-lt]",
+   "characters": 968597,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34088635174,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_true[1.0rc2-1.0.post0-ne]",
+   "characters": 968589,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34090477396,
+   "seconds": 6.4
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_version.py::TestVersion::test_comparison_true[1.2+0-1.0a1+local-ge]",
+   "characters": 968590,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nsysconfig platform: wasi-0.0.0-wasm32\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_version.py .                                                  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 34088068266,
+   "seconds": 6.4
+  }
+ ]
+}

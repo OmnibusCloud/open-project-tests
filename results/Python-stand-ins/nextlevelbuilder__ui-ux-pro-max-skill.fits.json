@@ -1,0 +1,356 @@
+{
+ "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+ "commit": "08bf7cb659675b8a5a7957904bc36315f0f798fe",
+ "of": "fits",
+ "may fit": 222,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.9
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 0.4
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design-system/scripts/tests/test_generate_slide_tokens_link.py::test_default_location_keeps_the_existing_link",
+   "characters": 859119,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design-system/scripts/tests/test_generate_slide_tokens_link.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9105681342,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design-system/scripts/tests/test_generate_slide_tokens_link.py::test_link_escapes_special_characters_in_folder_names",
+   "characters": 859126,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design-system/scripts/tests/test_generate_slide_tokens_link.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9104860246,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design-system/scripts/tests/test_html_token_validator.py::test_font_family_from_a_token_or_keyword_passes[font-family:var(--typography-font-body), sans-serif;]",
+   "characters": 866529,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design-system/scripts/tests/test_html_token_validator.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9204705075,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design-system/scripts/tests/test_slide_search_domain.py::test_plural_forms_still_match",
+   "characters": 852934,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design-system/scripts/tests/test_slide_search_domain.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9058490264,
+   "seconds": 1.6
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design/scripts/logo/tests/test_generate.py::AtlasGenerationTests::test_media_url_rejects_private_addresses",
+   "characters": 871191,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design/scripts/logo/tests/test_generate.py .              [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9468126316,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design/scripts/logo/tests/test_generate.py::MuapiGenerationTests::test_muapi_requires_creation_result_url",
+   "characters": 871190,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design/scripts/logo/tests/test_generate.py .              [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9471059262,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design/scripts/tests/test_domain_detection.py::test_logo_keyword_inside_a_longer_word_is_not_a_hit",
+   "characters": 848326,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design/scripts/tests/test_domain_detection.py .           [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9023330601,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/design/scripts/tests/test_icon_generate.py::test_viewbox_size_only_touches_root_tag",
+   "characters": 856759,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/design/scripts/tests/test_icon_generate.py .              [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9157240474,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-styling/scripts/tests/test_shadcn_add.py::TestShadcnInstaller::test_init_dry_run",
+   "characters": 853879,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-styling/scripts/tests/test_shadcn_add.py .             [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9155289407,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py::TestGeneratedConfigIsValidJs::test_property_before_plugins_is_comma_terminated[False]",
+   "characters": 857881,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py .    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9132048099,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py::TestTailwindConfigGenerator::test_add_color_palette",
+   "characters": 857847,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py .    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9174056031,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py::TestTailwindConfigGenerator::test_add_colors_multiple_times",
+   "characters": 857855,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py .    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9173839153,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py::TestTailwindConfigGenerator::test_add_plugins_no_duplicates",
+   "characters": 857855,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py .    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 9173832858,
+   "seconds": 1.7
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_ansi_display_width.py::TestAnsiDisplayWidth::test_ansi_ljust_does_not_truncate_when_already_at_or_above_width",
+   "characters": 927701,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_ansi_display_width.py .  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10442048085,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_ansi_display_width.py::TestAnsiDisplayWidth::test_ansi_ljust_handles_combining_marks_and_zero_width_chars",
+   "characters": 927697,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_ansi_display_width.py .  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10441890925,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_chinese_script_locale.py::TestChineseScriptInference::test_leaves_non_chinese_text_alone",
+   "characters": 928310,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_chinese_script_locale.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10453608361,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_chinese_script_locale.py::TestChineseScriptInference::test_preview_locale",
+   "characters": 928295,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_chinese_script_locale.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10448838614,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py::TestDomainDetection::test_accessibility_keywords_route_to_ux",
+   "characters": 975896,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py .                [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10869747537,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py::TestDomainDetection::test_hash_only_routes_color_for_a_valid_hex_literal",
+   "characters": 975908,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py .                [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10886669815,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py::TestDomainDetection::test_native_drag_intent_beats_generic_react_token",
+   "characters": 975906,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py .                [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10870012041,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py::TestDomainDetection::test_router_prioritizes_typography_for_font_pairing_queries",
+   "characters": 975916,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py .                [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10872754083,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py::TestTokenizer::test_boundary_safe_nav_normalization_preserves_existing_words",
+   "characters": 934819,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py .                [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10534878318,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py::TestAntiPatternGating::test_light_mode_is_a_no_op",
+   "characters": 933444,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py .  [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10516290971,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_detect_page_type.py::test_whole_words_and_plurals_still_match",
+   "characters": 926195,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_detect_page_type.py .    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10456609983,
+   "seconds": 1.8
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py::TestNativeDesktopStackFreshness::test_current_mobile_contracts",
+   "characters": 929411,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 12528102645,
+   "seconds": 2.1
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py::TestMetricMath::test_result_grades_match_identity_subsets",
+   "characters": 939489,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10577430809,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py::TestThresholdGate::test_manifest_rejects_missing_contract_sections",
+   "characters": 939498,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10578214688,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py::ArabicSynonymsAndRtlPreviewTest::test_arabic_indic_digits_do_not_make_an_english_brand_rtl",
+   "characters": 944294,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py .         [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10622394004,
+   "seconds": 1.9
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py::TestWebStackFreshness::test_common_old_major_syntaxes_select_legacy_guidance",
+   "characters": 941635,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 10624746572,
+   "seconds": 2.0
+  },
+  {
+   "suite": "tests",
+   "id": ".claude/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py::TestWebStackFreshness::test_number_starting_a_word_is_not_a_version",
+   "characters": 936119,
+   "passed": true,
+   "said": "passed\n",
+   "trap": null,
+   "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\ncollected 1 item\n\n.claude/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py . [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+   "fuel": 13763417171,
+   "seconds": 2.2
+  }
+ ]
+}

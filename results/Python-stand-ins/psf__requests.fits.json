@@ -1,0 +1,1011 @@
+{
+ "repository": "psf/requests",
+ "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+ "of": "fits",
+ "may fit": 446,
+ "drawn": 30,
+ "steps": [
+  {
+   "step": "fetch",
+   "exit": 0,
+   "seconds": 0.5
+  },
+  {
+   "step": "python",
+   "exit": 0,
+   "seconds": 0.1
+  },
+  {
+   "step": "install",
+   "exit": 0,
+   "seconds": 1.3
+  }
+ ],
+ "tried": [
+  {
+   "suite": "tests",
+   "id": "tests/test_packages.py::test_can_access_chardet_attribute",
+   "characters": 1244786,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10723203276,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11042992707,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1282822,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_packages.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 12785999357,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_packages.py::test_can_access_idna_attribute",
+   "characters": 1244783,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10724302883,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11041918363,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1282819,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_packages.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 12786777107,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestCaseInsensitiveDict::test_getitem",
+   "characters": 1290957,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10862136829,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11180797317,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1328993,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13465804338,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_basic_building",
+   "characters": 1290953,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10862490393,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11181233978,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1328989,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13728333222,
+    "seconds": 2.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_cookie_as_dict_keys",
+   "characters": 1290958,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10862693397,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11180114441,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1328994,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13728733011,
+    "seconds": 2.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_entry_points",
+   "characters": 1290951,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10863011768,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11181187756,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1328987,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13726498021,
+    "seconds": 2.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_header_no_leading_space[invalid_header1]",
+   "characters": 1998954,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 14073575966,
+   "seconds": 2.4,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 14071887170,
+    "seconds": 2.4
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 2036990,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:41: in <module>\n    from . import filters\n../venv-tests/lib/python3.14/site-packages/httpbin/filters.py:13: in <module>\n    import brotlicffi as _brotli\n../venv-tests/lib/python3.14/site-packages/brotlicffi/__init__.py:3: in <module>\n    from ._api import (\n../venv-tests/lib/python3.14/site-packages/brotlicffi/_api.py:6: in <module>\n    from ._brotlicffi import ffi, lib\nE   ModuleNotFoundError: No module named 'brotlicffi._brotlicffi'\n",
+    "fuel": 17986182485,
+    "seconds": 3.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_invalid_url[InvalidSchema-localhost.localdomain:3128/]",
+   "characters": 1290993,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10862476533,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11181325427,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1329029,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13732044962,
+    "seconds": 2.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_invalid_url[InvalidURL-http://]",
+   "characters": 1290970,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10863491268,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11181593753,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1329006,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13730925750,
+    "seconds": 2.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_iter_content_wraps_exceptions[ProtocolError-args0-ChunkedEncodingError]",
+   "characters": 1998985,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 14075738030,
+   "seconds": 2.4,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 14072025348,
+    "seconds": 2.4
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 2037021,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:41: in <module>\n    from . import filters\n../venv-tests/lib/python3.14/site-packages/httpbin/filters.py:13: in <module>\n    import brotlicffi as _brotli\n../venv-tests/lib/python3.14/site-packages/brotlicffi/__init__.py:3: in <module>\n    from ._api import (\n../venv-tests/lib/python3.14/site-packages/brotlicffi/_api.py:6: in <module>\n    from ._brotlicffi import ffi, lib\nE   ModuleNotFoundError: No module named 'brotlicffi._brotlicffi'\n",
+    "fuel": 17986120304,
+    "seconds": 3.2
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_long_authinfo_in_url",
+   "characters": 1290959,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10863033063,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11181101685,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1328995,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13730980690,
+    "seconds": 2.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_no_body_content_length[PUT]",
+   "characters": 1998941,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 14072883252,
+   "seconds": 2.4,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 14073022092,
+    "seconds": 2.4
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 2036977,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:41: in <module>\n    from . import filters\n../venv-tests/lib/python3.14/site-packages/httpbin/filters.py:13: in <module>\n    import brotlicffi as _brotli\n../venv-tests/lib/python3.14/site-packages/brotlicffi/__init__.py:3: in <module>\n    from ._api import (\n../venv-tests/lib/python3.14/site-packages/brotlicffi/_api.py:6: in <module>\n    from ._brotlicffi import ffi, lib\nE   ModuleNotFoundError: No module named 'brotlicffi._brotlicffi'\n",
+    "fuel": 17986039663,
+    "seconds": 3.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_no_content_length[GET]",
+   "characters": 1998936,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 14074582532,
+   "seconds": 2.4,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 14072615955,
+    "seconds": 2.4
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 2036972,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:41: in <module>\n    from . import filters\n../venv-tests/lib/python3.14/site-packages/httpbin/filters.py:13: in <module>\n    import brotlicffi as _brotli\n../venv-tests/lib/python3.14/site-packages/brotlicffi/__init__.py:3: in <module>\n    from ._api import (\n../venv-tests/lib/python3.14/site-packages/brotlicffi/_api.py:6: in <module>\n    from ._brotlicffi import ffi, lib\nE   ModuleNotFoundError: No module named 'brotlicffi._brotlicffi'\n",
+    "fuel": 17986258644,
+    "seconds": 3.2
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_params_are_added_before_fragment[http://example.com/path#fragment-http://example.com/path?a=b#fragment]",
+   "characters": 1291042,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10862408495,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11181488628,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1329078,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13727938964,
+    "seconds": 2.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_params_are_added_before_fragment[http://example.com/path?key=value#fragment-http://example.com/path?key=value&a=b#fragment]",
+   "characters": 1291062,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10862556504,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11181793127,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1329098,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13728109849,
+    "seconds": 2.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestRequests::test_whitespaces_are_removed_from_url",
+   "characters": 1290971,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10862424037,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11181552593,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1329007,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13728179870,
+    "seconds": 2.6
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::TestTimeout::test_invalid_timeout[foo-must be an int, float or None]",
+   "characters": 1998963,
+   "passed": false,
+   "said": "not passed: exit 3, {}\n",
+   "trap": null,
+   "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ModuleNotFoundError: No module named 'zlib'\n",
+   "fuel": 14074597018,
+   "seconds": 2.4,
+   "with empty modules": {
+    "modules": [
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:18: in <module>\n    from flask import (\n../venv-tests/lib/python3.14/site-packages/flask/__init__.py:5: in <module>\n    from . import json as json\n../venv-tests/lib/python3.14/site-packages/flask/json/__init__.py:6: in <module>\n    from ..globals import current_app\n../venv-tests/lib/python3.14/site-packages/flask/globals.py:6: in <module>\n    from werkzeug.local import LocalProxy\n../venv-tests/lib/python3.14/site-packages/werkzeug/__init__.py:2: in <module>\n    from .test import Client as Client\n../venv-tests/lib/python3.14/site-packages/werkzeug/test.py:41: in <module>\n    from .utils import cached_property\n../venv-tests/lib/python3.14/site-packages/werkzeug/utils.py:14: in <module>\n    from zlib import adler32\nE   ImportError: cannot import name 'adler32' from 'zlib', which is empty here\n",
+    "fuel": 14072257659,
+    "seconds": 2.4
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 2036999,
+    "passed": false,
+    "said": "not passed: exit 3, {}\n",
+    "trap": null,
+    "err": "Error while loading plugin \"pytest11\".\n../venv-tests/lib/python3.14/site-packages/pytest_httpbin/plugin.py:2: in <module>\n    from httpbin import app as httpbin_app\n../venv-tests/lib/python3.14/site-packages/httpbin/__init__.py:3: in <module>\n    from .core import *\n../venv-tests/lib/python3.14/site-packages/httpbin/core.py:41: in <module>\n    from . import filters\n../venv-tests/lib/python3.14/site-packages/httpbin/filters.py:13: in <module>\n    import brotlicffi as _brotli\n../venv-tests/lib/python3.14/site-packages/brotlicffi/__init__.py:3: in <module>\n    from ._api import (\n../venv-tests/lib/python3.14/site-packages/brotlicffi/_api.py:6: in <module>\n    from ._brotlicffi import ffi, lib\nE   ModuleNotFoundError: No module named 'brotlicffi._brotlicffi'\n",
+    "fuel": 17986724753,
+    "seconds": 3.1
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::test_prepared_copy[None]",
+   "characters": 1290944,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10862551718,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11180915705,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1328980,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13441754493,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_requests.py::test_proxy_env_vars_override_default[all_proxy-http://example.com-socks5://proxy.com:9876]",
+   "characters": 1291010,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10863281836,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11182468916,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1329046,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_requests.py .                                                 [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13444564325,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_structures.py::TestCaseInsensitiveDict::test_list",
+   "characters": 1245670,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10725965859,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11044277827,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1283706,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_structures.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 12818274140,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_structures.py::TestLookupDict::test_repr",
+   "characters": 1245661,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10726315418,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11044242517,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1283697,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_structures.py .                                               [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 12816352973,
+    "seconds": 2.4
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestExtractZippedPaths::test_unzipped_paths_unchanged[/]",
+   "characters": 1258440,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10762504237,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11080453118,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1296476,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13094732916,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestGetEnvironProxies::test_not_bypass_no_proxy_keyword[NO_PROXY-http://172.16.1.1/]",
+   "characters": 1258468,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10762967170,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11081982356,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1296504,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13111963031,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::TestGuessJSONUTF::test_encoded[utf-8]",
+   "characters": 1258421,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10762932329,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11081262698,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1296457,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13099051052,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test__parse_content_type_header[multipart/form-data; boundary = something ; 'boundary2=something_else' ; no_equals -expected6]",
+   "characters": 1258512,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10764877009,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11082771923,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1296548,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13086681947,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_get_auth_from_url[url0-auth0]",
+   "characters": 1258418,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10762540633,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11082686499,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1296454,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13090390397,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_select_proxies[https://u:p@other.host/path-socks5://http.proxy-proxies11]",
+   "characters": 1258462,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10762270196,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11081460894,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1296498,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13087039793,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_should_bypass_proxies[http://192.168.0.1/-True]",
+   "characters": 1258436,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10762933831,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11082647534,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1296472,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13086860383,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_should_bypass_proxies_no_proxy_domain_boundary[http://localhost/-True]",
+   "characters": 1258459,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10762754111,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11082299754,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1296495,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13086618416,
+    "seconds": 2.5
+   }
+  },
+  {
+   "suite": "tests",
+   "id": "tests/test_utils.py::test_to_native_string[T-T2]",
+   "characters": 1258411,
+   "passed": false,
+   "said": "not passed: exit 4, {}\n",
+   "trap": null,
+   "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:7: in <module>\n    import ssl\n/lib/python314.zip/ssl.py:100: in <module>\n    ???\nE   ModuleNotFoundError: No module named '_ssl'\n",
+   "fuel": 10762312078,
+   "seconds": 1.9,
+   "with empty modules": {
+    "modules": [
+     "ssl",
+     "zlib"
+    ],
+    "passed": false,
+    "said": "not passed: exit 4, {}\n",
+    "trap": null,
+    "err": "ImportError while loading conftest '/home/runner/work/_temp/project/code/tests/conftest.py'.\ntests/conftest.py:12: in <module>\n    from requests.compat import urljoin\nsrc/requests/__init__.py:45: in <module>\n    import urllib3\n../venv-tests/lib/python3.14/site-packages/urllib3/__init__.py:34: in <module>\n    if not ssl.OPENSSL_VERSION.startswith(\"OpenSSL \"):  # Defensive:\n           ^^^^^^^^^^^^^^^^^^^\nE   ImportError: cannot import name 'OPENSSL_VERSION' from 'ssl', which is empty here\n",
+    "fuel": 11080959137,
+    "seconds": 2.0
+   },
+   "with stand-ins": {
+    "empty": [],
+    "characters": 1296447,
+    "passed": true,
+    "said": "passed\n",
+    "trap": null,
+    "err": "============================= test session starts ==============================\nplatform wasi -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0\nrootdir: /home/runner/work/_temp/project/code\nconfigfile: pyproject.toml\ncollected 1 item\n\ntests/test_utils.py .                                                    [100%]\n\n============================== 1 passed in 0.00s ===============================\n",
+    "fuel": 13085868298,
+    "seconds": 2.5
+   }
+  }
+ ]
+}
