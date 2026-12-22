@@ -165,18 +165,19 @@ def on_start(code, _):
 natives = {}
 
 
-def native_of(module):
-    """The compiled module that is not Python's own and holds this one, or None. A compiled module may name parts of itself that have no file."""
+def native_of(module, is_compiled=False):
+    """The module that holds this compiled code, or None when it is Python's own. A compiled module may name parts of itself that have no file, and
+    a compiled function may name the package it is offered by (numpy.arange says "numpy"): then is_compiled says that it is one."""
     if not isinstance(module, str):
         return None
-    if module not in natives:
+    if (module, is_compiled) not in natives:
         holder = module
         while holder and not getattr(sys.modules.get(holder), "__file__", None):
             holder = holder.rpartition(".")[0]
         file = getattr(sys.modules.get(holder), "__file__", None) or ""
-        kind = origin(file)[0] if file.endswith((".so", ".pyd")) else STD
-        natives[module] = holder if kind in ("outside", PROJECT, TEST) else None
-    return natives[module]
+        kind = origin(file)[0] if file and (is_compiled or file.endswith((".so", ".pyd"))) else STD
+        natives[module, is_compiled] = holder if kind in ("outside", PROJECT, TEST) else None
+    return natives[module, is_compiled]
 
 
 COMPILED = {"builtin_function_or_method", "method_descriptor", "classmethod_descriptor", "cython_function_or_method", "fused_cython_function", "method-wrapper", "nb_func", "nb_method", "instancemethod"}
@@ -207,7 +208,7 @@ def kind_of_call(what):
         return "chance", f"random.{name}"
     if module is None and holder is not None and not isinstance(holder, types.ModuleType):
         module = (holder if isinstance(holder, type) else type(holder)).__dict__.get("__module__")
-    package = native_of(module)
+    package = native_of(module, True)
     return package and ("native", package)
 
 

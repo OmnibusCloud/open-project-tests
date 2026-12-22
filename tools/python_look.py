@@ -20,7 +20,8 @@ def why_not(test):
     has = lambda module: module.split(".")[0] in SANDBOX_HAS
     reasons = [k for k in KINDS if k in test["touch"] and k != "native"]
     needed = [m for m in test["needs compiled"] if not has(m)]
-    called = [m for m in test["touch"].get("native", ()) if not has(m) and m not in test["may need compiled"] and m not in needed]
+    known = {m.split(".")[0] for m in test["may need compiled"] + test["needs compiled"]}
+    called = [m for m in test["touch"].get("native", ()) if not has(m) and m.split(".")[0] not in known]
     return reasons + (["compiled code to load it: " + ", ".join(sorted({m.split(".")[0] for m in needed})[:3])] if needed else []) + (["compiled code called: " + called[0]] if called else [])
 
 
