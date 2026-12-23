@@ -1,0 +1,60 @@
+name: TypeScript projects, installed and built
+
+on:
+  workflow_dispatch:
+    inputs:
+      projects:
+        description: 'owner/name, several with a space between, or "all"'
+        required: true
+        default: nodeca/js-yaml fb55/entities colinhacks/zod
+
+permissions: {}   # a stranger's code runs here
+
+jobs:
+  which:
+    runs-on: ubuntu-latest
+    outputs:
+      projects: ${{ steps.which.outputs.projects }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - id: which
+        env:
+          ASKED: ${{ inputs.projects }}
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'P'
+          import json, os
+          known, asked = {k: v for k, v in json.load(open("projects/TypeScript.json")).items() if v["suites"]}, os.environ["ASKED"].split()
+          print("projects=" + json.dumps([{"name": k, "slug": k.replace("/", "__"), "node": v["node"]} for k, v in known.items() if asked == ["all"] or k in asked]))
+          P
+
+  tree:
+    needs: which
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        project: ${{ fromJSON(needs.which.outputs.projects) }}
+    name: ${{ matrix.project.name }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: ${{ matrix.project.node }}
+          package-manager-cache: false
+      - env:
+          PROJECT: ${{ matrix.project.name }}
+          SLUG: ${{ matrix.project.slug }}
+        run: mkdir -p tree && python3 tools/node_tree.py "$PROJECT" "tree/$SLUG.tar.gz"
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: tree-${{ matrix.project.slug }}
+          path: tree
+          compression-level: 0
+          retention-days: 3
