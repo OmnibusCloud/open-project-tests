@@ -52,6 +52,7 @@ tests alone, for a package that does not compile for WebAssembly.
 | `tools/lists.py`, `tools/pick.py` | fetch the lists and walk them; Python 3.9 or later and a signed-in `gh` |
 | `tools/*_run.py`, `tools/*_pack.py` | run a project's tests, and make programs of them. **For GitHub's runners only:** they run strangers' code |
 | `tools/node_tree.py` | installs and builds a TypeScript project and keeps the files, to be read elsewhere. **For GitHub's runners only,** too |
+| `tools/node_patch.py`, `patches/` | puts a patch of new tests on a TypeScript project and runs the project's own tests before and after it. `patches/trial.patch` is a trial of the way, no finding. **For GitHub's runners only** |
 | `RUNS.md` | every run, those that do not count among them |
 
 The projects' code is not kept here. It is fetched at the commits named in `picks/` and runs on GitHub's runners, in jobs that hold no

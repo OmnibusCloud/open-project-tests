@@ -37,6 +37,7 @@ jobs:
           package-manager-cache: false
       - run: npm install -s --prefix /tmp/tools --no-fund --no-audit typescript@5.9.3 esbuild@0.25.12
       - run: python3 tests/check_node_probe.py
+      - run: python3 tests/check_node_patch.py
 
   node-pack:
     runs-on: ubuntu-latest

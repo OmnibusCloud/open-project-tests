@@ -1,0 +1,42 @@
+name: A patch of new tests, tried on its project
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: 'owner/name'
+        required: true
+        default: nodeca/js-yaml
+      patch:
+        description: 'the patch, a file of this repository'
+        required: true
+        default: patches/nodeca__js-yaml.patch
+
+permissions: {}   # a stranger's code runs here
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - id: node
+        env:
+          PROJECT: ${{ inputs.project }}
+        run: python3 -c "import json, os; print('version=' + json.load(open('projects/TypeScript.json'))[os.environ['PROJECT']]['node'])" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: ${{ steps.node.outputs.version }}
+          package-manager-cache: false
+      - env:
+          PROJECT: ${{ inputs.project }}
+          PATCH: ${{ inputs.patch }}
+        run: mkdir -p tried && python3 tools/node_patch.py "$PROJECT" "$PATCH" tried/patch.json
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: patch
+          path: tried
+          retention-days: 14

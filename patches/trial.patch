@@ -1,0 +1,12 @@
+diff --git a/test/core/trial.test.mjs b/test/core/trial.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/trial.test.mjs
+@@ -0,0 +1,7 @@
++import { it } from 'node:test'
++import assert from 'node:assert'
++import { load } from '../../dist/js-yaml.mjs'
++
++it('a trial of the way a patch takes, not a finding', () => {
++  assert.deepStrictEqual(load('- 1\n- 2\n'), [1, 2])
++})
