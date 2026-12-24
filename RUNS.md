@@ -26,3 +26,4 @@
 | 2026-12-23 04:59 | nodeca/js-yaml, fb55/entities and colinhacks/zod installed and built, their files kept for three days, run 51251848754 | no measure: the files are read, none of the projects' code runs with them |
 | 2026-12-23 18:44 | `patches/trial.patch` on nodeca/js-yaml, run 51410196981 | no measure: a trial of the way. The patch applies, its one test passes, and every test that passed before does so after it |
 | 2026-12-24 11:08 | `patches/nodeca__js-yaml.patch` on nodeca/js-yaml, 67 new tests in 34 files, run 51572191704 | yes. The patch applies, all its tests pass, and every test that passed before does so after it: 1,638 before, 1,705 after, 13 skipped both times |
+| 2026-12-24 17:55 | `patches/nodeca__js-yaml-2.patch` on nodeca/js-yaml, 80 new tests in 36 files, run 51638815712 | yes. The patch applies, all its tests pass, and every test that passed before does so after it: 1,638 before, 1,718 after, 13 skipped both times |
