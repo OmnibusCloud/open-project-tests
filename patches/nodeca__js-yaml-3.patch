@@ -1,0 +1,744 @@
+diff --git a/test/core/common/parse-node-2.test.mjs b/test/core/common/parse-node-2.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/common/parse-node-2.test.mjs
+@@ -0,0 +1,17 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load, YAMLException } from 'js-yaml'
++
++describe('parser nesting depth', () => {
++  it('throws when nesting reaches maxDepth exactly', () => {
++    const nested = (levels) => '['.repeat(levels) + ']'.repeat(levels)
++
++    assert.throws(() => load(nested(3), { maxDepth: 3 }), YAMLException)
++  })
++
++  it('returns the depth budget after a mapping read from properties', () => {
++    const items = '- &a\n  &b k: v\n'.repeat(120)
++
++    assert.deepEqual(load(items), Array.from({ length: 120 }, () => ({ k: 'v' })))
++  })
++})
+diff --git a/test/core/common/read-block-mapping.test.mjs b/test/core/common/read-block-mapping.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/common/read-block-mapping.test.mjs
+@@ -0,0 +1,14 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { EVENT_ID, parseEvents } from 'js-yaml'
++
++describe('parser block mapping events', () => {
++  it('starts the MAPPING event at the first implicit key of a block mapping', () => {
++    const mappingStarts = (source) => parseEvents(source, {})
++      .filter(event => event.type === EVENT_ID.MAPPING)
++      .map(event => event.start)
++
++    assert.deepEqual(mappingStarts('key: value'), [0])
++    assert.deepEqual(mappingStarts('a:\n  b: 1\n'), [0, 5])
++  })
++})
+diff --git a/test/core/ast/write_block_mapping.test.mjs b/test/core/ast/write_block_mapping.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/ast/write_block_mapping.test.mjs
+@@ -0,0 +1,10 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { dump } from 'js-yaml'
++
++describe('ast presenter block mapping', () => {
++
++  it('keeps a block value on the colon line under an explicit key with a line feed', () => {
++    assert.match(dump({ '\nx': { a: 1 } }), /^\? .+\n: a: 1\n$/)
++  })
++})
+diff --git a/test/core/common/read-tag-property.test.mjs b/test/core/common/read-tag-property.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/common/read-tag-property.test.mjs
+@@ -0,0 +1,19 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load, YAMLException } from 'js-yaml'
++
++function assertThrowsAt (fn, position) {
++  assert.throws(fn, (error) => error instanceof YAMLException && error.mark.position === position)
++}
++
++describe('readTagProperty', () => {
++
++  it('throws at the end of a tag suffix that contains a flow indicator in block context', () => {
++    const src = '!foo,bar'
++    assertThrowsAt(() => load(src), src.length)
++  })
++
++  it('throws at the closing exclamation mark of a named tag handle with an invalid character', () => {
++    assertThrowsAt(() => load('--- !a.b!foo x'), 8)
++  })
++})
+diff --git a/test/core/parser/construct-from-events-2.test.mjs b/test/core/parser/construct-from-events-2.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/parser/construct-from-events-2.test.mjs
+@@ -0,0 +1,11 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { loadAll, YAMLException } from 'js-yaml'
++
++describe('constructor', () => {
++  it('does not resolve an alias in a later document to an anchor from an earlier document', () => {
++    const source = '--- &a 1\n...\n--- *a\n'
++
++    assert.throws(() => loadAll(source), YAMLException)
++  })
++})
+diff --git a/test/core/ast/build.test.mjs b/test/core/ast/build.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/ast/build.test.mjs
+@@ -0,0 +1,18 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { CORE_SCHEMA, jsToAst } from 'js-yaml'
++
++describe('ast from_js build', () => {
++
++  it('gives each distinct shared array its own anchor name', () => {
++    const one = [1]
++    const two = [2]
++    const [document] = jsToAst({ a: one, b: one, c: two, d: two }, CORE_SCHEMA)
++    const [, second, third, fourth] = document.contents.items
++
++    assert.equal(second.value.anchor, 'ref_0')
++    assert.equal(third.value.kind, 'sequence')
++    assert.equal(third.value.anchor, 'ref_1')
++    assert.equal(fourth.value.anchor, 'ref_1')
++  })
++})
+diff --git a/test/core/tags/resolve-yaml-timestamp.test.mjs b/test/core/tags/resolve-yaml-timestamp.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/tags/resolve-yaml-timestamp.test.mjs
+@@ -0,0 +1,44 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load, YAML11_SCHEMA } from 'js-yaml'
++
++describe('tags/timestamp resolve', () => {
++  it('timestamp rejects a month out of range even when the day is valid', () => {
++    assert.strictEqual(load('2023-13-01 10:00:00', { schema: YAML11_SCHEMA }), '2023-13-01 10:00:00')
++    assert.throws(() => load('!!timestamp 2023-13-01 10:00:00', { schema: YAML11_SCHEMA }), /cannot resolve/)
++  })
++
++  it('timestamp rejects a date-only month out of range', () => {
++    assert.strictEqual(load('2023-13-01', { schema: YAML11_SCHEMA }), '2023-13-01')
++    assert.throws(() => load('!!timestamp 2023-13-01', { schema: YAML11_SCHEMA }), /cannot resolve/)
++  })
++
++  it('timestamp accepts a timezone offset of 23 hours', () => {
++    assert.deepStrictEqual(
++      load('2001-12-14 21:59:43 +23:00', { schema: YAML11_SCHEMA }),
++      new Date(Date.UTC(2001, 11, 13, 22, 59, 43))
++    )
++    assert.deepStrictEqual(
++      load('2001-12-14 21:59:43 -23:00', { schema: YAML11_SCHEMA }),
++      new Date(Date.UTC(2001, 11, 15, 20, 59, 43))
++    )
++  })
++
++  it('timestamp applies a zero-hour timezone offset with minutes', () => {
++    assert.deepStrictEqual(
++      load('2001-12-14 21:59:43 -00:30', { schema: YAML11_SCHEMA }),
++      new Date(Date.UTC(2001, 11, 14, 22, 29, 43))
++    )
++    assert.deepStrictEqual(
++      load('2001-12-14 21:59:43 +00:45', { schema: YAML11_SCHEMA }),
++      new Date(Date.UTC(2001, 11, 14, 21, 14, 43))
++    )
++  })
++
++  it('timestamp accepts a seconds value of 59', () => {
++    assert.deepStrictEqual(
++      load('2001-12-14 21:59:59', { schema: YAML11_SCHEMA }),
++      new Date(Date.UTC(2001, 11, 14, 21, 59, 59))
++    )
++  })
++})
+diff --git a/test/core/common/can-start-plain-scalar.test.mjs b/test/core/common/can-start-plain-scalar.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/common/can-start-plain-scalar.test.mjs
+@@ -0,0 +1,9 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load, YAMLException } from 'js-yaml'
++
++describe('canStartPlainScalar', () => {
++  it('rejects a backtick at the start of a value', () => {
++    assert.throws(() => load('`abc'), YAMLException)
++  })
++})
+diff --git a/test/core/ast/can_use_plain-2.test.mjs b/test/core/ast/can_use_plain-2.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/ast/can_use_plain-2.test.mjs
+@@ -0,0 +1,13 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { dump, load } from 'js-yaml'
++
++describe('ast can_use_plain', () => {
++  it('quotes a flow mapping key that spans a line break', () => {
++    const value = { 'a\nb': 1 }
++    const dumped = dump(value, { flowLevel: 0 })
++
++    assert.match(dumped, /^\{['"]/)
++    assert.deepStrictEqual(load(dumped), value)
++  })
++})
+diff --git a/test/core/simple-escape-sequence.test.mjs b/test/core/simple-escape-sequence.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/simple-escape-sequence.test.mjs
+@@ -0,0 +1,12 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load } from 'js-yaml'
++
++describe('double-quoted simple escapes', () => {
++  it('decodes the L escape as U+2028 LINE SEPARATOR', () => {
++    assert.equal(load('"\\L"'), '\u2028')
++  })
++  it('decodes the 0 escape as a NUL character', () => {
++    assert.equal(load('"\\0"'), '\x00')
++  })
++})
+diff --git a/test/core/parser/is-simple-escape.test.mjs b/test/core/parser/is-simple-escape.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/parser/is-simple-escape.test.mjs
+@@ -0,0 +1,23 @@
++import { it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load } from 'js-yaml'
++
++it('decodes the uppercase N escape as next line in double quoted scalars', () => {
++  assert.equal(load(String.raw`"a\Nb"`), 'a\u0085b')
++})
++
++it('decodes the uppercase L escape as line separator in double quoted scalars', () => {
++  assert.equal(load(String.raw`"a\Lb"`), 'a\u2028b')
++})
++
++it('decodes the 0 escape as a NUL character in double quoted scalars', () => {
++  assert.equal(load(String.raw`"a\0b"`), 'a\u0000b')
++})
++
++it('decodes the uppercase P escape as paragraph separator in double quoted scalars', () => {
++  assert.equal(load(String.raw`"a\Pb"`), 'a\u2029b')
++})
++
++it('decodes the underscore escape as a no-break space in double quoted scalars', () => {
++  assert.equal(load(String.raw`"a\_b"`), 'a\u00a0b')
++})
+diff --git a/test/core/schema-constructor.test.mjs b/test/core/schema-constructor.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/schema-constructor.test.mjs
+@@ -0,0 +1,29 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { CORE_SCHEMA, defineScalarTag, load } from 'js-yaml'
++
++describe('schema constructor (implicit scalar first-character buckets)', () => {
++  it('tries an implicit tag with no first-character constraint on a source whose first character has a bucket', () => {
++    const anyFirstChar = defineScalarTag('!any', {
++      implicit: true,
++      implicitFirstChars: null,
++      resolve: source => (source === '1x' ? 'custom' : undefined),
++      identify: () => false
++    })
++    const schema = CORE_SCHEMA.withTags(anyFirstChar)
++
++    assert.equal(load('1x', { schema }), 'custom')
++  })
++
++  it('never tries an implicit tag whose first-character list is empty', () => {
++    const noFirstChars = defineScalarTag('!none', {
++      implicit: true,
++      implicitFirstChars: [],
++      resolve: source => (source === 'zz' ? 'empty' : undefined),
++      identify: () => false
++    })
++    const schema = CORE_SCHEMA.withTags(noFirstChars)
++
++    assert.equal(load('zz', { schema }), 'zz')
++  })
++})
+diff --git a/test/core/tags/normalize-key-2.test.mjs b/test/core/tags/normalize-key-2.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/tags/normalize-key-2.test.mjs
+@@ -0,0 +1,34 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load, CORE_SCHEMA, legacyMapTag } from 'js-yaml'
++
++describe('tags/map/legacy stringified keys normalization', () => {
++  const schema = CORE_SCHEMA.withTags(legacyMapTag)
++
++  it('keeps all twenty items of a sequence key without truncation marker', () => {
++    const items = Array.from({ length: 20 }, (_, i) => 'a' + i)
++    const source = `? [${items.join(', ')}]\n: value\n`
++    assert.deepStrictEqual(load(source, { schema }), { [items.join(',')]: 'value' })
++  })
++
++  it('stringifies a null element of a sequence key as an empty string', () => {
++    assert.deepStrictEqual(load('? [~, a]\n: value\n', { schema }), { ',a': 'value' })
++  })
++
++  it('replaces a Uint8Array element of a sequence key with [Binary]', () => {
++    const container = {}
++    legacyMapTag.addPair(container, [new Uint8Array([104, 105]), 'x'], 'value')
++    assert.deepStrictEqual(container, { '[Binary],x': 'value' })
++  })
++
++  it('rejects a binary key through addPair', () => {
++    const container = {}
++    const message = legacyMapTag.addPair(container, new Uint8Array([104, 105]), 'value')
++    assert.equal(message, 'binary keys are not supported')
++    assert.deepStrictEqual(container, {})
++  })
++
++  it('stringifies an empty sequence key as the empty string', () => {
++    assert.deepStrictEqual(load('? []\n: value\n', { schema }), { '': 'value' })
++  })
++})
+diff --git a/test/core/units/escape-character.test.mjs b/test/core/units/escape-character.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/units/escape-character.test.mjs
+@@ -0,0 +1,21 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { dump } from 'js-yaml'
++
++describe('escapeCharacter via double-quoted dump', () => {
++  it('writes NUL with the named zero escape in double quotes', () => {
++    assert.equal(dump('\u0000', { quoteStyle: 'double', forceQuotes: true }), '"\\0"\n')
++  })
++
++  it('writes ESC with the named escape e in double quotes', () => {
++    assert.equal(dump('\u001b', { quoteStyle: 'double', forceQuotes: true }), '"\\e"\n')
++  })
++
++  it('writes no-break space with the named underscore escape in double quotes', () => {
++    assert.equal(dump('\u00a0', { quoteStyle: 'double', forceQuotes: true }), '"\\_"\n')
++  })
++
++  it('writes paragraph separator with the named P escape in double quotes', () => {
++    assert.equal(dump('\u2029', { quoteStyle: 'double', forceQuotes: true }), '"\\P"\n')
++  })
++})
+diff --git a/test/core/common/read-double-quoted-scalar.test.mjs b/test/core/common/read-double-quoted-scalar.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/common/read-double-quoted-scalar.test.mjs
+@@ -0,0 +1,9 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load } from 'js-yaml'
++
++describe('common/read-double-quoted-scalar', () => {
++  it('accepts the largest Unicode code point in a double quoted escape', () => {
++    assert.equal(load(String.raw`"\U0010FFFF"`), '\u{10FFFF}')
++  })
++})
+diff --git a/test/core/common/tag-percent-encode.test.mjs b/test/core/common/tag-percent-encode.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/common/tag-percent-encode.test.mjs
+@@ -0,0 +1,23 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { tagNameShort } from '../../../src/common/tagname.ts'
++
++describe('tagname', () => {
++  describe('tagNameShort percent-encoding', () => {
++    it('encodes U+0800 as three UTF-8 bytes', () => {
++      assert.equal(tagNameShort('!\u0800'), '!%E0%A0%80')
++    })
++
++    it('keeps the digit 9 literal in a local tag suffix', () => {
++      assert.equal(tagNameShort('!a9'), '!a9')
++    })
++
++    it('encodes U+0080 as two UTF-8 bytes', () => {
++      assert.equal(tagNameShort('!\u0080'), '!%C2%80')
++    })
++
++    it('keeps a tilde literal in a local tag suffix', () => {
++      assert.equal(tagNameShort('!a~b'), '!a~b')
++    })
++  })
++})
+diff --git a/test/core/ast/present.test.mjs b/test/core/ast/present.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/ast/present.test.mjs
+@@ -0,0 +1,20 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { CORE_SCHEMA, jsToAst, loadAll, present } from 'js-yaml'
++
++describe('ast presenter document boundaries', () => {
++  it('separates two documents without explicit starts with a marker', () => {
++    const documents = [...jsToAst('a', CORE_SCHEMA), ...jsToAst('b', CORE_SCHEMA)]
++    const output = present(documents, { schema: CORE_SCHEMA })
++
++    assert.equal(output, 'a\n--- b\n')
++    assert.deepEqual(loadAll(output, { schema: CORE_SCHEMA }), ['a', 'b'])
++  })
++
++  it('does not end a null document after an open-ended scalar', () => {
++    const documents = [...jsToAst({ value: 'x\n\n' }, CORE_SCHEMA), { contents: null, directives: [] }]
++    const output = present(documents, { schema: CORE_SCHEMA })
++
++    assert.equal(output, 'value: |+\n  x\n\n...\n')
++  })
++})
+diff --git a/test/core/common/skip-separation-space.test.mjs b/test/core/common/skip-separation-space.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/common/skip-separation-space.test.mjs
+@@ -0,0 +1,12 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load, YAMLException } from 'js-yaml'
++
++describe('skipSeparationSpace', () => {
++  it('reports tab indentation errors at the first tab on the line', () => {
++    assert.throws(
++      () => load('a: 1\n\t\tb: 2\n'),
++      (error) => error instanceof YAMLException && /\(2:1\)/.test(error.message)
++    )
++  })
++})
+diff --git a/test/core/units/write-flow-mapping.test.mjs b/test/core/units/write-flow-mapping.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/units/write-flow-mapping.test.mjs
+@@ -0,0 +1,20 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++
++import {
++  dump,
++  CORE_SCHEMA,
++  nullCoreTag
++} from 'js-yaml'
++
++describe('flow mapping writer', () => {
++  it('writes an empty flow mapping as bare braces even with bracket padding', () => {
++    assert.equal(dump({}, { flowLevel: 0, flowBracketPadding: true }), '{}\n')
++  })
++
++  it('writes a pair with an empty value with no space after its colon', () => {
++    const schema = CORE_SCHEMA.withTags({ ...nullCoreTag, represent: () => '' })
++
++    assert.equal(dump({ a: null }, { schema, flowLevel: 0 }), '{a:}\n')
++  })
++})
+diff --git a/test/core/parser/construct-scalar.test.mjs b/test/core/parser/construct-scalar.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/parser/construct-scalar.test.mjs
+@@ -0,0 +1,14 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load, YAML11_SCHEMA } from 'js-yaml'
++
++describe('constructor scalar tags', () => {
++  it('reads a non-specific ! tag on a plain scalar as a string', () => {
++    assert.equal(load('! 1'), '1')
++    assert.deepEqual(load('a: ! 1\nb: 1\n'), { a: '1', b: 1 })
++  })
++
++  it('merges a mapping keyed by an explicit !!merge tag', () => {
++    assert.deepEqual(load('!!merge <<: {p: 1}\n', { schema: YAML11_SCHEMA }), { p: 1 })
++  })
++})
+diff --git a/test/core/tags/resolve-yaml-float-2.test.mjs b/test/core/tags/resolve-yaml-float-2.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/tags/resolve-yaml-float-2.test.mjs
+@@ -0,0 +1,10 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load, YAML11_SCHEMA } from 'js-yaml'
++
++describe('tags/float', () => {
++  it('YAML 1.1 negative sexagesimal float stays negative', () => {
++    assert.strictEqual(load('-190:20:30.15', { schema: YAML11_SCHEMA }), -685230.15)
++    assert.strictEqual(load('-1:30.0', { schema: YAML11_SCHEMA }), -90)
++  })
++})
+diff --git a/test/core/units/make-snippet.test.mjs b/test/core/units/make-snippet.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/units/make-snippet.test.mjs
+@@ -0,0 +1,20 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import snippet from '../../../src/common/snippet.ts'
++
++const options = { indent: 1, maxLength: 78, linesBefore: 3, linesAfter: 2 }
++
++describe('makeSnippet', () => {
++
++  it('treats a NUL character as a line break', () => {
++    const mark = { name: 'snippet', buffer: 'one\0two', position: 5, line: 1, column: 1 }
++
++    assert.equal(snippet(mark, options), ' 1 | one\n 2 | two\n------^')
++  })
++
++  it('linesBefore 0 shows no lines before the marked line', () => {
++    const mark = { name: 'snippet', buffer: 'a\nb\nc\n', position: 4, line: 2, column: 0 }
++
++    assert.equal(snippet(mark, { indent: 1, maxLength: 78, linesBefore: 0, linesAfter: 0 }), ' 3 | c\n-----^')
++  })
++})
+diff --git a/test/core/common/read-single-quoted-scalar.test.mjs b/test/core/common/read-single-quoted-scalar.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/common/read-single-quoted-scalar.test.mjs
+@@ -0,0 +1,9 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load } from 'js-yaml'
++
++describe('single-quoted scalar', () => {
++  it('keeps a literal tab inside a single-quoted scalar', () => {
++    assert.equal(load(`'a\tb'`), 'a\tb')
++  })
++})
+diff --git a/test/core/ast/visit-node.test.mjs b/test/core/ast/visit-node.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/ast/visit-node.test.mjs
+@@ -0,0 +1,17 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { visit } from 'js-yaml'
++
++const scalar = value => ({ kind: 'scalar', value })
++const map = (...pairs) => ({ kind: 'mapping', items: pairs.map(([key, value]) => ({ key, value })) })
++const doc = contents => ({ contents })
++
++describe('visit node depth', () => {
++  it('reports a mapping key one level below its mapping', () => {
++    const key = scalar('k')
++    const root = map([key, scalar('v')])
++    let keyCtx
++    visit([doc(root)], (node, ctx) => { if (node === key) keyCtx = ctx })
++    assert.equal(keyCtx.depth, 1)
++  })
++})
+diff --git a/test/core/parse-yaml-integer.test.mjs b/test/core/parse-yaml-integer.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/parse-yaml-integer.test.mjs
+@@ -0,0 +1,18 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load, YAML11_SCHEMA } from 'js-yaml'
++
++describe('YAML 1.1 integer parsing', () => {
++
++  it('keeps the sign of a sexagesimal integer', () => {
++    assert.deepStrictEqual(load('v: -1:23', { schema: YAML11_SCHEMA }), { v: -83 })
++  })
++
++  it('keeps the sign of an octal integer', () => {
++    assert.deepStrictEqual(load('v: -0123', { schema: YAML11_SCHEMA }), { v: -83 })
++  })
++
++  it('keeps negative zero from a signed binary literal', () => {
++    assert.strictEqual(load('v: -0b0', { schema: YAML11_SCHEMA }).v, -0)
++  })
++})
+diff --git a/test/core/units/sort-mapping-keys.test.mjs b/test/core/units/sort-mapping-keys.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/units/sort-mapping-keys.test.mjs
+@@ -0,0 +1,32 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import {
++  dump,
++  load,
++  CORE_SCHEMA,
++  realMapTag
++} from 'js-yaml'
++
++describe('sortKeys with anchors and complex keys', () => {
++
++  it('sortKeys — keeps an anchored sequence item as the anchor definition', () => {
++    const shared = { k: 1 }
++    const loaded = load(dump({ b: shared, a: [shared] }, { sortKeys: true }))
++    assert.deepEqual(loaded, { a: [{ k: 1 }], b: { k: 1 } })
++  })
++
++  it('sortKeys — places an anchored complex key before its alias', () => {
++    const schema = CORE_SCHEMA.withTags(realMapTag)
++    const shared = { k: 1 }
++    const map = new Map([['b', shared], [shared, 'x']])
++    const entries = [...load(dump(map, { schema, sortKeys: true }), { schema })]
++    assert.equal(entries[0][1], 'x')
++    assert.equal(entries[0][0], entries[1][1])
++  })
++
++  it('sortKeys — keeps an anchored sequence defined where its alias is placed', () => {
++    const list = [1, 2]
++    const loaded = load(dump({ b: list, a: { items: list } }, { sortKeys: true }))
++    assert.deepEqual(loaded, { a: { items: [1, 2] }, b: [1, 2] })
++  })
++})
+diff --git a/test/core/common/tag-percent-decode.test.mjs b/test/core/common/tag-percent-decode.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/common/tag-percent-decode.test.mjs
+@@ -0,0 +1,25 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { tagNameFull } from '../../../src/common/tagname.ts'
++
++describe('tagname percent decoding', () => {
++  it('decodes a three-byte UTF-8 sequence with a 0xE0 lead byte', () => {
++    assert.equal(tagNameFull('!<%E0%A4%80>'), '\u0900')
++  })
++
++  it('decodes a two-byte UTF-8 sequence whose lead byte has bit 4 set', () => {
++    assert.equal(tagNameFull('!<%D0%B0>'), '\u0430')
++  })
++
++  it('decodes an overlong C0 lead byte as a two-byte sequence', () => {
++    assert.equal(tagNameFull('!<%C0%80>'), '\u0000')
++  })
++
++  it('consumes the three characters of a percent escape whose digits are not hex', () => {
++    assert.equal(tagNameFull('!a%G1b').length, 5)
++  })
++
++  it('keeps decoding the escapes after a multi-byte escape broken by a non-hex digit', () => {
++    assert.ok(tagNameFull('!%E2%9C%G1%41').endsWith('A'))
++  })
++})
+diff --git a/test/core/common/read-alias.test.mjs b/test/core/common/read-alias.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/common/read-alias.test.mjs
+@@ -0,0 +1,9 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { parseEvents, YAMLException } from 'js-yaml'
++
++describe('read-alias', () => {
++  it('rejects a bare asterisk at end of input', () => {
++    assert.throws(() => parseEvents('*', {}), YAMLException)
++  })
++})
+diff --git a/test/core/ast/can_use_block.test.mjs b/test/core/ast/can_use_block.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/ast/can_use_block.test.mjs
+@@ -0,0 +1,12 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { dump, load } from 'js-yaml'
++
++describe('ast scalar styler', () => {
++  it('round-trips a string with a leading space at indent 10', () => {
++    const value = { text: ' first\nsecond\n' }
++    const dumped = dump(value, { indent: 10 })
++
++    assert.deepStrictEqual(load(dumped), value)
++  })
++})
+diff --git a/test/core/parser/event-position.test.mjs b/test/core/parser/event-position.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/parser/event-position.test.mjs
+@@ -0,0 +1,37 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load, YAMLException } from 'js-yaml'
++
++describe('parser event positions', () => {
++  function errorPosition (source) {
++    let position
++    assert.throws(() => load(source), error => {
++      assert.ok(error instanceof YAMLException)
++      position = error.mark.position
++      return true
++    })
++    return position
++  }
++
++  function errorMark (source) {
++    let mark
++    assert.throws(() => load(source), error => {
++      assert.ok(error instanceof YAMLException)
++      mark = error.mark
++      return true
++    })
++    return mark
++  }
++
++  it('points an error on a tagged scalar with an anchor at the tag, not the anchor', () => {
++    assert.equal(errorPosition('&a !!int foo\n'), 3)
++  })
++
++  it('points an error on a tag at the start of the source at offset zero', () => {
++    assert.equal(errorPosition('!!int foo\n'), 0)
++  })
++
++  it('points an error on an anchored mapping key at the anchor name, not the key text', () => {
++    assert.equal(errorMark('a: 1\n&x a: 2\n').position, 6)
++  })
++})
+diff --git a/test/core/ast/dump.test.mjs b/test/core/ast/dump.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/ast/dump.test.mjs
+@@ -0,0 +1,14 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { CORE_SCHEMA, dump, jsToAst, load } from 'js-yaml'
++
++describe('ast dump', () => {
++
++  it('ignores a document array returned by transform', () => {
++    const output = dump({ a: 1 }, {
++      transform: () => jsToAst('other', CORE_SCHEMA)
++    })
++
++    assert.deepStrictEqual(load(output), { a: 1 })
++  })
++})
+diff --git a/test/core/units/get-single-quoted-value.test.mjs b/test/core/units/get-single-quoted-value.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/test/core/units/get-single-quoted-value.test.mjs
+@@ -0,0 +1,9 @@
++import { describe, it } from 'node:test'
++import assert from 'node:assert/strict'
++import { load } from 'js-yaml'
++
++describe('core/units/get-single-quoted-value', () => {
++  it('drops a tab that ends a line when the line break is folded', () => {
++    assert.equal(load(`'a\t\nb'`), 'a b')
++  })
++})
